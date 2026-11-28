@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-27T19:44:44.211209+00:00",
-  "total": 295,
+  "actualizado": "2026-11-28T18:36:08.957509+00:00",
+  "total": 296,
   "medios": [
     {
       "outlet": "NewsDigitales",
@@ -17,6 +17,14 @@
       "quote": "Rodrigo Paz anuncia un nuevo paquete de créditos externos por 1.200 millones de dólares para Bolivia",
       "date": "25 de noviembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaV9acjZQOXRyRmctb1A3c2RaV3JyNFcyNDFEbDdSakdIU054MlZsbXB4QVk5YWE5T2NvdW5MLUc3S0ZSOVo4M1dpUmtENWl0NGxzWWpPN0ZMY3lIV20wbWoxUnZEdG9BZVJ2Yk9LTVk5YVBQUmtzM2JmY3d4VFBUazdmT2ZOcDZsc1ltalJKVmRpVVYzQlRrREhNekRlU0lsOWJwaEJ4dERUNEt0MVMzMWxVOC05YjJNTWRBNGpUalB6OHI0bGxzekdLaw?oc=5"
+    },
+    {
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "quote": "Bachiller en agujeros",
+      "date": "24 de noviembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XWElvMDkwWmJBWjBKTmxzU3FvWVZFVzA4Vm01a1kxdEMtWTZCX19XZEZ1OVRUWU1uV05aXzZhSXU1M2syMm9YdF9Mc2tWRm1RTjhoZGo0RnhQYzJNT0dXZS03cThJQXpONTI4Z1IzSlZGYjF6T2Rj?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -235,20 +243,20 @@
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnJEMC1IdnZDc3VSSl9QWW5mSWlmbngwSFZycWtzMmtsdlNjYWF4dzBlNlctb3E3VG5PeE5xZkJ1X0dOYmZ0d2Z1R1pRQmktRDh1SG5MVmFuQVR0bVU2WjNhdmU2bFVSVmQxZGVPeWdoSWlfbTZkbTRzQV8wR25UWmFEUmZxbVA5TUtTYzgtNG1LdVFtb0JidUNKaXlEVXBjZmtpLVhsaElydGZqODBFYUJiaHZQaUI4emd6T0xVZFRyLUNRWXlOeVFJUmEwZ0FwZi1JcEN2bUQ?oc=5"
     },
     {
-      "outlet": "Los Tiempos",
-      "logo": "T",
-      "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
-      "quote": "Banco Central inmoviliza el 3% de los depósitos bancarios en bolivianos por seis meses",
-      "date": "9 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaV9DalAwb2IweV9XeXpIZ1FqRHVtYTQ0X2g5QjhpUW9CaW1ka01KSXlPWHRXb1NwTHhQSWwyTjNLcXBiNTl5bFVIcFRDME9OaVROS1F5SzFFRWJnd3dEeWNUSDVmOVhzNzRUU1o1T3Ztem90V0JubmRsU0Njdnc2N09OMjNCSlBBdE45dHB6dFNIWjBHT3NiNmhhS0kyYi1sRU5RUjE0bjJnaDJQUFdRZGw0VDhkeGUxT2I1bDhuMWd3dw?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "¿Qué pasa con sus ahorros por la nueva medida del BCB?",
       "date": "9 de septiembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41X2Y1WmVMNDg5Ujl5b0hnS0J6dGpib2hlZXJCOG0zeEdZQjVXRm1TcFRMR1o1UFRJWXpWbWdocEJqQnZmTE5qX1h2RkZzMFhZN1dQdVFkellIelg2UjJLbV9YWVpUWmxhdmJSLWk4ZVlFV3oyUUwyeXlDN00?oc=5"
+    },
+    {
+      "outlet": "Los Tiempos",
+      "logo": "T",
+      "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
+      "quote": "Banco Central inmoviliza el 3% de los depósitos bancarios en bolivianos por seis meses",
+      "date": "9 de septiembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaV9DalAwb2IweV9XeXpIZ1FqRHVtYTQ0X2g5QjhpUW9CaW1ka01KSXlPWHRXb1NwTHhQSWwyTjNLcXBiNTl5bFVIcFRDME9OaVROS1F5SzFFRWJnd3dEeWNUSDVmOVhzNzRUU1o1T3Ztem90V0JubmRsU0Njdnc2N09OMjNCSlBBdE45dHB6dFNIWjBHT3NiNmhhS0kyYi1sRU5RUjE0bjJnaDJQUFdRZGw0VDhkeGUxT2I1bDhuMWd3dw?oc=5"
     },
     {
       "outlet": "Público.bo",
@@ -259,20 +267,20 @@
       "href": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbHdOSXo0ekhwcm9LZlIwUU8teFdjUGlRc0J3bFdCeURBVWtIbVg4a1ZVMjJfMnFXaGRZUUwwYU01VGdMdDZnblhMS2ljWWpFRkRaV1BGN3AtQQ?oc=5"
     },
     {
-      "outlet": "Los Tiempos",
-      "logo": "T",
-      "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
-      "quote": "BCB inmoviliza el 3% de depósitos bancarios en bolivianos por 180 días",
-      "date": "8 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHdNY2diMTFVTU12U1ZnZ0ItLUJ2TXphZ2xXZXBRd1RxVEh3S3B1Q3Q0dnpUYVBpdG9vak1mUlNmb0VRS0hRVjQtNUdYdzR3LWxMYmg1R3ZyNVRIZFpFNHRJYTBKeVVNUWZuUnBvaFpMd25tX3V4WjVuLTh5T1U4OXRXZURPeXZ0aW5oVW9nM0prOFdOVlpwWVo3LWN2T0RqU3pXMzRqVzZUNHZkRWF1cWp3?oc=5"
-    },
-    {
       "outlet": "Unitel",
       "logo": "U",
       "favicon": "https://www.google.com/s2/favicons?domain=unitel.bo&sz=64",
       "quote": "BCB dispone la inmovilización del 3% de los depósitos bancarios en bolivianos por 180 días",
       "date": "8 de septiembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVm4yaVlWVUlqb3RwRWI0dVVEWlJlVkRPRVptVjBYb2txaWdUajB5R2NVZGJ3aDNQZjlKOEllc0pCRmV0QzR6dGVfWVhLdGU1VEJGQjZ0bmFJcXdkcS04Zkc3cG1FSGFyREFwQU5ETGpHblkxem5qNTNpUHVCMkxKbkJwV0VnbzUtR1VGWHU0ajJKSmw4VDVNMmJObnNQSTNSZXFHTU1fRWgzdUJJLUxCZ0tad1JPaHdOSmFHdE54NG5JTkVsOFBvejFkNGI1b3Rtbnc?oc=5"
+    },
+    {
+      "outlet": "Los Tiempos",
+      "logo": "T",
+      "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
+      "quote": "BCB inmoviliza el 3% de depósitos bancarios en bolivianos por 180 días",
+      "date": "8 de septiembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHdNY2diMTFVTU12U1ZnZ0ItLUJ2TXphZ2xXZXBRd1RxVEh3S3B1Q3Q0dnpUYVBpdG9vak1mUlNmb0VRS0hRVjQtNUdYdzR3LWxMYmg1R3ZyNVRIZFpFNHRJYTBKeVVNUWZuUnBvaFpMd25tX3V4WjVuLTh5T1U4OXRXZURPeXZ0aW5oVW9nM0prOFdOVlpwWVo3LWN2T0RqU3pXMzRqVzZUNHZkRWF1cWp3?oc=5"
     },
     {
       "outlet": "El Día",
@@ -283,12 +291,12 @@
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5mUWQ5eUJWOHdwaEtvVFY4X1g1MUtnUllreUY2YWtGbWpjdHltWXMwbXhuS01heGx3SXNoTGtIdVJ0dV8zaUdiNk1fdWthT1cwWmE3YTc2ZE8zeU9zMHdWT3RSc3ZMWUhJZFhBSDY2RGd3ZzBMRTRCdjVGQ0Vsa0pZUmR5RXBjOERQYTljWUFXQzdtU2FEVjBTQlowcDVaTnkwQldlN1dmdXRadlhzSl83R041Ynhibml0Z19Bb1NDeWY0NWhVOFo0WVZGWF9zVGFsSWVKblI?oc=5"
     },
     {
-      "outlet": "eju.tv",
-      "logo": "ET",
-      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Fin del ciclo del MAS deja a 1,9 millones de personas en pobreza extrema en el país",
       "date": "6 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTzk1YTVJVGhmeXFiQVZoSUxoNTBRZ0FOeVhtY2FqUUtSSzdENjFERk5rekY5T05FQWp0U3oydlNfSldDSTJPdHo1aHlQWDgta0NaOThmOGxWM0xpUm5jRDgyOVIwQkFCelV0SGJnNzA2WHJvd3FsbE9vRG9sSW9oazAwMnZCaDBCdkdZcGU2QXZIbGVndWFSU3UtS0R4S3g2bHdiUGw1OC1aQQ?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3JRTnNRMl9KeVlHYkJTbjItRlU1UnJzVVQ0QUNYMi1uaWRUaDJJbzlDcFh1RklCalkxNVQ3Unl0TV9rc2xZQlhFcGVGVGNxc3dEVmd1SXhPNDFMUmZJVHpKU3NPVnN4cHdZdDNOQlEtRGZLOU1fUEtnNjBnWktkUnh2ZjdSTUxFRG1fa19GQ2YtUFZPLU5YSUR6N3FFR1pTWEE?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -790,17 +798,17 @@
       "outlet": "Correo del Sur",
       "logo": "CS",
       "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "Bolivia tendrá este año la economía más débil de la región, según el BM",
-      "date": "9 de abril, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0h0RzF6TWpRa2tyc25RSXpWU3BjTGVPTGpyN2k5OXdjSG1XOXBjSmV3UVpPR0daY1pEN3BOZEE0cXhTRXkwZzhsR1UxNmZTZzlJWk81OW1HNFdJUS1CdDhKUkpKbERNeVpKQXRqa3hYdU1ndEc0bVlUM09mWUJyM0ZBWW9zNFhwRHFpek1XVnI5ZmxYcURwMHZhSnMwWUhjSmdxTVQzYlNaSGJMY2RON0ZiV3g0Q1hfSWc?oc=5"
-    },
-    {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
       "quote": "Advierten a electos que el 50-50 traerá responsabilidades",
       "date": "9 de abril, 2026",
       "href": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3hrMUVLT1I2a3hfWG5KRHBUVTNqdnU4Qzc5YTZOTjh1OVdTT0xYc1QyN2NFT3o2Q0ZWdVVRVGRDa1hoTzBwSGl0cWg0UlU5ZUlyTGRlek1ENmpqVFhrN01kY0RqTFJCZnQyb0dmUXZCYVV6NUgzaS1TenVFcGthbXJEcGtSc3RIRW1EMmg1SUJiRzc1cHBaZ2JPWUhPVWZJMHJVYTZYLUQ?oc=5"
+    },
+    {
+      "outlet": "El Potosí",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=elpotosi.net&sz=64",
+      "quote": "Bolivia tendrá este año la economía más débil de la región, según el BM",
+      "date": "9 de abril, 2026",
+      "href": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQTByU2pic1pxaVlxZ2FmcVV6UXFENDU5UHJfcHlWOE1OcXp2aUcycFMxREsxUW5rSjBBMVEyREtzcFpYZlFjajA2RF9KNE5aZ3NVYzl0WWRaTG95c2txdGdaOTBYR0JwczE4U1B2TDYtSWx2b1NBSlViTW5FaGYyRG1jS2ZIN0pZWTdSVzdPRERWbE5kMHpOOFpTcEJxdUtnN0ItNHZvalRGMnJNZS14OGQ5Mnc?oc=5"
     },
     {
       "outlet": "Unitel",
@@ -1019,20 +1027,20 @@
       "href": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejIzM1h5V183VW9WZi15Q2JZdXpMTlp5YjVyTm1OdHZtUnU2UDJOU2lZV1FPbTM5alBLQW0yOWd6NW5wY09EdUh5QnpvREEzaFlvaFJuSjY5QTJLVEdtNGhsa1FqaTNFbldrdkhVZXpUaWQxTllmTlo3WW5FbG5RSmdqU1YwamZKV1RrWmpudDFWYWVJNl9KWENNMEtJOGs?oc=5"
     },
     {
-      "outlet": "eju.tv",
-      "logo": "ET",
-      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
-      "quote": "Electrodomésticos a la baja; mientras los alimentos siguen caros, a pesar de un dólar bajo",
-      "date": "10 de diciembre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdMWUZWUm5BSjhncTZDV3dMUUVfUE56ejE4dm0xaU9YN2JxbWtCRWtHRkIyZWpVX3hvWjQ0WUoydkg2enZsVjhQRmljd0Z4QU1TaVhiUTJWVWttSDJsVlFjcmRBM3A3ajVUWW15NjlCRlhYMFhQcEE3MmNNQWdHMXpDMFlOQ0J3MmJpM0xscjhWZklhUkZzcjlyZHhDOTNBeHYyV2NFRGY4UGZUdEhQbjdB?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Los electrodomésticos van a la baja; mientras los alimentos siguen caros",
       "date": "10 de diciembre, 2025",
       "href": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDBlQThGTlRUV3dFUnRpQko2VkQ1a2xGakNSWGRqVExsNGcyazNYb2Jla21OLU1VSEFxZzl0Nkp2QUdrYTU5eExzbHBWV3hqejVYWkkzVlFSel9ubHUwNzhKVkczamxqSjlmc2g3dlNtSjIyOUs0OVdpY1hINmdVQklna0NBZERoUVE3ZU9HVmgwRDZhM0w0ekNpbDYxVFBJN2ZDOU5IVGstazlvc1E?oc=5"
+    },
+    {
+      "outlet": "eju.tv",
+      "logo": "ET",
+      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
+      "quote": "Electrodomésticos a la baja; mientras los alimentos siguen caros, a pesar de un dólar bajo",
+      "date": "10 de diciembre, 2025",
+      "href": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdMWUZWUm5BSjhncTZDV3dMUUVfUE56ejE4dm0xaU9YN2JxbWtCRWtHRkIyZWpVX3hvWjQ0WUoydkg2enZsVjhQRmljd0Z4QU1TaVhiUTJWVWttSDJsVlFjcmRBM3A3ajVUWW15NjlCRlhYMFhQcEE3MmNNQWdHMXpDMFlOQ0J3MmJpM0xscjhWZklhUkZzcjlyZHhDOTNBeHYyV2NFRGY4UGZUdEhQbjdB?oc=5"
     },
     {
       "outlet": "El Deber",

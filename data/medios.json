@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-11-29T18:57:16.404664+00:00",
-  "total": 298,
+  "actualizado": "2026-11-30T23:50:24.414255+00:00",
+  "total": 299,
   "medios": [
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Presupuesto 2027 plantea un límite de créditos de hasta $us 3.500 millones",
+      "date": "30 de noviembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3VhdElFNkRTOFd5RFUyaTA5cHNHaG53R2NsV3hBLTZISldqcHFweXRVRTZydkotZ19lMk5vMnFicDFWQ1VoYmxVQVJROGtCN1RzZThkNFFHU3QyaHZfQWl2MDdDN18ycjJNWEI2Zl9PYUd3cjQ4YWxaMFlzZm1QdVNpb1BPaVlTdTFRLUVGbThLZDdFaEJQR0xGRF9NZGFqM05r?oc=5"
+    },
     {
       "outlet": "NewsDigitales",
       "logo": "N",
@@ -27,20 +35,20 @@
       "href": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XWElvMDkwWmJBWjBKTmxzU3FvWVZFVzA4Vm01a1kxdEMtWTZCX19XZEZ1OVRUWU1uV05aXzZhSXU1M2syMm9YdF9Mc2tWRm1RTjhoZGo0RnhQYzJNT0dXZS03cThJQXpONTI4Z1IzSlZGYjF6T2Rj?oc=5"
     },
     {
-      "outlet": "El Deber",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "Bolivia recibió solo el 20% de los créditos por $us 3.751 millones avalados en la ALP",
-      "date": "22 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS25IMzZVYmxzNU9CT1l5TW5oODBycG1wTDNFZ3l5QXQyWGdna1FNbnRCbmFoVlNuaDZZRXlWSDdXTHdnZUxPVG1EbHdQcHA0SVFLaFBXVjV4b2tpVkk1QWE0NC0wMWVCUDBSbWRLZ2FkcTJqd2pVTG9xYy0yS2pJTmZIdDJkRVllMFdqREotWVpycWs0bG10ZDFheFVUaE5hU1dtZjFDTTNfUQ?oc=5"
-    },
-    {
       "outlet": "Correo del Sur",
       "logo": "CS",
       "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
       "quote": "ONU: Jóvenes tienen cada vez menos hijos",
       "date": "22 de noviembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Ca1ZROGFjVnpuTG5EUFZOcnR3Q2plbnFsSERfV1FtbDhUNDByejF4M1BheHZDVnNqU1RkcjBLandWUlBGenBDYWZXbG5mYndfMjRoNWdrV1lTbGpoRFFiM3BVa3UxOV90SHF0c3AxcHBnNjBIZ183eDIxU004aVpVUDdnTmpkckpVMHU0Y20?oc=5"
+    },
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Bolivia recibió solo el 20% de los créditos por $us 3.751 millones avalados en la ALP",
+      "date": "22 de noviembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS25IMzZVYmxzNU9CT1l5TW5oODBycG1wTDNFZ3l5QXQyWGdna1FNbnRCbmFoVlNuaDZZRXlWSDdXTHdnZUxPVG1EbHdQcHA0SVFLaFBXVjV4b2tpVkk1QWE0NC0wMWVCUDBSbWRLZ2FkcTJqd2pVTG9xYy0yS2pJTmZIdDJkRVllMFdqREotWVpycWs0bG10ZDFheFVUaE5hU1dtZjFDTTNfUQ?oc=5"
     },
     {
       "outlet": "La Razón",
@@ -347,20 +355,20 @@
       "href": "https://asuntoscentrales.com/aranda-contener-el-dolar-con-reservas-no-es-sostenible/"
     },
     {
-      "outlet": "Prensa Mercosur",
-      "logo": "PM",
-      "favicon": "https://www.google.com/s2/favicons?domain=prensamercosur.org&sz=64",
-      "quote": "BOLIVIA: El dólar retrocede seis veces y el nuevo régimen cambiario empieza a corregir parte del fuerte salto de julio",
-      "date": "12 de agosto, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdEh6a1NTY25oQTV0ZXllZVZFa0k1S0w3alI5Rml5OWY3TmtwZUlXclA1cXFFVFJUVDFPTE5oSFdqc2hMc1JpQ1dvTGZDZVY4bUJrR2pvcndWcDRYOHlYMUxmY0JvMjdTdW91cUNlSW5pZU44T211cGd1U0VSbHpiZjRMZ1lPOHZZZkhjdnk5T3NtVVV0NVZ4WWY1cGV5aGdXYm1OTDh2V2tjQ3ZkSENjb0JzbWNZYS1ScWo5Nm1EM25VVUpHSG1VemVKYmdpcDU1MG51THNFdlZLVmlrM1pycGVRX1ZMQS1tRXM2WA?oc=5"
-    },
-    {
       "outlet": "Economy",
       "logo": "E",
       "favicon": "https://www.google.com/s2/favicons?domain=economy.com.bo&sz=64",
       "quote": "Créditos externos impulsan la baja del dólar, según Tomianovic",
       "date": "12 de agosto, 2026",
       "href": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2tzUjRZQnFzazU2VWVodEhOaHJ1ay1pbEF6em5zTEdDU3FqLXNPQkRXUkozSk1MOWcydTJ5Z1E4NkkwaXdfOTBJN1F2SWlodFRLZ2NzNmlSOVU5RXVnUEFobGdjRm9tOHJzMWhrT24wQkJQRFlQd1JUTl96M3JDN1ZUUG1faDQ?oc=5"
+    },
+    {
+      "outlet": "Prensa Mercosur",
+      "logo": "PM",
+      "favicon": "https://www.google.com/s2/favicons?domain=prensamercosur.org&sz=64",
+      "quote": "BOLIVIA: El dólar retrocede seis veces y el nuevo régimen cambiario empieza a corregir parte del fuerte salto de julio",
+      "date": "12 de agosto, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdEh6a1NTY25oQTV0ZXllZVZFa0k1S0w3alI5Rml5OWY3TmtwZUlXclA1cXFFVFJUVDFPTE5oSFdqc2hMc1JpQ1dvTGZDZVY4bUJrR2pvcndWcDRYOHlYMUxmY0JvMjdTdW91cUNlSW5pZU44T211cGd1U0VSbHpiZjRMZ1lPOHZZZkhjdnk5T3NtVVV0NVZ4WWY1cGV5aGdXYm1OTDh2V2tjQ3ZkSENjb0JzbWNZYS1ScWo5Nm1EM25VVUpHSG1VemVKYmdpcDU1MG51THNFdlZLVmlrM1pycGVRX1ZMQS1tRXM2WA?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1275,20 +1283,20 @@
       "href": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGdqWGtwemNhTWFsMFZJUjlHUXN2TGlJdDR2YkhybnhrY1NWQWJxd3J5RUtYZ0RTUWRwT0VJbjNZanFwd0JRdy1KQzJkYzVxelBJVkVTVHFuOXNMbnV1QXNjNVExMGp4Y2FlRXJOdzZfREVqTjRDQlBfLU0zMHlqenRYY1ZjNURVWUtsbA?oc=5"
     },
     {
-      "outlet": "Público.bo",
-      "logo": "P",
-      "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
-      "quote": "¿Cuánto importa la libertad y la tolerancia? Sobre el Nobel de Economía 2025",
-      "date": "14 de octubre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTFLTHlXS1pPOF8xMzFQQV9ZUE4zY0MzbFNuWTR2Z0N3NFdUV21PWldXbzExekQ2MkR1bzFRSWJ4U0hmMVJpRWdhUXJQeWZBVGtkdUhlLXVablhja0VlMy1kTUU2Wkh5aGpBdERhbmJhWnloY1hMaGJpWTVybHA4QjRqUWRlWk1ldG40NHdCeDQ0NWhjUjhxQW92R0lNenpDTno0VA?oc=5"
-    },
-    {
       "outlet": "Economy",
       "logo": "E",
       "favicon": "https://www.google.com/s2/favicons?domain=economy.com.bo&sz=64",
       "quote": "El dilema de cerrar o transformar las empresas públicas",
       "date": "14 de octubre, 2025",
       "href": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5WHNSWlR4ek9NVDY3dE5qbkNHTXMtU1VidVNDeUp0VjNLSm9qdldhZlJUdkEtQ1RIc2Y2eVFVZzdLcUk0M1RDSVpNNWU4Mkt6Zk9VeU9qMnl0anFhcU1wdkJoOA?oc=5"
+    },
+    {
+      "outlet": "Público.bo",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
+      "quote": "¿Cuánto importa la libertad y la tolerancia? Sobre el Nobel de Economía 2025",
+      "date": "14 de octubre, 2025",
+      "href": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTFLTHlXS1pPOF8xMzFQQV9ZUE4zY0MzbFNuWTR2Z0N3NFdUV21PWldXbzExekQ2MkR1bzFRSWJ4U0hmMVJpRWdhUXJQeWZBVGtkdUhlLXVablhja0VlMy1kTUU2Wkh5aGpBdERhbmJhWnloY1hMaGJpWTVybHA4QjRqUWRlWk1ldG40NHdCeDQ0NWhjUjhxQW92R0lNenpDTno0VA?oc=5"
     },
     {
       "outlet": "Correo del Sur",
@@ -1915,20 +1923,20 @@
       "href": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWG5nZjBaMDJidWdlNElJbHk1VXBxOFd1UjlJQmlqemJReVJpX3ZySFJXUUROeHdEckd4aVNLN2pjM0hXRmhsWGdCM2dqdWdjWFhWbU5DSWRRekpkdjJtMzFPa0lneHlIamJBR0VCYnc5bkthZlNUZEJZZVIzZUoxOFNBcm04MkplNkJxUTVyUnpsRURPaFIzT0pkbEp1V3BDQzlUMlBxdV8wSk4xU1JldVZVS1NqaXBCOUhpWjlXNF82ZXhJNHIyMw?oc=5"
     },
     {
-      "outlet": "Unitel",
-      "logo": "U",
-      "favicon": "https://www.google.com/s2/favicons?domain=unitel.bo&sz=64",
-      "quote": "Estos son los 25 productos que más subieron de precio el último año, según un estudio de Populi",
-      "date": "9 de abril, 2025",
-      "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTW9xY3c3QjItaGV1VUFxNjAtQTZLb3FYY0lfRldHMGR5djd1VDFDNWJUX01VR2QwbnlRRVFxMDQ0TkotdnBfTWc3d2tHM0lTa1NYZzZ0bFp4MkgtOEVZNFlVcERxMzR5MVc3T1NDZEhSMXhWaGZ5Z2F3b3lFUEV1dG40VUdLRnBrZjFlTnpNam9uc3RyNzBrSFpwLTFnLUxEVU5tUV80ZkREOWhKdGhzN3FtR0E3STNfeFlSUW40RkV5SGItMHFXd3VJY01pODNhMzkwb3lKdmg?oc=5"
-    },
-    {
       "outlet": "La Patria",
       "logo": "P",
       "favicon": "https://www.google.com/s2/favicons?domain=lapatria.bo&sz=64",
       "quote": "Aumento de precios esenciales en Bolivia: un estudio evidencia incrementos del 79%",
       "date": "9 de abril, 2025",
       "href": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWRaRURsV19nQjRSQktKZ0dHcXJXMGtWQmdIbG1DWDE4M3BtdjNYRjZ2aWtDY3ZPUW96bE8tNHBPam13WENpM3UxMm5xVnZjQkRpWkJaUDVtWDdaUW5LWkdPVUk4T1NCRWdGZU81dm1EQ2RZd0JOUWxsUWpvNG4zTEdldkh6TFVqV0h5S0ZERW1VQVNIYUlWZmd3R1VGS2tNM2pSQk53WHFPblBSSmZUa1VFb0I1THE2?oc=5"
+    },
+    {
+      "outlet": "Unitel",
+      "logo": "U",
+      "favicon": "https://www.google.com/s2/favicons?domain=unitel.bo&sz=64",
+      "quote": "Estos son los 25 productos que más subieron de precio el último año, según un estudio de Populi",
+      "date": "9 de abril, 2025",
+      "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTW9xY3c3QjItaGV1VUFxNjAtQTZLb3FYY0lfRldHMGR5djd1VDFDNWJUX01VR2QwbnlRRVFxMDQ0TkotdnBfTWc3d2tHM0lTa1NYZzZ0bFp4MkgtOEVZNFlVcERxMzR5MVc3T1NDZEhSMXhWaGZ5Z2F3b3lFUEV1dG40VUdLRnBrZjFlTnpNam9uc3RyNzBrSFpwLTFnLUxEVU5tUV80ZkREOWhKdGhzN3FtR0E3STNfeFlSUW40RkV5SGItMHFXd3VJY01pODNhMzkwb3lKdmg?oc=5"
     },
     {
       "outlet": "El Deber",

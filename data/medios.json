@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-11-30T23:50:24.414255+00:00",
-  "total": 299,
+  "actualizado": "2026-12-02T08:22:31.544662+00:00",
+  "total": 303,
   "medios": [
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "El reloj demográfico corre y Bolivia puede perder su mejor oportunidad en el campo laboral",
+      "date": "1 de diciembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3ZPa2tiOUM5VXZhM3YwRGhBQlBKOXpIaWI3WV8xc0hBWVNxclQxQWw0QktRbVpoVkFsVkZ1MzRwZ25OMHlLelVPbEVsazNmUUpYbDJvSms1cXY3bmxENG5pLUR0a3o5d2EtZmJHbHlJLV9hdVlPbE9rQVN2WFpqYkFLR00yZ2kwZ2JEeUFUX3BWdlVzSXFUQUNhOGo1QW5teHV2OTA1blZNVlkxQmdFRjJtbUJkdVpMY2lJ?oc=5"
+    },
     {
       "outlet": "El Deber",
       "logo": "D",
@@ -17,6 +25,14 @@
       "quote": "Un policía federal, acusado de proteger a una organización que traficaba cocaína desde Bolivia",
       "date": "27 de noviembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRXFCM3BhblBiSldyMXVnTDdlUmdVSk9VMmMtT1E3TjRrczZvbFpBR0dnS1VBLUVnOEtwdTBLc0ZDbkhSTzBtdGlmV2dpNURiUGZJT25ZMWQ0WjNSdzZwc3duUkdYdWl0RlVNakxrM0x6NUY4a2hvUGxqWFdwVDNfVkl5MkdkMmlwbEVEUUlmQnluU2gyVkJEeWpLWUxXc2txcU5QcXpNajhKUExCOTVLZVdVdktzcFNySXZNSTR6S2doVmEycjd1OE5WQ0dOUld0QnpnbjJ0VDE2UQ?oc=5"
+    },
+    {
+      "outlet": "Infobae",
+      "logo": "I",
+      "favicon": "https://www.google.com/s2/favicons?domain=infobae.com&sz=64",
+      "quote": "Un sargento de la Federal quedó imputado por formar parte de una red narco que traficaba cocaína desde Bolivia",
+      "date": "26 de noviembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTjdIaGdUU1N6andYRjNUaU9ISXU3cVdUVXkzR0dvbnJNTjYwUW9IOW9CWnhJU1Y2MHo4RXFmSGhON3lnaVNRQmNMNHhmLTZPa1AyZUs3UFdOZFk1N0czYjZGR3k5TTlHY2JZRGt4eHZEQW11X09TY2NxOS14UkVKbENyQ0JGbTFNSnYzdVFtN0N1YmRUT09hd0UzcU53bVpKUzNVTlRad3U0N25LYTYzalB0Wi15UEFtSHlJNEJfX1U0RF9qRkNvTk5KQzBYZ2ViaVBRNFRYSXZTa2xWa253a3BWRHo3QzF1bFhhbHZxZTBfeWwwTVI0RmhB0gGUAkFVX3lxTE40dC1hQk5LZDN5UC1VZFNVOHdDYW5yZ29abjRGVnVZSl9QckZPbS1sUWoxaUYzQ3lfLVBjZVRocnBWM2tsZnZFanQxRVJGTG53QlRYWTFRRURrRlROcV9VRXpKUHR5REM5VjhkeC14eThLYmJzTDRQbmh3elpxOTJ5bjFwMnZkNVBRUGgtUEVXd3VUeG1nMEtnMnlNanhpSUlKQzdqRVNjTUM5bzlZbmFhS01HalVNNkFBZEVETVZwVDFtVGJBZGFHcURNVm0yTFd6Ni1UcFY1YVhmdmMweFh4WWlrSWxsSXAwWk5lUjNKSlN6TGZNTG03UDc0cG1vMGhNc2lac3U1cDdOQmU0TDBDZWkzeQ?oc=5"
     },
     {
       "outlet": "Diario Neuquino",
@@ -166,17 +182,17 @@
       "outlet": "Correo del Sur",
       "logo": "CS",
       "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "¿Qué necesita Bolivia para alcanzar el ritmo de crecimiento de la región?",
+      "quote": "La prioridad para los fondos del FMI será reforzar reservas y pagar la deuda externa, sostiene economista",
       "date": "12 de octubre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdG95eFlaWWVIUzlqci1fTHNMTkRydTR6TnFqM29lQTF2WkdUMHlqLTVSeDByeHc5THlxWV9IeTR0NXhUM2VrU3B2dk1LUFEyQ25Mc19lZFJ0eVEzM0pGT2ktVmU2S2g1aE14NUZROXVnWng3cTI2b0JfVW51b0IxbEVDMFE5VUR5WWZEaVA0MF9uYk9XWGd6eGx5S3phdUpTNFZLcUpiNzBHSi1ycVc3cU1yR2ozTm5VTjNV?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLV9kYjdlQVJ0enJ0bDAyYWpqQmlZZS1zdjM1SmVMNVdRWVdWRldITUpmM2pnLVA0bGNudU9MMG5jdG42Z0gybWNCTGlZVUJfeU8zMUV4WE9tb1BITnVYZkpWQ1BBOVJvTHRTQXhORDRTTktXa1JIWHp3dHM2WTRvQlVCMlFHOVo5WnFHTlA5a2FXVTJMNGdjck5GNGcydTlWNG1ZQ3FkVXFlejdDQUY4NXJTcnMwd3AxQW9rMU54TDVocDd0S285T2FJNXMtZU5RSUNHbGU5QXRnd2pxSmphT3RjS0RQbG8?oc=5"
     },
     {
       "outlet": "Correo del Sur",
       "logo": "CS",
       "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "La prioridad para los fondos del FMI será reforzar reservas y pagar la deuda externa, sostiene economista",
+      "quote": "¿Qué necesita Bolivia para alcanzar el ritmo de crecimiento de la región?",
       "date": "12 de octubre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLV9kYjdlQVJ0enJ0bDAyYWpqQmlZZS1zdjM1SmVMNVdRWVdWRldITUpmM2pnLVA0bGNudU9MMG5jdG42Z0gybWNCTGlZVUJfeU8zMUV4WE9tb1BITnVYZkpWQ1BBOVJvTHRTQXhORDRTTktXa1JIWHp3dHM2WTRvQlVCMlFHOVo5WnFHTlA5a2FXVTJMNGdjck5GNGcydTlWNG1ZQ3FkVXFlejdDQUY4NXJTcnMwd3AxQW9rMU54TDVocDd0S285T2FJNXMtZU5RSUNHbGU5QXRnd2pxSmphT3RjS0RQbG8?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdG95eFlaWWVIUzlqci1fTHNMTkRydTR6TnFqM29lQTF2WkdUMHlqLTVSeDByeHc5THlxWV9IeTR0NXhUM2VrU3B2dk1LUFEyQ25Mc19lZFJ0eVEzM0pGT2ktVmU2S2g1aE14NUZROXVnWng3cTI2b0JfVW51b0IxbEVDMFE5VUR5WWZEaVA0MF9uYk9XWGd6eGx5S3phdUpTNFZLcUpiNzBHSi1ycVc3cU1yR2ozTm5VTjNV?oc=5"
     },
     {
       "outlet": "Correo del Sur",
@@ -891,6 +907,14 @@
       "href": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTR1elZXR0R1eUdLVkZMbmt1d1B4ZkhQcTRNR0QzRlBZVzJYaEZvZDZYZWJyMzJBQWU4WVRwNy16X25pc2RxQnZuNEJzejhQNmpJbEJEVGlFd1dTX2R3Z1d4all1UUFueFFsMjlQQmFfQnRYM2ZkS2JvY01BYjNuZFo4elF0N2FsTXNhVl9Hb1dhRTU0NW9QRklEMjM?oc=5"
     },
     {
+      "outlet": "Oxígeno",
+      "logo": "O",
+      "favicon": "https://www.google.com/s2/favicons?domain=oxigeno.bo&sz=64",
+      "quote": "“El error de Bolivia es querer refundarlo todo” | Erika Brockmann | Palabras Mayores | Episodio 42",
+      "date": "24 de febrero, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlRLbUVoOVNfRU1zS0pyYkpvX0d0MjFDd0RVaWFlcVNFZlR3aGJPSUd2UXBST2hVbmRPQVhMai1OUVJmTW9wZ3dOdDBncEdicktFRkpqZmZBNzNKbjJQU3phOVF5Vkw2N2ZubDdmRE5jSVBMRzRvcWtsdWcyUnJ3X2RBOF9OeXl6R3FUREZxTXdhTkNoSktKQVhVT2ZOZjljTEE?oc=5"
+    },
+    {
       "outlet": "Público.bo",
       "logo": "P",
       "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
@@ -1462,6 +1486,14 @@
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "¿Hubo un golpe de Estado en Bolivia?",
+      "date": "1 de septiembre, 2025",
+      "href": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VT2JBbmxyazBJS0FzX2VxeWhVN0ppMUJYMi1GT3JpalNwV3FzWUlxNjl3cnNVeWdxTFhnbkFJMnVTLXBvVjlqYUxkTFdwM2JoNWJtOGNiRzh4TnM2REtIaldpN0daMy1idkFNOEY1N25jV2lxS25TR1lESU9Pdw?oc=5"
+    },
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Balance monetario: ¿La emisión y la inflación afectaron al sistema financiero?",
       "date": "26 de agosto, 2025",
       "href": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeUdzLXBKUll2WDZENDlvM0pON0RpODlKTVBJdi15bkNZSkRMS05FRFhIdnRsZ3VZMUcxU25rS2t0VzBEcVNoQXA2UkhNWTMxRDExWE5yY3BJa1ZMRzE1M1czNGhwcTAzaXA4ZXJMSGVZc3ZveEVRTnNqN1VqcXVzNzI5UV9qLS1zU0FmU29VTDVnRkFsX2tISVZyYW84ekJsb1pYMjVLWHBwZ3JsenhSQXlBWQ?oc=5"
@@ -1627,14 +1659,6 @@
       "href": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXFtaFdrcjBIZVNtdUw5alNHektPaURzUjZZS0s5Q3FwRVpONTJiSjZfZ1dVci11bVk4Vi1SYjd3akdxNUhsamRLQUpFdXA1WG5BNENnRGpOVHJIeGhHU05pYnhxSXJYSUVuUk9PVzJNcGlER2NtWWhBYzFLRzdfNElBSjZjVy1rc0JiaXhuc2dSUFY2cjZmcDJPQQ?oc=5"
     },
     {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "Vuelve a subir el dólar paralelo en Bolivia, luego de una breve caída",
-      "date": "3 de julio, 2025",
-      "href": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFVVekFlejZGcjJrbnhfUHNqNnBDMTd1ZW1GNnBjR3J6RXlKMFZKTC1wb1dhVGdCQmtWTlkxOHkwczFXc2hfWFc0cWpqVW9JaWJ3X3hCLUZXRjE4bXJ5Q3drNFhRbWlBQ1U0QzdYbGY5akpFRGhLa2pqSUVoS3d4LTlIVm1KbWJVMEtLcEV1ZC1oYUVOXzgyLVlkVXhQQ0hBTGtCWVpVdW9ZUjZQZHVTVWJZdzVjRlE?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
@@ -1649,6 +1673,14 @@
       "quote": "El dólar paralelo vuelve a superar los Bs 15 en Bolivia tras breve caída",
       "date": "3 de julio, 2025",
       "href": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVJ4Vmw0TDFNUFB4Yy1sUG1RbnhsLXRWdUk1UjFSRGFzWXk1Sl9zbm5ZYVhfR3V1dWpTWUhBZUlfQVZ3a1RxSjZuUzJKYlRjS2F6UGNJZ05FTk1aMFIyV3U4bEtBblhqM3RjcWZpYTM5QUFXck5HZmFjc2JOaXJ5WVJidVpFNkg0Z0JVcVhDSnB4RVItQnpCWHlmS3o3YzA4Q0EzN3BKYU1lOXRjS1FV?oc=5"
+    },
+    {
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "quote": "Vuelve a subir el dólar paralelo en Bolivia, luego de una breve caída",
+      "date": "3 de julio, 2025",
+      "href": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFVVekFlejZGcjJrbnhfUHNqNnBDMTd1ZW1GNnBjR3J6RXlKMFZKTC1wb1dhVGdCQmtWTlkxOHkwczFXc2hfWFc0cWpqVW9JaWJ3X3hCLUZXRjE4bXJ5Q3drNFhRbWlBQ1U0QzdYbGY5akpFRGhLa2pqSUVoS3d4LTlIVm1KbWJVMEtLcEV1ZC1oYUVOXzgyLVlkVXhQQ0hBTGtCWVpVdW9ZUjZQZHVTVWJZdzVjRlE?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1923,20 +1955,20 @@
       "href": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWG5nZjBaMDJidWdlNElJbHk1VXBxOFd1UjlJQmlqemJReVJpX3ZySFJXUUROeHdEckd4aVNLN2pjM0hXRmhsWGdCM2dqdWdjWFhWbU5DSWRRekpkdjJtMzFPa0lneHlIamJBR0VCYnc5bkthZlNUZEJZZVIzZUoxOFNBcm04MkplNkJxUTVyUnpsRURPaFIzT0pkbEp1V3BDQzlUMlBxdV8wSk4xU1JldVZVS1NqaXBCOUhpWjlXNF82ZXhJNHIyMw?oc=5"
     },
     {
-      "outlet": "La Patria",
-      "logo": "P",
-      "favicon": "https://www.google.com/s2/favicons?domain=lapatria.bo&sz=64",
-      "quote": "Aumento de precios esenciales en Bolivia: un estudio evidencia incrementos del 79%",
-      "date": "9 de abril, 2025",
-      "href": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWRaRURsV19nQjRSQktKZ0dHcXJXMGtWQmdIbG1DWDE4M3BtdjNYRjZ2aWtDY3ZPUW96bE8tNHBPam13WENpM3UxMm5xVnZjQkRpWkJaUDVtWDdaUW5LWkdPVUk4T1NCRWdGZU81dm1EQ2RZd0JOUWxsUWpvNG4zTEdldkh6TFVqV0h5S0ZERW1VQVNIYUlWZmd3R1VGS2tNM2pSQk53WHFPblBSSmZUa1VFb0I1THE2?oc=5"
-    },
-    {
       "outlet": "Unitel",
       "logo": "U",
       "favicon": "https://www.google.com/s2/favicons?domain=unitel.bo&sz=64",
       "quote": "Estos son los 25 productos que más subieron de precio el último año, según un estudio de Populi",
       "date": "9 de abril, 2025",
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTW9xY3c3QjItaGV1VUFxNjAtQTZLb3FYY0lfRldHMGR5djd1VDFDNWJUX01VR2QwbnlRRVFxMDQ0TkotdnBfTWc3d2tHM0lTa1NYZzZ0bFp4MkgtOEVZNFlVcERxMzR5MVc3T1NDZEhSMXhWaGZ5Z2F3b3lFUEV1dG40VUdLRnBrZjFlTnpNam9uc3RyNzBrSFpwLTFnLUxEVU5tUV80ZkREOWhKdGhzN3FtR0E3STNfeFlSUW40RkV5SGItMHFXd3VJY01pODNhMzkwb3lKdmg?oc=5"
+    },
+    {
+      "outlet": "La Patria",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=lapatria.bo&sz=64",
+      "quote": "Aumento de precios esenciales en Bolivia: un estudio evidencia incrementos del 79%",
+      "date": "9 de abril, 2025",
+      "href": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWRaRURsV19nQjRSQktKZ0dHcXJXMGtWQmdIbG1DWDE4M3BtdjNYRjZ2aWtDY3ZPUW96bE8tNHBPam13WENpM3UxMm5xVnZjQkRpWkJaUDVtWDdaUW5LWkdPVUk4T1NCRWdGZU81dm1EQ2RZd0JOUWxsUWpvNG4zTEdldkh6TFVqV0h5S0ZERW1VQVNIYUlWZmd3R1VGS2tNM2pSQk53WHFPblBSSmZUa1VFb0I1THE2?oc=5"
     },
     {
       "outlet": "El Deber",

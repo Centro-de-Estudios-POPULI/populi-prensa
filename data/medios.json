@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T08:22:31.544662+00:00",
-  "total": 303,
+  "actualizado": "2026-12-03T13:01:03.804339+00:00",
+  "total": 304,
   "medios": [
     {
       "outlet": "El Deber",
@@ -51,14 +51,6 @@
       "href": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XWElvMDkwWmJBWjBKTmxzU3FvWVZFVzA4Vm01a1kxdEMtWTZCX19XZEZ1OVRUWU1uV05aXzZhSXU1M2syMm9YdF9Mc2tWRm1RTjhoZGo0RnhQYzJNT0dXZS03cThJQXpONTI4Z1IzSlZGYjF6T2Rj?oc=5"
     },
     {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "ONU: Jóvenes tienen cada vez menos hijos",
-      "date": "22 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Ca1ZROGFjVnpuTG5EUFZOcnR3Q2plbnFsSERfV1FtbDhUNDByejF4M1BheHZDVnNqU1RkcjBLandWUlBGenBDYWZXbG5mYndfMjRoNWdrV1lTbGpoRFFiM3BVa3UxOV90SHF0c3AxcHBnNjBIZ183eDIxU004aVpVUDdnTmpkckpVMHU0Y20?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
@@ -67,12 +59,28 @@
       "href": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS25IMzZVYmxzNU9CT1l5TW5oODBycG1wTDNFZ3l5QXQyWGdna1FNbnRCbmFoVlNuaDZZRXlWSDdXTHdnZUxPVG1EbHdQcHA0SVFLaFBXVjV4b2tpVkk1QWE0NC0wMWVCUDBSbWRLZ2FkcTJqd2pVTG9xYy0yS2pJTmZIdDJkRVllMFdqREotWVpycWs0bG10ZDFheFVUaE5hU1dtZjFDTTNfUQ?oc=5"
     },
     {
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "quote": "ONU: Jóvenes tienen cada vez menos hijos",
+      "date": "22 de noviembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Ca1ZROGFjVnpuTG5EUFZOcnR3Q2plbnFsSERfV1FtbDhUNDByejF4M1BheHZDVnNqU1RkcjBLandWUlBGenBDYWZXbG5mYndfMjRoNWdrV1lTbGpoRFFiM3BVa3UxOV90SHF0c3AxcHBnNjBIZ183eDIxU004aVpVUDdnTmpkckpVMHU0Y20?oc=5"
+    },
+    {
       "outlet": "La Razón",
       "logo": "R",
       "favicon": "https://www.google.com/s2/favicons?domain=larazon.bo&sz=64",
       "quote": "La Paz archivos",
       "date": "16 de noviembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY19WZUt5MmRsNXRxVDhlNE0xeXhOd2JIMXd2TFVaaERqd3dnaUJiclljUTFXMmhZY2s1aW1TR3k2enFRUVNVb3laX1poazhMWnRxUkREd3BGNTdTXzBuVDluRUM3bUdoODQxdlRaZlAwbTlybEZMaDl3WnVUWk52Rkp3QnBMc2lLTjdHZ3lSM2NwMXZzVG1ySnNPUXNWVW9pLUFNU3RxMjZiX29yaXJjLXluVFV2MEdNMm5iOThfYzhOMzlzOHN6XzRIMDd6eTk1MVBHVEZEMVFidWxvRE9pdXdHbVBrUHp2aXc?oc=5"
+    },
+    {
+      "outlet": "Noticias Fides",
+      "logo": "NF",
+      "favicon": "https://www.google.com/s2/favicons?domain=noticiasfides.com&sz=64",
+      "quote": "La construcción se deteriora: empresas debilitadas con altos niveles de sobreendeudamiento enfrentan la crisis",
+      "date": "15 de noviembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTnVZN2d3Rk9CWmFFdnBSblNjVWstenNmdEREY1NaSlQ4UmlaS29La09MR1NucVNKM2ozNEhfRVk2MFFwN3dEZk82U2hUUnpSZDFBN2MyZTF6VWlqcWVjMWh1a1BSZWdjSEpqMmxNQ2xJb1ZQSWpIazR6MjBmenMxOVgtT0c5NGx6bE1GeldJQjJrbWhUR0g4a0l5YWhYbTZXY2E3VnBlVGVvWGtFT19NSER1djBsMDdsVXZFbjNoQzNBTkxjZkhvRmpYeS1IWkRoZW1VWjBuRHR1WTZFU2RESThn?oc=5"
     },
     {
       "outlet": "Correo del Sur",
@@ -283,6 +291,14 @@
       "href": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41X2Y1WmVMNDg5Ujl5b0hnS0J6dGpib2hlZXJCOG0zeEdZQjVXRm1TcFRMR1o1UFRJWXpWbWdocEJqQnZmTE5qX1h2RkZzMFhZN1dQdVFkellIelg2UjJLbV9YWVpUWmxhdmJSLWk4ZVlFV3oyUUwyeXlDN00?oc=5"
     },
     {
+      "outlet": "El Día",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
+      "quote": "Medida ante el dólar y la inflación: BCB inmoviliza 3 % de los depósitos en bolivianos en la banca",
+      "date": "8 de septiembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5mUWQ5eUJWOHdwaEtvVFY4X1g1MUtnUllreUY2YWtGbWpjdHltWXMwbXhuS01heGx3SXNoTGtIdVJ0dV8zaUdiNk1fdWthT1cwWmE3YTc2ZE8zeU9zMHdWT3RSc3ZMWUhJZFhBSDY2RGd3ZzBMRTRCdjVGQ0Vsa0pZUmR5RXBjOERQYTljWUFXQzdtU2FEVjBTQlowcDVaTnkwQldlN1dmdXRadlhzSl83R041Ynhibml0Z19Bb1NDeWY0NWhVOFo0WVZGWF9zVGFsSWVKblI?oc=5"
+    },
+    {
       "outlet": "Público.bo",
       "logo": "P",
       "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
@@ -305,14 +321,6 @@
       "quote": "BCB dispone la inmovilización del 3% de los depósitos bancarios en bolivianos por 180 días",
       "date": "8 de septiembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVm4yaVlWVUlqb3RwRWI0dVVEWlJlVkRPRVptVjBYb2txaWdUajB5R2NVZGJ3aDNQZjlKOEllc0pCRmV0QzR6dGVfWVhLdGU1VEJGQjZ0bmFJcXdkcS04Zkc3cG1FSGFyREFwQU5ETGpHblkxem5qNTNpUHVCMkxKbkJwV0VnbzUtR1VGWHU0ajJKSmw4VDVNMmJObnNQSTNSZXFHTU1fRWgzdUJJLUxCZ0tad1JPaHdOSmFHdE54NG5JTkVsOFBvejFkNGI1b3Rtbnc?oc=5"
-    },
-    {
-      "outlet": "El Día",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
-      "quote": "Medida ante el dólar y la inflación: BCB inmoviliza 3 % de los depósitos en bolivianos en la banca",
-      "date": "8 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5mUWQ5eUJWOHdwaEtvVFY4X1g1MUtnUllreUY2YWtGbWpjdHltWXMwbXhuS01heGx3SXNoTGtIdVJ0dV8zaUdiNk1fdWthT1cwWmE3YTc2ZE8zeU9zMHdWT3RSc3ZMWUhJZFhBSDY2RGd3ZzBMRTRCdjVGQ0Vsa0pZUmR5RXBjOERQYTljWUFXQzdtU2FEVjBTQlowcDVaTnkwQldlN1dmdXRadlhzSl83R041Ynhibml0Z19Bb1NDeWY0NWhVOFo0WVZGWF9zVGFsSWVKblI?oc=5"
     },
     {
       "outlet": "eju.tv",

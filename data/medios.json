@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-03T13:01:03.804339+00:00",
-  "total": 304,
+  "actualizado": "2026-12-03T21:24:25.316138+00:00",
+  "total": 305,
   "medios": [
+    {
+      "outlet": "Noticias Fides",
+      "logo": "NF",
+      "favicon": "https://www.google.com/s2/favicons?domain=noticiasfides.com&sz=64",
+      "quote": "La UPSA presentó el observatorio de libertad económica para analizar el impacto de las normas en el desarrollo del país",
+      "date": "3 de diciembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdlNVeDRBMW45aDJtUjdoS1k0WGhQZ3J2NV9uNEJtUUloS3p5UThwaWJmX0oxamNZUWlnckttd3pqa2lGa3VJb08tMEFPZndxRkRVZ3BXMTlULVJSbWx2SnVLd1FlYk1YSWpnc1lEeTZMNHpXZW5tN0lOZmxJdlFOZnlNVE95UlhfaHFTLUxZQU5HbElzZFA5eHRfd0s0cGR2bFRhUDI3WVpfU1hnY2NyOGhoMHVDcnZmMHNlWkoxdzlIbS1vcV9SdnNXZnJYTGxkVXpTeEdJTTJnWWVWbVVHV1NheXdMWndG?oc=5"
+    },
     {
       "outlet": "El Deber",
       "logo": "D",
@@ -291,12 +299,12 @@
       "href": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41X2Y1WmVMNDg5Ujl5b0hnS0J6dGpib2hlZXJCOG0zeEdZQjVXRm1TcFRMR1o1UFRJWXpWbWdocEJqQnZmTE5qX1h2RkZzMFhZN1dQdVFkellIelg2UjJLbV9YWVpUWmxhdmJSLWk4ZVlFV3oyUUwyeXlDN00?oc=5"
     },
     {
-      "outlet": "El Día",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
-      "quote": "Medida ante el dólar y la inflación: BCB inmoviliza 3 % de los depósitos en bolivianos en la banca",
+      "outlet": "Los Tiempos",
+      "logo": "T",
+      "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
+      "quote": "BCB inmoviliza el 3% de depósitos bancarios en bolivianos por 180 días",
       "date": "8 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5mUWQ5eUJWOHdwaEtvVFY4X1g1MUtnUllreUY2YWtGbWpjdHltWXMwbXhuS01heGx3SXNoTGtIdVJ0dV8zaUdiNk1fdWthT1cwWmE3YTc2ZE8zeU9zMHdWT3RSc3ZMWUhJZFhBSDY2RGd3ZzBMRTRCdjVGQ0Vsa0pZUmR5RXBjOERQYTljWUFXQzdtU2FEVjBTQlowcDVaTnkwQldlN1dmdXRadlhzSl83R041Ynhibml0Z19Bb1NDeWY0NWhVOFo0WVZGWF9zVGFsSWVKblI?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHdNY2diMTFVTU12U1ZnZ0ItLUJ2TXphZ2xXZXBRd1RxVEh3S3B1Q3Q0dnpUYVBpdG9vak1mUlNmb0VRS0hRVjQtNUdYdzR3LWxMYmg1R3ZyNVRIZFpFNHRJYTBKeVVNUWZuUnBvaFpMd25tX3V4WjVuLTh5T1U4OXRXZURPeXZ0aW5oVW9nM0prOFdOVlpwWVo3LWN2T0RqU3pXMzRqVzZUNHZkRWF1cWp3?oc=5"
     },
     {
       "outlet": "Público.bo",
@@ -307,20 +315,20 @@
       "href": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbHdOSXo0ekhwcm9LZlIwUU8teFdjUGlRc0J3bFdCeURBVWtIbVg4a1ZVMjJfMnFXaGRZUUwwYU01VGdMdDZnblhMS2ljWWpFRkRaV1BGN3AtQQ?oc=5"
     },
     {
-      "outlet": "Los Tiempos",
-      "logo": "T",
-      "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
-      "quote": "BCB inmoviliza el 3% de depósitos bancarios en bolivianos por 180 días",
-      "date": "8 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHdNY2diMTFVTU12U1ZnZ0ItLUJ2TXphZ2xXZXBRd1RxVEh3S3B1Q3Q0dnpUYVBpdG9vak1mUlNmb0VRS0hRVjQtNUdYdzR3LWxMYmg1R3ZyNVRIZFpFNHRJYTBKeVVNUWZuUnBvaFpMd25tX3V4WjVuLTh5T1U4OXRXZURPeXZ0aW5oVW9nM0prOFdOVlpwWVo3LWN2T0RqU3pXMzRqVzZUNHZkRWF1cWp3?oc=5"
-    },
-    {
       "outlet": "Unitel",
       "logo": "U",
       "favicon": "https://www.google.com/s2/favicons?domain=unitel.bo&sz=64",
       "quote": "BCB dispone la inmovilización del 3% de los depósitos bancarios en bolivianos por 180 días",
       "date": "8 de septiembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVm4yaVlWVUlqb3RwRWI0dVVEWlJlVkRPRVptVjBYb2txaWdUajB5R2NVZGJ3aDNQZjlKOEllc0pCRmV0QzR6dGVfWVhLdGU1VEJGQjZ0bmFJcXdkcS04Zkc3cG1FSGFyREFwQU5ETGpHblkxem5qNTNpUHVCMkxKbkJwV0VnbzUtR1VGWHU0ajJKSmw4VDVNMmJObnNQSTNSZXFHTU1fRWgzdUJJLUxCZ0tad1JPaHdOSmFHdE54NG5JTkVsOFBvejFkNGI1b3Rtbnc?oc=5"
+    },
+    {
+      "outlet": "El Día",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
+      "quote": "Medida ante el dólar y la inflación: BCB inmoviliza 3 % de los depósitos en bolivianos en la banca",
+      "date": "8 de septiembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5mUWQ5eUJWOHdwaEtvVFY4X1g1MUtnUllreUY2YWtGbWpjdHltWXMwbXhuS01heGx3SXNoTGtIdVJ0dV8zaUdiNk1fdWthT1cwWmE3YTc2ZE8zeU9zMHdWT3RSc3ZMWUhJZFhBSDY2RGd3ZzBMRTRCdjVGQ0Vsa0pZUmR5RXBjOERQYTljWUFXQzdtU2FEVjBTQlowcDVaTnkwQldlN1dmdXRadlhzSl83R041Ynhibml0Z19Bb1NDeWY0NWhVOFo0WVZGWF9zVGFsSWVKblI?oc=5"
     },
     {
       "outlet": "eju.tv",
@@ -2062,17 +2070,17 @@
       "outlet": "Público.bo",
       "logo": "P",
       "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
-      "quote": "Oscar Mario Tomianovic Parada",
+      "quote": "Santa Cruz no progresa por el Estado",
       "date": "19 de febrero, 2025",
-      "href": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zTXlxeVdyWkJvVC1SdHdVZGoyUEg4eGN1M09rVTFBV196dHRQVmhETVhtTkZQWm1NTUtZemlsUHhkM1Z3X21yT3pVejU1ek52UlNTSDk4Vk4tX3M?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XNDU1YndldlNjNE8wNXVzcHdwWlU3OTN3SWRyWVFEbkpLT0VDcmJPZkRmVTNxdWxCT2xUc3hMY1loYjAyWE1mbnhwbXV2Z21XMjZwRS1fTW5rRnVzajI0NDROQTAzeWR0Z1A4aURXcG9Bdw?oc=5"
     },
     {
       "outlet": "Público.bo",
       "logo": "P",
       "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
-      "quote": "Santa Cruz no progresa por el Estado",
+      "quote": "Oscar Mario Tomianovic Parada",
       "date": "19 de febrero, 2025",
-      "href": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XNDU1YndldlNjNE8wNXVzcHdwWlU3OTN3SWRyWVFEbkpLT0VDcmJPZkRmVTNxdWxCT2xUc3hMY1loYjAyWE1mbnhwbXV2Z21XMjZwRS1fTW5rRnVzajI0NDROQTAzeWR0Z1A4aURXcG9Bdw?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zTXlxeVdyWkJvVC1SdHdVZGoyUEg4eGN1M09rVTFBV196dHRQVmhETVhtTkZQWm1NTUtZemlsUHhkM1Z3X21yT3pVejU1ek52UlNTSDk4Vk4tX3M?oc=5"
     },
     {
       "outlet": "eju.tv",

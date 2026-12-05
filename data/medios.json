@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T19:42:49.889305+00:00",
-  "total": 305,
+  "actualizado": "2026-12-05T19:14:59.371765+00:00",
+  "total": 306,
   "medios": [
     {
       "outlet": "Noticias Fides",
@@ -219,12 +219,12 @@
       "href": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTZwal9TMURtdkZSU3QtaG5nTmI5TVFfSlRaMnlmVmlnM25NR25KMk92UTlSY2N4eWQtREVrYUFKUGhRMmFNRTMyN29RRjNTSFVUMWtmemRnUlp6VXdvSjJHWHhKOHVpQkpuaXpMQkVWam5jcHZKX3J1STVOY2ptVUxzOTdiWm83djNGTzBJMFRQQnhTb1BEVkU5ZVBrVmR3OFJyS3lB?oc=5"
     },
     {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "outlet": "El Potosí",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=elpotosi.net&sz=64",
       "quote": "Bolivia cae al puesto 144 de 165 en el Índice de Libertad Económica 2026",
       "date": "6 de octubre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzVMYXVSWDlkMjQ1SHRYWmFWSlFiZWRVQXY1bmpsd3JnYWxEZTFJNkNCRC1WRHRKdFIwUGZxbVljUVU3QTdUa05tRlBHQlRTekd0OUZRQWVvV2NEYW92QWttSlZjRlZoOEtqWWxaZ2JLMUVobnV1VmZoYTd1R2V0bGEwd0Zjald5bWk4NHA1MVpzRmdsRmNCU25Jb3d2ODd2dHhLeXd0YjlUYkZBVm1Ydy1HcDBxOUdHMDM1aQ?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQndxbGY5aEtsd2pxd0lKbjVkNG9ITUlOcnhyVzlPNHhwUWRIRko0WWx3a3BsUmQtNV9QQ3JPRGdENmhxMGkxS3Ixbm9UYjZUU2JfYkEzQWh6THgwRXBrRWFKZlhqMndkVUxPaEtEY25hR3FuTWVGZmhldGJMbmx6cFdXV0dCWGVRejdZeWUtNVhrc2xKQU41eXZ6STVHcnRsc3ZuTWY5cXdxYzAxZnc0cEJXekFKQ3M?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -472,7 +472,7 @@
       "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
       "quote": "“Los políticos también tienen que ajustarse”, Samuel teme que el crédito del FMI vaya a financiar el déficit",
       "date": "24 de julio, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON2xha3BNMUpwT0JTbE5QaERlSzk5dVI2UFl4ZktRUU56a1Vlck5WOE1ONU9zZkMwRGg5RXVXeFlkQW5kZlhZV1ktWE51c1hzTUh3Z012WnFYU1VwZi1aNXdkYWZOeURHcjdZWjVMaVFmSVNyVGNKb0pwWk1PRnpiekJ2NkM0Y2VHTVhfNThCcUIwemlKZ1hqUG93MHhadlREN3ZkVjd0bUdyMWMzSDVmR1ctTWFLVFV0Z09PdkFJMk5HREJ6NG80OUk1VjlMN21KVHF3YmNmNm9DNURKOXRqZkMzalRHZw?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNHE4Zzl5MDBHS3ppbXpPdG9OWWUxVTJWZnp0c1ByVUkybnpnUS1NX2pNRVFHSVd2aWJOQVIyNXZvakRPUUhGMHNVWWFMRE9LOUxoMlBXMmFSSzRVYUpXT2NhalUxMDVTQkNtcTFyV2R0c1ZJSV9YSk9OLTNTUjIzMU9WQlh6SUNUZ042TTI3WUtBUzhIVkRQMVhSRm1Zb3owUUNWdk5tRVNwUno5OXk5VkVKODEzdWNJV2dGOWNDMElTR1RYYmV2NTdDT080ZlhsRG9kYjdUakVMVXZqeG85TnFvSUlWS3VWN1hv?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -927,6 +927,14 @@
       "logo": "O",
       "favicon": "https://www.google.com/s2/favicons?domain=oxigeno.bo&sz=64",
       "quote": "“El error de Bolivia es querer refundarlo todo” | Erika Brockmann | Palabras Mayores | Episodio 42",
+      "date": "24 de febrero, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlRLbUVoOVNfRU1zS0pyYkpvX0d0MjFDd0RVaWFlcVNFZlR3aGJPSUd2UXBST2hVbmRPQVhMai1OUVJmTW9wZ3dOdDBncEdicktFRkpqZmZBNzNKbjJQU3phOVF5Vkw2N2ZubDdmRE5jSVBMRzRvcWtsdWcyUnJ3X2RBOF9OeXl6R3FUREZxTXdhTkNoSktKQVhVT2ZOZjljTEE?oc=5"
+    },
+    {
+      "outlet": "Oxígeno",
+      "logo": "O",
+      "favicon": "https://www.google.com/s2/favicons?domain=oxigeno.bo&sz=64",
+      "quote": "«Bolivia lo que más exporta es gente» | Carlos Aranda | Palabras Mayores | Episodio 42",
       "date": "24 de febrero, 2026",
       "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlRLbUVoOVNfRU1zS0pyYkpvX0d0MjFDd0RVaWFlcVNFZlR3aGJPSUd2UXBST2hVbmRPQVhMai1OUVJmTW9wZ3dOdDBncEdicktFRkpqZmZBNzNKbjJQU3phOVF5Vkw2N2ZubDdmRE5jSVBMRzRvcWtsdWcyUnJ3X2RBOF9OeXl6R3FUREZxTXdhTkNoSktKQVhVT2ZOZjljTEE?oc=5"
     },

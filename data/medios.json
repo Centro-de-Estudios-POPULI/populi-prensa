@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-08T22:24:00.969859+00:00",
-  "total": 306,
+  "actualizado": "2026-12-10T01:30:34.973354+00:00",
+  "total": 307,
   "medios": [
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "El Banco Central espera un segundo desembolso del FMI de $us 212 millones antes de fin de año",
+      "date": "9 de diciembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZE1jcTFycVNZVDdlVzZWb3R4Yy00WG1OZ0NuWkhoU2x1eXJJcUZSSnhpN2UydTBEeXpldDBYQ1BhRzdodEdwcWhvR3lSU29kdzZ6TVZsNnR1T3c2TkZlQzRqczlXcF9fa1pjLTFsX3NadnhxaF9Ia3QzQkw1eFlUUnk3T3ViaE9fbHg3ak1jdjRqdGlTdzI1MkMyWjlpVVMzZEE2UC1nM00tWmNrS0paTTVBTXZVa00?oc=5"
+    },
     {
       "outlet": "Noticias Fides",
       "logo": "NF",
@@ -387,20 +395,20 @@
       "href": "https://asuntoscentrales.com/aranda-contener-el-dolar-con-reservas-no-es-sostenible/"
     },
     {
-      "outlet": "Economy",
-      "logo": "E",
-      "favicon": "https://www.google.com/s2/favicons?domain=economy.com.bo&sz=64",
-      "quote": "Créditos externos impulsan la baja del dólar, según Tomianovic",
-      "date": "12 de agosto, 2026",
-      "href": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2tzUjRZQnFzazU2VWVodEhOaHJ1ay1pbEF6em5zTEdDU3FqLXNPQkRXUkozSk1MOWcydTJ5Z1E4NkkwaXdfOTBJN1F2SWlodFRLZ2NzNmlSOVU5RXVnUEFobGdjRm9tOHJzMWhrT24wQkJQRFlQd1JUTl96M3JDN1ZUUG1faDQ?oc=5"
-    },
-    {
       "outlet": "Prensa Mercosur",
       "logo": "PM",
       "favicon": "https://www.google.com/s2/favicons?domain=prensamercosur.org&sz=64",
       "quote": "BOLIVIA: El dólar retrocede seis veces y el nuevo régimen cambiario empieza a corregir parte del fuerte salto de julio",
       "date": "12 de agosto, 2026",
       "href": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdEh6a1NTY25oQTV0ZXllZVZFa0k1S0w3alI5Rml5OWY3TmtwZUlXclA1cXFFVFJUVDFPTE5oSFdqc2hMc1JpQ1dvTGZDZVY4bUJrR2pvcndWcDRYOHlYMUxmY0JvMjdTdW91cUNlSW5pZU44T211cGd1U0VSbHpiZjRMZ1lPOHZZZkhjdnk5T3NtVVV0NVZ4WWY1cGV5aGdXYm1OTDh2V2tjQ3ZkSENjb0JzbWNZYS1ScWo5Nm1EM25VVUpHSG1VemVKYmdpcDU1MG51THNFdlZLVmlrM1pycGVRX1ZMQS1tRXM2WA?oc=5"
+    },
+    {
+      "outlet": "Economy",
+      "logo": "E",
+      "favicon": "https://www.google.com/s2/favicons?domain=economy.com.bo&sz=64",
+      "quote": "Créditos externos impulsan la baja del dólar, según Tomianovic",
+      "date": "12 de agosto, 2026",
+      "href": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2tzUjRZQnFzazU2VWVodEhOaHJ1ay1pbEF6em5zTEdDU3FqLXNPQkRXUkozSk1MOWcydTJ5Z1E4NkkwaXdfOTBJN1F2SWlodFRLZ2NzNmlSOVU5RXVnUEFobGdjRm9tOHJzMWhrT24wQkJQRFlQd1JUTl96M3JDN1ZUUG1faDQ?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1371,14 +1379,6 @@
       "href": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRE9hd3E0MFZFY2p0QV95enZyREt5NlduNFU4S3Q0UFNXUjE0SnFINmJMUWhuUERnUkszbEdnSWEwZkNLZlY3NVplMWtwMEZZRUhZcXRsZHBhOUlmR044cUxSYXV1RGQtWXpaUlJnMC1FNVdldS1CRnotWFVxcHBaZ1ExRkRyenI3eUtMTW94c1Q3ZUF1YVF1UEh1Tnl0SDVmSWthb1dldWhLcFlvT2pKOVNOWjZ1dmRVNDRrdDln?oc=5"
     },
     {
-      "outlet": "Brújula Digital",
-      "logo": "B",
-      "favicon": "https://www.google.com/s2/favicons?domain=brujuladigital.net&sz=64",
-      "quote": "Las joyas de la abuela de Bolivia están empeñadas y el futuro de su economía también",
-      "date": "8 de octubre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWdKUWFJM0hPa3EzbEY0bDg3TkluWktpOEdhdDBqcDFfY2dfa2p0X1ptZ3JsMFllVlhZUGwyc3UyeEZQc1JnVVBGVDZjTmFOdGg0N3hscnJHdWt1bEJhWW4wSDYzaWNHOVZrdkRLOHBjbzZjSVAybTRQVFZqOFBTbmpxT2xqenVPdUVhLWJ4RkE2YWEzZngzM1RxblhKYlJqTG8xYnkxbFRuNEhpUXNnWUNOTUdOZGdWTldrY29KdzhzZEo3RVJuS0RXcmZMR3lMSm40?oc=5"
-    },
-    {
       "outlet": "Connectas",
       "logo": "C",
       "favicon": "https://www.google.com/s2/favicons?domain=connectas.org&sz=64",
@@ -1401,6 +1401,14 @@
       "quote": "El Banco Mundial prevé una contracción del -0,5% en el PIB de Bolivia",
       "date": "8 de octubre, 2025",
       "href": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3E3VHhyX29NWEwtQ2hJbGFNRnlOVDAwczNJQ0lOQXJlZFJyMTIyN09TRGZvdHRIMDZnb2ZNRWs1UklFWXZ0VGl2TEhFejNhRTdINE14QzZ3R2NwbERWNkZJUEVvb1lWSUQ0ZGd2bXlDcWtqZEowMXNCV2lqN2JVWnMxNWYwT1ZkNjU1S1N2SFJ0TUJHOFhsX0ZVS01uRFNtVFRHQWdWbV9KOXc?oc=5"
+    },
+    {
+      "outlet": "Brújula Digital",
+      "logo": "B",
+      "favicon": "https://www.google.com/s2/favicons?domain=brujuladigital.net&sz=64",
+      "quote": "Las joyas de la abuela de Bolivia están empeñadas y el futuro de su economía también",
+      "date": "8 de octubre, 2025",
+      "href": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWdKUWFJM0hPa3EzbEY0bDg3TkluWktpOEdhdDBqcDFfY2dfa2p0X1ptZ3JsMFllVlhZUGwyc3UyeEZQc1JnVVBGVDZjTmFOdGg0N3hscnJHdWt1bEJhWW4wSDYzaWNHOVZrdkRLOHBjbzZjSVAybTRQVFZqOFBTbmpxT2xqenVPdUVhLWJ4RkE2YWEzZngzM1RxblhKYlJqTG8xYnkxbFRuNEhpUXNnWUNOTUdOZGdWTldrY29KdzhzZEo3RVJuS0RXcmZMR3lMSm40?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1963,14 +1971,6 @@
       "href": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbkFFbzZWcmJjUEtzb2tBdENQSUFpNkNOeEJTT3pVOWtLM2JpRTZzNms2dEdHR2dicC1mSEhsclc5em5mU0VyVDRxY3J1LUU4TXV1c3VrWVRkMmp1UFpkX2tya05YWjR4RGtZVjlCOWRnV1FWa18yVUVTSjlWa0UyUW1wSFNYM0ZWU2x4bXh6OXlBdWFTMkZsR0w1QWJfZTBobFFueVR5dklIeFVIQmVNb3ZHMWxMMXNCSVN5SF9lWQ?oc=5"
     },
     {
-      "outlet": "El País Tarija",
-      "logo": "PT",
-      "favicon": "https://www.google.com/s2/favicons?domain=elpais.bo&sz=64",
-      "quote": "Los 25 productos que más subieron en el último año, según Populi",
-      "date": "9 de abril, 2025",
-      "href": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHhMeDhNWnpoWDk4anRSeFg0Mlp2bmk4Mk9lVzd4SjkyXzZocTlTVGdIU0lYSUtWazhHX0t5cW83bHRVZGs0eEt3bXlyT3lNNXhpbTZIZTEzTjZMQk9IWl8yR2tsOW1WNkxDTzBTOE80cnk4MWtZSUlQeUlQd2VlWnIwRE91ZEZSNkZ6emh1LWF2MHZhYk5peWlKWHZlaGRzeVhBZA?oc=5"
-    },
-    {
       "outlet": "El Día",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
@@ -1993,6 +1993,14 @@
       "quote": "Aumento de precios esenciales en Bolivia: un estudio evidencia incrementos del 79%",
       "date": "9 de abril, 2025",
       "href": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWRaRURsV19nQjRSQktKZ0dHcXJXMGtWQmdIbG1DWDE4M3BtdjNYRjZ2aWtDY3ZPUW96bE8tNHBPam13WENpM3UxMm5xVnZjQkRpWkJaUDVtWDdaUW5LWkdPVUk4T1NCRWdGZU81dm1EQ2RZd0JOUWxsUWpvNG4zTEdldkh6TFVqV0h5S0ZERW1VQVNIYUlWZmd3R1VGS2tNM2pSQk53WHFPblBSSmZUa1VFb0I1THE2?oc=5"
+    },
+    {
+      "outlet": "El País Tarija",
+      "logo": "PT",
+      "favicon": "https://www.google.com/s2/favicons?domain=elpais.bo&sz=64",
+      "quote": "Los 25 productos que más subieron en el último año, según Populi",
+      "date": "9 de abril, 2025",
+      "href": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHhMeDhNWnpoWDk4anRSeFg0Mlp2bmk4Mk9lVzd4SjkyXzZocTlTVGdIU0lYSUtWazhHX0t5cW83bHRVZGs0eEt3bXlyT3lNNXhpbTZIZTEzTjZMQk9IWl8yR2tsOW1WNkxDTzBTOE80cnk4MWtZSUlQeUlQd2VlWnIwRE91ZEZSNkZ6emh1LWF2MHZhYk5peWlKWHZlaGRzeVhBZA?oc=5"
     },
     {
       "outlet": "El Deber",

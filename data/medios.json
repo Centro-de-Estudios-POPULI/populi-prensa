@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-12T04:11:24.909787+00:00",
-  "total": 308,
+  "actualizado": "2026-12-13T02:53:22.067940+00:00",
+  "total": 309,
   "medios": [
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Diputados sesionará este sábado para tratar cuatro créditos externos, dos de ellos del BID",
+      "date": "12 de diciembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcm9TRFlKbUlUWFU3TmRYbDhuM3NHclFNWTN1NHIycDRUYVpBODNhbGZDSkxpYy16bXkwMno2ZFNpZ1JfbWgtYTlEb2Vva0stSXAyM1l2dWFEekVfUi14anlFSmdCdzRfQm5JUXVENGlrNDBkNmlHUXpCdGlIT2N0TTg3QVhHR2w3d0RjWW5lc19ib3BpdjFIM2dvbFBPazI1SzNlbWVxa043X1hCblNpU00yd1pKMTQ?oc=5"
+    },
     {
       "outlet": "El Deber",
       "logo": "D",
@@ -1630,14 +1638,6 @@
       "outlet": "eju.tv",
       "logo": "ET",
       "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
-      "quote": "¿Cuántos dólares necesita Bolivia? Se requieren más de $us 14 mil millones para 2025 y 2026, según el Centro Populi",
-      "date": "30 de julio, 2025",
-      "href": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVk0a0VjbVRia1B1bTkyYXE2LUFWM0dHQm1RSTdGM2dJYmFDd3Y2a3pIa2FyMlRWQlotVkVycE5JVDBYeVhBUVVjWVgzcW9lVHRrVzJCU3BKSUo5blZ4S3hKSm9wUFdMMVpjNTI2bWxMT3F3T0R0NktYYVgydmIzM0VjRGF4Z3lua1luQUxlV2ZmUGdBWVBHcVVsaWtLNm1aVUFzQmVWRGxwV1U2WVVhZnBKNzBuZ1dEVFprQ0N0dEJRTE02WmlCVFVHcF9oel8t?oc=5"
-    },
-    {
-      "outlet": "eju.tv",
-      "logo": "ET",
-      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
       "quote": "El feriado del Bicentenario será el 6 y el 7 de agosto; los industriales reclaman por la medida",
       "date": "30 de julio, 2025",
       "href": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXBENVB3eWppaGtnOWFoQV9DQzFEQ3o3bFI1U2owU205RUJVODhPVEtSdWIxTmhFekRDdXAxcnBRbmMwX1RTS3F2Z0JLSU45M3JyOWN5MDkxd18xbTVsakxORV9EcmNWeUJPVktIdEd5MUVSU3RzaC1IaE1PZEZUdE5qZnh4LWVjclE3MDJodzJZTFJLYzRrQ05QOWIxTnFncndnNnZfS2pWLW1xV2t1UVZvUGs2YThteUE?oc=5"
@@ -1657,6 +1657,14 @@
       "quote": "Revelan cifras alarmantes: Bolivia necesita $us 14 mil millones para 2025 y 2026",
       "date": "30 de julio, 2025",
       "href": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQUtmVkhRN1lYeDFaemcyRVk1LU9sUWVkMzVnMGlhb3NaMGd4bk1UdXZVaTQzOFBzbEdPdFhzZ2hpWFJyaXNPT2RCaHRLQWFFVTVUS0VETHBHc1h2bk9wRXVtaEpjZ3Uwbm1ycUhfTWlwSFlZYkktX2FwUlVzUlVsbVFuNjBwOHc4ck03OGFvUzhTS181czJOX0lENGpYd3hucldHZmtGLUxxdC1tUjFMbnF2QlpJdHZ2NmF4WVF4aGRlRXM?oc=5"
+    },
+    {
+      "outlet": "Visión 360",
+      "logo": "V3",
+      "favicon": "https://www.google.com/s2/favicons?domain=vision360.bo&sz=64",
+      "quote": "¿Cuántos dólares necesita Bolivia? Se requieren más de $us 14 mil millones para 2025 y 2026, según el Centro Populi",
+      "date": "30 de julio, 2025",
+      "href": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMjBYYjF2RVhNTUVmdEJ6R05tQkZ1ejJtX2IxX0pHbFFBWGRCTVpseWg0NnRaYUlwbDhQbGRCSWUwTE83Y05HcVlRZlVoSllGNUlNZnhfVUQyN3NmLUJUWlZQa2dXOTNXZFMtSFBHSlNiZlI1NW0zaXFBZzhxTzE2QlhzNk41WG4wb0ViLUo4RlN4QzNaZ0tkVlVhdnpfSTRTTW5PU2JIS2N1U0tPV2U5cTJhck5tZmxrMmJ4VDhMMkVIRTlnN3k0Ukp3YkRTc2ZDMC13SGhpNGhSZ1dsTTNpNGVUd2FPNmotdHZ4WFFOQ1hPM0tU0gH6AUFVX3lxTE9mZS1vOWtiUHRUdWcycHJ1dXpfV2tKdmdMb3ZfYmprYUZfaFFIOEotWXR2NEh6eVRJZk5iT2RCUklTR0hzWERzZmEwU05PX0NEejdwdm81MlBxX0ZmNHpHcEdnMFI2RDZuUUlZa1FXanYtN1FlWXR3NTEzSm5tc1ZEV055cGRuc0h3R2M1aHNHSlpESGwyRV9WUi10UU9XbVpaV1pTTmlGNXg3UVRRT0RfbHpJejl5andTZmE4T1JUNDNEVjVicEtncldZb2ZVRWRHYTlBX3pIbTNJZ2Y4SjRzRWdFZ2FUVGg4eW9Rckdfak5MOWZJdHcwc3c?oc=5"
     },
     {
       "outlet": "El Deber",

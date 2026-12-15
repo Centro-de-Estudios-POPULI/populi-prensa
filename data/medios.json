@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T02:29:05.628927+00:00",
-  "total": 311,
+  "actualizado": "2026-12-15T08:39:13.774665+00:00",
+  "total": 312,
   "medios": [
     {
       "outlet": "El Deber",
@@ -222,6 +222,14 @@
       "outlet": "Correo del Sur",
       "logo": "CS",
       "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "quote": "¿Qué necesita Bolivia para alcanzar el ritmo de crecimiento de la región?",
+      "date": "12 de octubre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdG95eFlaWWVIUzlqci1fTHNMTkRydTR6TnFqM29lQTF2WkdUMHlqLTVSeDByeHc5THlxWV9IeTR0NXhUM2VrU3B2dk1LUFEyQ25Mc19lZFJ0eVEzM0pGT2ktVmU2S2g1aE14NUZROXVnWng3cTI2b0JfVW51b0IxbEVDMFE5VUR5WWZEaVA0MF9uYk9XWGd6eGx5S3phdUpTNFZLcUpiNzBHSi1ycVc3cU1yR2ozTm5VTjNV?oc=5"
+    },
+    {
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
       "quote": "Los subsidios frenaron la transición energética, explica economista",
       "date": "12 de octubre, 2026",
       "href": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUpHVFV6TGJBczRmT2t0WHRWRzlobXJYVEM4ZkNyU0poSkt0OHZZQndSeU1DYmYyRjhpZklXeGJrNzgxODl4X2Z6X1k1ZXFBWmlaMXRHUThIcmZldWlha1ZSZFcxcmt1Y0FObU9GY1JuYV9RYV9NQkxMcG5oNUZieUh4bnlhMVRZN2FhemhmYUxtU01XQWp4d2NhR3RGTUxhS2xxTlY5R2U3dkJuV1RYT0piWDY?oc=5"
@@ -233,14 +241,6 @@
       "quote": "La prioridad para los fondos del FMI será reforzar reservas y pagar la deuda externa, sostiene economista",
       "date": "12 de octubre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLV9kYjdlQVJ0enJ0bDAyYWpqQmlZZS1zdjM1SmVMNVdRWVdWRldITUpmM2pnLVA0bGNudU9MMG5jdG42Z0gybWNCTGlZVUJfeU8zMUV4WE9tb1BITnVYZkpWQ1BBOVJvTHRTQXhORDRTTktXa1JIWHp3dHM2WTRvQlVCMlFHOVo5WnFHTlA5a2FXVTJMNGdjck5GNGcydTlWNG1ZQ3FkVXFlejdDQUY4NXJTcnMwd3AxQW9rMU54TDVocDd0S285T2FJNXMtZU5RSUNHbGU5QXRnd2pxSmphT3RjS0RQbG8?oc=5"
-    },
-    {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "¿Qué necesita Bolivia para alcanzar el ritmo de crecimiento de la región?",
-      "date": "12 de octubre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdG95eFlaWWVIUzlqci1fTHNMTkRydTR6TnFqM29lQTF2WkdUMHlqLTVSeDByeHc5THlxWV9IeTR0NXhUM2VrU3B2dk1LUFEyQ25Mc19lZFJ0eVEzM0pGT2ktVmU2S2g1aE14NUZROXVnWng3cTI2b0JfVW51b0IxbEVDMFE5VUR5WWZEaVA0MF9uYk9XWGd6eGx5S3phdUpTNFZLcUpiNzBHSi1ycVc3cU1yR2ozTm5VTjNV?oc=5"
     },
     {
       "outlet": "Correo del Sur",
@@ -595,12 +595,12 @@
       "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeklUSm5sLXNBdk1xM2NRdmxhcHJ2U3hLaV83Zk90LW90Yk5GUEZ3ZmZzQkRPMy05TmFqZ2VDQ2pXejlIOEdrOXR1MVkyN3pGZUkyemtZOXVKMExCQU5SX1RpdWFhbnVQNnVXbVBuSkJGZ2p2aUJScUpqM3JZYVQ0TFh0cUpMZl9TSUp0RndPeWZCQlppckEwLXVIUURGTnplaHJiZjFRbllTWm1Ic0h3ZWEyODhNUUZNM3FB?oc=5"
     },
     {
-      "outlet": "El Potosí",
-      "logo": "P",
-      "favicon": "https://www.google.com/s2/favicons?domain=elpotosi.net&sz=64",
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
       "quote": "Economistas: Tipo de cambio flexible no resuelve escasez de dólares",
       "date": "28 de junio, 2026",
-      "href": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1QyV3BFOV82blp3bUpxUmR6R1ktZEl3RkdQbUVPbUdpZEJiWXByNlBrWW1nN1g2VVh2Ym42WVRocXB3dVVrdUIxVlNTek9MQ25lLWdlbWdrZDZjTDVxaFRSaEdXcHltQ2VzWEdIbmlJblFIQkFRTVlBYVNGTEJ4bEdkcFFuQTF4Snktdk53VWNGZnJULVRkUVRndTdVVGJUSXVIakEya3lEaWx3ZUpJ?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbXdzcXFQcnQ2Q0xIT1JWeDVsRlZ5OUs3TGpURUhrTXNSOFZfSGJVRHlQLTZTRFpVa3ZGMTJUcnRSdHZIY2Rmem1vLTYxREQ3N0ctUlRXSEpvNFhfRmh5eVpkdmVSNVh0RWRNLUNqM2hGWjFoemM2TFlBd2VIM0JQTGp3WlI4SjA3R3cycGtKU3BvNDI2cXBBV0xJWk5DcUtEbndfMWtLbVJtRUlHUFlLM0JwT0o?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1307,6 +1307,14 @@
       "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzdKTmx6b0Y2MmhFVFlURDZyY3dlNHdLR1JxUjJkel9JUGVSd0d2b3J4YzZuODFCdUpiQ1dIaW9ZSTdCY0NmNlp6cGUzVUZyM2RiTW43bEExYXp1RnRERTVLOC1EdkhQUEM1SzFvdHdoVnZiQVBVbVI5ellVbXR4ZTBVSzctZU5Da29jTXhwX09RQi1CR1hscUV1R3V0UXpOR2c?oc=5"
     },
     {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "crecimiento del PIB",
+      "date": "26 de octubre, 2025",
+      "href": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Kd0ZkamF4MjBBbFVjXzF6N0xBSjJCVDNIUUJwUEt4N0ZfRVp4OUpzM3JkQnhOc0p3eFIzemJTc1ZhcUw4NVJ0Z3VzdzRiQXk5bVBKMDBFeUo2dw?oc=5"
+    },
+    {
       "outlet": "Público.bo",
       "logo": "P",
       "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
@@ -1731,20 +1739,20 @@
       "href": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVJ4Vmw0TDFNUFB4Yy1sUG1RbnhsLXRWdUk1UjFSRGFzWXk1Sl9zbm5ZYVhfR3V1dWpTWUhBZUlfQVZ3a1RxSjZuUzJKYlRjS2F6UGNJZ05FTk1aMFIyV3U4bEtBblhqM3RjcWZpYTM5QUFXck5HZmFjc2JOaXJ5WVJidVpFNkg0Z0JVcVhDSnB4RVItQnpCWHlmS3o3YzA4Q0EzN3BKYU1lOXRjS1FV?oc=5"
     },
     {
-      "outlet": "El Deber",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "La inflación llega a su nivel más alto en 38 años y supera meta del Gobierno y del FMI",
-      "date": "3 de julio, 2025",
-      "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjB0ZzY0M2NDNGoyN2lGX1lMNkowNzQxU180Z3dFdmh6OEI2Qkd2bmJRM21xc2NzU3NsaTVQc2FtZmxkdkVCM0xXUEN4c3gwVVZ5aHdoS0E4dGdOVVhGeXNOakxrSi16TG1rM0FmUjlSR3FJY0ZlUHBmQjNPTmZlTVBYZHZ6d296TTIzQkhmd3ZoY2JFZEtEUTlJRm15b0Q2VWlUV3RlazZpSG5yV2dGdXMyUFpYVlFGdEt0MVhoazdSUQ?oc=5"
-    },
-    {
       "outlet": "Correo del Sur",
       "logo": "CS",
       "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
       "quote": "Vuelve a subir el dólar paralelo en Bolivia, luego de una breve caída",
       "date": "3 de julio, 2025",
       "href": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFVVekFlejZGcjJrbnhfUHNqNnBDMTd1ZW1GNnBjR3J6RXlKMFZKTC1wb1dhVGdCQmtWTlkxOHkwczFXc2hfWFc0cWpqVW9JaWJ3X3hCLUZXRjE4bXJ5Q3drNFhRbWlBQ1U0QzdYbGY5akpFRGhLa2pqSUVoS3d4LTlIVm1KbWJVMEtLcEV1ZC1oYUVOXzgyLVlkVXhQQ0hBTGtCWVpVdW9ZUjZQZHVTVWJZdzVjRlE?oc=5"
+    },
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "La inflación llega a su nivel más alto en 38 años y supera meta del Gobierno y del FMI",
+      "date": "3 de julio, 2025",
+      "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjB0ZzY0M2NDNGoyN2lGX1lMNkowNzQxU180Z3dFdmh6OEI2Qkd2bmJRM21xc2NzU3NsaTVQc2FtZmxkdkVCM0xXUEN4c3gwVVZ5aHdoS0E4dGdOVVhGeXNOakxrSi16TG1rM0FmUjlSR3FJY0ZlUHBmQjNPTmZlTVBYZHZ6d296TTIzQkhmd3ZoY2JFZEtEUTlJRm15b0Q2VWlUV3RlazZpSG5yV2dGdXMyUFpYVlFGdEt0MVhoazdSUQ?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -2003,20 +2011,20 @@
       "href": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbkFFbzZWcmJjUEtzb2tBdENQSUFpNkNOeEJTT3pVOWtLM2JpRTZzNms2dEdHR2dicC1mSEhsclc5em5mU0VyVDRxY3J1LUU4TXV1c3VrWVRkMmp1UFpkX2tya05YWjR4RGtZVjlCOWRnV1FWa18yVUVTSjlWa0UyUW1wSFNYM0ZWU2x4bXh6OXlBdWFTMkZsR0w1QWJfZTBobFFueVR5dklIeFVIQmVNb3ZHMWxMMXNCSVN5SF9lWQ?oc=5"
     },
     {
+      "outlet": "El País Tarija",
+      "logo": "PT",
+      "favicon": "https://www.google.com/s2/favicons?domain=elpais.bo&sz=64",
+      "quote": "Los 25 productos que más subieron en el último año, según Populi",
+      "date": "9 de abril, 2025",
+      "href": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHhMeDhNWnpoWDk4anRSeFg0Mlp2bmk4Mk9lVzd4SjkyXzZocTlTVGdIU0lYSUtWazhHX0t5cW83bHRVZGs0eEt3bXlyT3lNNXhpbTZIZTEzTjZMQk9IWl8yR2tsOW1WNkxDTzBTOE80cnk4MWtZSUlQeUlQd2VlWnIwRE91ZEZSNkZ6emh1LWF2MHZhYk5peWlKWHZlaGRzeVhBZA?oc=5"
+    },
+    {
       "outlet": "El Día",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
       "quote": "Conozca los 25 productos que más aumentaron de precio en un año, entre ellos el café",
       "date": "9 de abril, 2025",
       "href": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWG5nZjBaMDJidWdlNElJbHk1VXBxOFd1UjlJQmlqemJReVJpX3ZySFJXUUROeHdEckd4aVNLN2pjM0hXRmhsWGdCM2dqdWdjWFhWbU5DSWRRekpkdjJtMzFPa0lneHlIamJBR0VCYnc5bkthZlNUZEJZZVIzZUoxOFNBcm04MkplNkJxUTVyUnpsRURPaFIzT0pkbEp1V3BDQzlUMlBxdV8wSk4xU1JldVZVS1NqaXBCOUhpWjlXNF82ZXhJNHIyMw?oc=5"
-    },
-    {
-      "outlet": "La Patria",
-      "logo": "P",
-      "favicon": "https://www.google.com/s2/favicons?domain=lapatria.bo&sz=64",
-      "quote": "Aumento de precios esenciales en Bolivia: un estudio evidencia incrementos del 79%",
-      "date": "9 de abril, 2025",
-      "href": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWRaRURsV19nQjRSQktKZ0dHcXJXMGtWQmdIbG1DWDE4M3BtdjNYRjZ2aWtDY3ZPUW96bE8tNHBPam13WENpM3UxMm5xVnZjQkRpWkJaUDVtWDdaUW5LWkdPVUk4T1NCRWdGZU81dm1EQ2RZd0JOUWxsUWpvNG4zTEdldkh6TFVqV0h5S0ZERW1VQVNIYUlWZmd3R1VGS2tNM2pSQk53WHFPblBSSmZUa1VFb0I1THE2?oc=5"
     },
     {
       "outlet": "Unitel",
@@ -2027,12 +2035,12 @@
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTW9xY3c3QjItaGV1VUFxNjAtQTZLb3FYY0lfRldHMGR5djd1VDFDNWJUX01VR2QwbnlRRVFxMDQ0TkotdnBfTWc3d2tHM0lTa1NYZzZ0bFp4MkgtOEVZNFlVcERxMzR5MVc3T1NDZEhSMXhWaGZ5Z2F3b3lFUEV1dG40VUdLRnBrZjFlTnpNam9uc3RyNzBrSFpwLTFnLUxEVU5tUV80ZkREOWhKdGhzN3FtR0E3STNfeFlSUW40RkV5SGItMHFXd3VJY01pODNhMzkwb3lKdmg?oc=5"
     },
     {
-      "outlet": "El País Tarija",
-      "logo": "PT",
-      "favicon": "https://www.google.com/s2/favicons?domain=elpais.bo&sz=64",
-      "quote": "Los 25 productos que más subieron en el último año, según Populi",
+      "outlet": "La Patria",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=lapatria.bo&sz=64",
+      "quote": "Aumento de precios esenciales en Bolivia: un estudio evidencia incrementos del 79%",
       "date": "9 de abril, 2025",
-      "href": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHhMeDhNWnpoWDk4anRSeFg0Mlp2bmk4Mk9lVzd4SjkyXzZocTlTVGdIU0lYSUtWazhHX0t5cW83bHRVZGs0eEt3bXlyT3lNNXhpbTZIZTEzTjZMQk9IWl8yR2tsOW1WNkxDTzBTOE80cnk4MWtZSUlQeUlQd2VlWnIwRE91ZEZSNkZ6emh1LWF2MHZhYk5peWlKWHZlaGRzeVhBZA?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWRaRURsV19nQjRSQktKZ0dHcXJXMGtWQmdIbG1DWDE4M3BtdjNYRjZ2aWtDY3ZPUW96bE8tNHBPam13WENpM3UxMm5xVnZjQkRpWkJaUDVtWDdaUW5LWkdPVUk4T1NCRWdGZU81dm1EQ2RZd0JOUWxsUWpvNG4zTEdldkh6TFVqV0h5S0ZERW1VQVNIYUlWZmd3R1VGS2tNM2pSQk53WHFPblBSSmZUa1VFb0I1THE2?oc=5"
     },
     {
       "outlet": "El Deber",

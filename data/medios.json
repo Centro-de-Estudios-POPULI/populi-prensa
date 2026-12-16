@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-16T05:01:56.943547+00:00",
-  "total": 312,
+  "actualizado": "2026-12-16T20:16:32.604224+00:00",
+  "total": 314,
   "medios": [
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Paz defiende los créditos externos y afirma que Bolivia necesita endeudarse para reactivar la economía",
+      "date": "15 de diciembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGdHTm80VWxHRUozS21sTXF6aFoyWC1KTWtHM2FTLWhtTmZrWlhlSUY2cW8xT3c4Rmk4aXJRVlRFZE1XeXI4VC1SZkRzQ2tKakJqSEJpRk1nNnREZTlsZXBzQ1BxLXVMalZXX0N3QzlDLUFIaVZKaS1fYV9IQmIyRDVqd3VMdnhRRGhzUENLcnBzYXpBWUxaY1pSSHdOZEVRNFQwUGNMUlFlblRVSDRRV3RjUUZoLXFqOTkyQmV1Z2xKNDFLZlE?oc=5"
+    },
     {
       "outlet": "El Deber",
       "logo": "D",
@@ -91,20 +99,20 @@
       "href": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XWElvMDkwWmJBWjBKTmxzU3FvWVZFVzA4Vm01a1kxdEMtWTZCX19XZEZ1OVRUWU1uV05aXzZhSXU1M2syMm9YdF9Mc2tWRm1RTjhoZGo0RnhQYzJNT0dXZS03cThJQXpONTI4Z1IzSlZGYjF6T2Rj?oc=5"
     },
     {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "ONU: Jóvenes tienen cada vez menos hijos",
-      "date": "22 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Ca1ZROGFjVnpuTG5EUFZOcnR3Q2plbnFsSERfV1FtbDhUNDByejF4M1BheHZDVnNqU1RkcjBLandWUlBGenBDYWZXbG5mYndfMjRoNWdrV1lTbGpoRFFiM3BVa3UxOV90SHF0c3AxcHBnNjBIZ183eDIxU004aVpVUDdnTmpkckpVMHU0Y20?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Bolivia recibió solo el 20% de los créditos por $us 3.751 millones avalados en la ALP",
       "date": "22 de noviembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS25IMzZVYmxzNU9CT1l5TW5oODBycG1wTDNFZ3l5QXQyWGdna1FNbnRCbmFoVlNuaDZZRXlWSDdXTHdnZUxPVG1EbHdQcHA0SVFLaFBXVjV4b2tpVkk1QWE0NC0wMWVCUDBSbWRLZ2FkcTJqd2pVTG9xYy0yS2pJTmZIdDJkRVllMFdqREotWVpycWs0bG10ZDFheFVUaE5hU1dtZjFDTTNfUQ?oc=5"
+    },
+    {
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "quote": "ONU: Jóvenes tienen cada vez menos hijos",
+      "date": "22 de noviembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Ca1ZROGFjVnpuTG5EUFZOcnR3Q2plbnFsSERfV1FtbDhUNDByejF4M1BheHZDVnNqU1RkcjBLandWUlBGenBDYWZXbG5mYndfMjRoNWdrV1lTbGpoRFFiM3BVa3UxOV90SHF0c3AxcHBnNjBIZ183eDIxU004aVpVUDdnTmpkckpVMHU0Y20?oc=5"
     },
     {
       "outlet": "La Razón",
@@ -187,12 +195,12 @@
       "href": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTzhka09WMzMxME5PTHNIeFJIMEdQbzQxZVNGcG5wX25iZHZSbmttekVGZ0RWMndMQ1E2bXAxaEYtZlJmN3B0aHZNMjJUMENtQlduSm9SM0kzWVNkWTFWLUdyVjhuV3ZRQkFVaTAydG5hRWx4cHNzMDUyUzFRZjBWX3ZuWGN1VUlubE5zd2RnTTFKU0s4cE5TVzNZRmxucUhzZW92UWJGb2RBUFF2eVZtNEdQTWhQTFFwdGt4TzRHdUxJSXc0cThYZE9kTTNDRDQ?oc=5"
     },
     {
-      "outlet": "El Mundo",
-      "logo": "M",
-      "favicon": "https://www.google.com/s2/favicons?domain=elmundo.com.bo&sz=64",
+      "outlet": "ABI - Agencia Boliviana de Información",
+      "logo": "AAB",
+      "favicon": "https://www.google.com/s2/favicons?domain=abi.bo&sz=64",
       "quote": "Fundación Jubileo plantea recuperar la estabilidad económica para proteger a las familias vulnerables",
       "date": "21 de octubre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHhETHItRzlvd21WZFJwdE41YnlhWnl5bnNaMHYxQWZZcDZUa1dRZVA0Q3BfQ09vNU1WLWpyODRzdnVYVzdjVFFsVFlHZ1FhYUVRdV9uZ0RITVAtbFgzeHVwa3JJYnlDaGpZTkdGU0E1UDJwcl9KZ0JEYjVpclNGVV9xZ0pxSXpHVVhMWFlOejVCQ3BNUXhCSTJ2WHBzeUZKNG9kM1JyNE4yX3lIVmxscXlSRHpsdU1MR0NBMExVeTJvTkk?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEFnMkNkZ0dDM3JuTWoxTlFGV0tWeXg2V3JMZVZJRS1GM2tvNWxUOVlfX1lGaUUyZWhaaWJQVXVyWkRvbDB6bnJmb19pei00QmJsODZmNTlTMXVvQkp4OTBLX01pZThydE5uR1hFUmJPMUdKclRuRlVYOEdVZVlCQ0dBOVNrZmlGbWJGMmpPR0w1RkVDM0V5WVZJWnhtYndCV2tSMndOUU80VnQ5R0FVbFBsNng4Qy10?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -315,20 +323,20 @@
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnJEMC1IdnZDc3VSSl9QWW5mSWlmbngwSFZycWtzMmtsdlNjYWF4dzBlNlctb3E3VG5PeE5xZkJ1X0dOYmZ0d2Z1R1pRQmktRDh1SG5MVmFuQVR0bVU2WjNhdmU2bFVSVmQxZGVPeWdoSWlfbTZkbTRzQV8wR25UWmFEUmZxbVA5TUtTYzgtNG1LdVFtb0JidUNKaXlEVXBjZmtpLVhsaElydGZqODBFYUJiaHZQaUI4emd6T0xVZFRyLUNRWXlOeVFJUmEwZ0FwZi1JcEN2bUQ?oc=5"
     },
     {
-      "outlet": "Los Tiempos",
-      "logo": "T",
-      "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
-      "quote": "Banco Central inmoviliza el 3% de los depósitos bancarios en bolivianos por seis meses",
-      "date": "9 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaV9DalAwb2IweV9XeXpIZ1FqRHVtYTQ0X2g5QjhpUW9CaW1ka01KSXlPWHRXb1NwTHhQSWwyTjNLcXBiNTl5bFVIcFRDME9OaVROS1F5SzFFRWJnd3dEeWNUSDVmOVhzNzRUU1o1T3Ztem90V0JubmRsU0Njdnc2N09OMjNCSlBBdE45dHB6dFNIWjBHT3NiNmhhS0kyYi1sRU5RUjE0bjJnaDJQUFdRZGw0VDhkeGUxT2I1bDhuMWd3dw?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "¿Qué pasa con sus ahorros por la nueva medida del BCB?",
       "date": "9 de septiembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41X2Y1WmVMNDg5Ujl5b0hnS0J6dGpib2hlZXJCOG0zeEdZQjVXRm1TcFRMR1o1UFRJWXpWbWdocEJqQnZmTE5qX1h2RkZzMFhZN1dQdVFkellIelg2UjJLbV9YWVpUWmxhdmJSLWk4ZVlFV3oyUUwyeXlDN00?oc=5"
+    },
+    {
+      "outlet": "Los Tiempos",
+      "logo": "T",
+      "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
+      "quote": "Banco Central inmoviliza el 3% de los depósitos bancarios en bolivianos por seis meses",
+      "date": "9 de septiembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaV9DalAwb2IweV9XeXpIZ1FqRHVtYTQ0X2g5QjhpUW9CaW1ka01KSXlPWHRXb1NwTHhQSWwyTjNLcXBiNTl5bFVIcFRDME9OaVROS1F5SzFFRWJnd3dEeWNUSDVmOVhzNzRUU1o1T3Ztem90V0JubmRsU0Njdnc2N09OMjNCSlBBdE45dHB6dFNIWjBHT3NiNmhhS0kyYi1sRU5RUjE0bjJnaDJQUFdRZGw0VDhkeGUxT2I1bDhuMWd3dw?oc=5"
     },
     {
       "outlet": "Público.bo",
@@ -363,12 +371,12 @@
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5mUWQ5eUJWOHdwaEtvVFY4X1g1MUtnUllreUY2YWtGbWpjdHltWXMwbXhuS01heGx3SXNoTGtIdVJ0dV8zaUdiNk1fdWthT1cwWmE3YTc2ZE8zeU9zMHdWT3RSc3ZMWUhJZFhBSDY2RGd3ZzBMRTRCdjVGQ0Vsa0pZUmR5RXBjOERQYTljWUFXQzdtU2FEVjBTQlowcDVaTnkwQldlN1dmdXRadlhzSl83R041Ynhibml0Z19Bb1NDeWY0NWhVOFo0WVZGWF9zVGFsSWVKblI?oc=5"
     },
     {
-      "outlet": "eju.tv",
-      "logo": "ET",
-      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Fin del ciclo del MAS deja a 1,9 millones de personas en pobreza extrema en el país",
       "date": "6 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTzk1YTVJVGhmeXFiQVZoSUxoNTBRZ0FOeVhtY2FqUUtSSzdENjFERk5rekY5T05FQWp0U3oydlNfSldDSTJPdHo1aHlQWDgta0NaOThmOGxWM0xpUm5jRDgyOVIwQkFCelV0SGJnNzA2WHJvd3FsbE9vRG9sSW9oazAwMnZCaDBCdkdZcGU2QXZIbGVndWFSU3UtS0R4S3g2bHdiUGw1OC1aQQ?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3JRTnNRMl9KeVlHYkJTbjItRlU1UnJzVVQ0QUNYMi1uaWRUaDJJbzlDcFh1RklCalkxNVQ3Unl0TV9rc2xZQlhFcGVGVGNxc3dEVmd1SXhPNDFMUmZJVHpKU3NPVnN4cHdZdDNOQlEtRGZLOU1fUEtnNjBnWktkUnh2ZjdSTUxFRG1fa19GQ2YtUFZPLU5YSUR6N3FFR1pTWEE?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -451,12 +459,12 @@
       "href": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGcxOGxLUXQxTlhLZ2stUXYzbkJKODVXbEZyMWlTUkdUNkQtbmlxUkZaZzByQ1VsVFZoVWhnalVNY3J5MnlkWlkyYkh0Ym5LNVptYTZnc0F3Ul9KUGdhZ1ozWmtyRlBTVksyRkJpMmZxaE1IZjNMbkpkLU8zb09OWUtSTDNabkUzZmtBeGtKV0lxaTdnc3RWTnp5RkZyaFNqSGFOeXJMSzM4S01Wcnc?oc=5"
     },
     {
-      "outlet": "eju.tv",
-      "logo": "ET",
-      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "La inflación cayó en julio, pero el bolsillo aún no siente el alivio",
       "date": "10 de agosto, 2026",
-      "href": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb1dOYnJjQmdCMzNabGpyWnl0TGJWdkFEMU4wOHl4Q1k3b0VfellBd28xVzVNZlZUUi1VQ20waG9GcE9tNVRha0lLNWh6QkF1ZGpXVEZTbjU4amM0N0FUem1EbGw0WjY3LTBNVEtGaFZ4WW4xeW44aWZrbXllODgtR2NYaWllLVkyaUtqaUtJOGY0WHJ0Qnc?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSk5vbVpGMEkzZVhVbjNoUFJUOWMyaGZRQnRFVlhPZVJUM1ZjX2ZFazQzOXAzUWZFRjQyV3c1WEVTZmV6d2h5Nm9lWm9ZSk5iR1UwR2EzbDdBeFp5TjM4SnBqZmVGT1BRUDZoWU9DSnc3OUJZbDRBaHctLTI1NmkxZEZRS01HOUYwY2djZHdWeldRMU03YVVlXw?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -507,12 +515,12 @@
       "href": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUksySm9OMGd6emEzdG56Uk8zcDcyekl5Qk1rZHdueTFBYkVkMmV3eWxveWxVM1kwUHJJRmd2eFNRN190UE1fYXpxbHJ1LXVqU091TU9NREdjeXY5dnVsVzVsM1NzVnNTSVlrODN5TEJZdmR2U19wU3hfaEFjUW1BaW9sUXFmamFFMHhKSC1LT2FFWHdI?oc=5"
     },
     {
-      "outlet": "El Día",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
+      "outlet": "Visión 360",
+      "logo": "V3",
+      "favicon": "https://www.google.com/s2/favicons?domain=vision360.bo&sz=64",
       "quote": "“Los políticos también tienen que ajustarse”, Samuel teme que el crédito del FMI vaya a financiar el déficit",
       "date": "24 de julio, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON2xha3BNMUpwT0JTbE5QaERlSzk5dVI2UFl4ZktRUU56a1Vlck5WOE1ONU9zZkMwRGg5RXVXeFlkQW5kZlhZV1ktWE51c1hzTUh3Z012WnFYU1VwZi1aNXdkYWZOeURHcjdZWjVMaVFmSVNyVGNKb0pwWk1PRnpiekJ2NkM0Y2VHTVhfNThCcUIwemlKZ1hqUG93MHhadlREN3ZkVjd0bUdyMWMzSDVmR1ctTWFLVFV0Z09PdkFJMk5HREJ6NG80OUk1VjlMN21KVHF3YmNmNm9DNURKOXRqZkMzalRHZw?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOa3huMkEwNnFMMFc1SEJlRUtMY01aWTFpZUJEbUNvZlZWanF2RjdsdFFJZHB3MFp6am1SVllLR05DZ2hwY1czeTlwOHhCZE43SkF2UGlPZjFuMUk4ZnBRdi0tRl90VFpUQXBGMGpadmdwNmpLc0lZS25iSVBtNmlYdk9DWHZEV2ZVSGo3aEVPaFZhdkd0UXRKMlBKaFQ3czJGY0RySms0VmY2N0dCVXJTOGJZVjhGZXpQSV9VeTBkWTRzSHhjel9Ed1lQVTJsX0VoUkg1MUZkMjh2Vk9qa1RmU01QTktGZ1BOWE9xVtIB8gFBVV95cUxQUmpVNExpRHJiNk5iLXJZMjhHZW9iaU5OZGkwNWJoWXRGTUdSaDVnVGctc1NOcXVob0s5NE44Y1NWam0zQzNaV2RYSktvdFM5SnNBYUEyQ0t1VU0yeFV1UV9UVUZFWGNfdXViZ3BueFo4NUdyak1GUlRBdkNDeDJfbWFBenFQX3cyVTB0dXZ6ZzJmN2FEMnRqUWFDMF9LeXdxd19vU3hyUGh1Tks5cWo2cFVwQnpEbXRiSDRNSWRTN3R1dUstZlUxbDJTdmZjb29ZN3hMSlZ3LUpMd0dyMXFfdm1pZk84RTFyUWY0cGxLVE1sQQ?oc=5"
     },
     {
       "outlet": "Correo del Sur",
@@ -657,6 +665,14 @@
       "quote": "Bolivia mantiene el precio de carburantes pese al costo de una nueva subvención",
       "date": "17 de junio, 2026",
       "href": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEtTZzhxd1BJeDU0Y2R2YXhBMnBvQnJzRHVGRlhRTnBkZHBuRU9VNU5EWlNuVFFYeEFaLTJtQkEwem9qMVRmTnhsNVAzMUNleS03U3dabm5VcEVVR0JMTnNMdXAtY2tIR1RVQUJCRTV0UUZvOEtuQVlSNFdCRWh1bU15bkJadmZmQ0JmRlhLTTYyM0xyR1VLbXEtYU9PS0k0WmJzWkpBT2VHZw?oc=5"
+    },
+    {
+      "outlet": "Facebook",
+      "logo": "F",
+      "favicon": "https://www.google.com/s2/favicons?domain=facebook.com&sz=64",
+      "quote": "🗳 El académico señaló que su decisión responde a convicciones de un demócrata liberal y no a una afinidad con la izquierda.",
+      "date": "9 de junio, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS29hc1VNVzhMS3dSSHJLX09tUGd5WmZra1otX0tHSmppalFIWHI1YXdsbm41VEhjRlpzXzJwX3F3cWRNNlRkQThENUdNUGdqSG9JZXNmdHJlUVpuVnVpMXFyLUFMSWc4ZVNXRUpTblNUdGh5ZWU1WmFaUXYyc3RENGxFU0pJcnRXd1ZiTVR4OHYtN1NXalhMYjNCcHpKWVQ2V3k3U2FFU05MQ0Y3ZWJJc1FCV2hNenY4ZFk0LVJtUVhFZnVydzluR1FqalBwemU1Z1lvTGxZUWxNb2YyMHBtOFN6cEU2ODBwdkNQSzdybUhCM3N6R1N5M1ppM0xjZzQ?oc=5"
     },
     {
       "outlet": "Red Uno",
@@ -990,17 +1006,17 @@
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "Más sueldos, menos obras: el gasto corriente domina y ahoga la inversión pública",
+      "quote": "La refinanciación al Tesoro y la independencia del Banco Central de Bolivia",
       "date": "10 de febrero, 2026",
-      "href": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNXcHFtdV9fdWg5dFBHaW1QNVVmX211OUlXUldQWVFMbUNLY3h4UnRxdldHdTM0dXZwd1JydVNMUl9Mb3dtcENyazVRa3Y0OWxhN1NPd09HUTNFN3JmbkNZZmNsYmg5WnRiVnkxTDNfYlV5YktCNjhYTlpuellubEcyXzM1SmhzaVhtdWlMZ0xBMHdSdFFxNlZ5dngzTF95bEZMT01ZY2UtR2VCelE?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTRVaEROZUFlRW5icmFfNWF3U1hqaWpMTVltUE1XRFppcEtZaWNmb0w0YjlPX1pkRDN1TFdBZEQ3OWs1aDNMOU5OTkJ4d2dNRFFoZjBvaGM0TXAtaUluRm8yZHlDeGJPbkhoU2xzR3lvTWlDaDNuOVRVTlZBc2RnM3MwR19IRFdLLXFRaUtRMFBOcWxmWGRGNDFMcUlidEJQZ1E?oc=5"
     },
     {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "La refinanciación al Tesoro y la independencia del Banco Central de Bolivia",
+      "quote": "Más sueldos, menos obras: el gasto corriente domina y ahoga la inversión pública",
       "date": "10 de febrero, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTRVaEROZUFlRW5icmFfNWF3U1hqaWpMTVltUE1XRFppcEtZaWNmb0w0YjlPX1pkRDN1TFdBZEQ3OWs1aDNMOU5OTkJ4d2dNRFFoZjBvaGM0TXAtaUluRm8yZHlDeGJPbkhoU2xzR3lvTWlDaDNuOVRVTlZBc2RnM3MwR19IRFdLLXFRaUtRMFBOcWxmWGRGNDFMcUlidEJQZ1E?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamNXcHFtdV9fdWg5dFBHaW1QNVVmX211OUlXUldQWVFMbUNLY3h4UnRxdldHdTM0dXZwd1JydVNMUl9Mb3dtcENyazVRa3Y0OWxhN1NPd09HUTNFN3JmbkNZZmNsYmg5WnRiVnkxTDNfYlV5YktCNjhYTlpuellubEcyXzM1SmhzaVhtdWlMZ0xBMHdSdFFxNlZ5dngzTF95bEZMT01ZY2UtR2VCelE?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1347,20 +1363,20 @@
       "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFZ3aUl0NnNkemp3U2FlX0lrc3pBMjhqVklfV01FTnBFVGZaenoxNTRyVTllWFdiYUlGTEZPbWo0ZWZzMnZSczgtM2F1cEpsNWx0cVVjRHBFdjcweC1GWXRJSzh4NzJ3YkVSU0FBRGpPNTlsVmlPSEVEVDg0SDJjLVNpMllnM0tsdjFfZGcyaVJYdW9QYXhaUi1KSk8yWkZGLVNJc3BnRklGMmxwQlNwR083dnZhazhOZTV5aHlsYTVNUQ?oc=5"
     },
     {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "Calculan 500 mil pobres más en los últimos años",
-      "date": "16 de octubre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVdCT05tc3Y4N2tIdWNEQkcyZDIxZHo2UEZPSTRkX21UVEZ5eDI3M0NWbF9TTldnMllYSXh1ZlBMQ21nZkYxTDg1bXlXSUdKc1BCMmpQMmlPY1B4U2tuLU5sUUw4Z29ZT2dOQkExbjQwUTVjcEFmdjd1MVNWdXdHaGJ6SHBpMUlXWG9XXzgxWG1rc1Q5WmdFYzVxaw?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Precios altos y ventas en ‘picada’, el drama de una economía que no crece",
       "date": "16 de octubre, 2025",
       "href": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzV4RGdOWXl6SE9YOVZUcUJ0VXA4eWJETHVYbU5LVjhGX1RsUlNHU2JYQ1ZMREpGV3dFUWRUX2g4U2wxclNHZG9BeFcxNm1aZkpvaS10MFF0NlFBdGk4V3BzbVlTR3B6dEpxdERKbkphM2F0bkp5U0wxQkwzeWJQeWFrR3pwb1ZoQWhlRC00bkptUUlmUXIteFVB?oc=5"
+    },
+    {
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "quote": "Calculan 500 mil pobres más en los últimos años",
+      "date": "16 de octubre, 2025",
+      "href": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVdCT05tc3Y4N2tIdWNEQkcyZDIxZHo2UEZPSTRkX21UVEZ5eDI3M0NWbF9TTldnMllYSXh1ZlBMQ21nZkYxTDg1bXlXSUdKc1BCMmpQMmlPY1B4U2tuLU5sUUw4Z29ZT2dOQkExbjQwUTVjcEFmdjd1MVNWdXdHaGJ6SHBpMUlXWG9XXzgxWG1rc1Q5WmdFYzVxaw?oc=5"
     },
     {
       "outlet": "Asuntos Centrales",
@@ -1451,20 +1467,20 @@
       "href": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3E3VHhyX29NWEwtQ2hJbGFNRnlOVDAwczNJQ0lOQXJlZFJyMTIyN09TRGZvdHRIMDZnb2ZNRWs1UklFWXZ0VGl2TEhFejNhRTdINE14QzZ3R2NwbERWNkZJUEVvb1lWSUQ0ZGd2bXlDcWtqZEowMXNCV2lqN2JVWnMxNWYwT1ZkNjU1S1N2SFJ0TUJHOFhsX0ZVS01uRFNtVFRHQWdWbV9KOXc?oc=5"
     },
     {
-      "outlet": "Urgente.bo",
-      "logo": "U",
-      "favicon": "https://www.google.com/s2/favicons?domain=urgente.bo&sz=64",
-      "quote": "El Banco Mundial revisa y dice que el crecimiento de Bolivia caerá a -0.5 este 2025",
-      "date": "7 de octubre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGJuUlpPVWVtTXZ2VHF0dlVrTlJxNTI5aUxycW44eEtHNWtudzUwNzVsSlYzeHhyZmJqaGc4bFZZYVFsdFdab19tVkpSNUZya3FvaWd5dnltOFpINnpXSG9HSnJIRUw4Ql9DT0U4ZGVEOTc0ZTNLZS1KUHNHcWVTdk9RdnNXb29kbElqak9GaXlXYkJrclpnVnlOT0lFNVl6ZnBIU2YwNmx6Qy1XaFB0eg?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Crisis fiscal en el país ¿y los municipios? un observatorio transparente",
       "date": "7 de octubre, 2025",
       "href": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkp1OEFmRmZuamlfaWxob3NEaEVBaHI2dHQ2NUN0TmUxYXR1RnhDMVZkeXpVYTRoZVVGcHpWTWVlYjNIY2t2bThsdzByS015UEY2VTlTQ095R2NJaVB5LXlSVnVfdlVsRWl5QWRTckhVUDZCWDFOVC1xNEhkeF9aNy1zblJaTHRlWXllNHA4QzZ2Sl9WR1hoRkdmMzU0T3FJY3llbGFvNU9YUVk2QTBHTnJSVlFVeGxUdFE?oc=5"
+    },
+    {
+      "outlet": "Urgente.bo",
+      "logo": "U",
+      "favicon": "https://www.google.com/s2/favicons?domain=urgente.bo&sz=64",
+      "quote": "El Banco Mundial revisa y dice que el crecimiento de Bolivia caerá a -0.5 este 2025",
+      "date": "7 de octubre, 2025",
+      "href": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGJuUlpPVWVtTXZ2VHF0dlVrTlJxNTI5aUxycW44eEtHNWtudzUwNzVsSlYzeHhyZmJqaGc4bFZZYVFsdFdab19tVkpSNUZya3FvaWd5dnltOFpINnpXSG9HSnJIRUw4Ql9DT0U4ZGVEOTc0ZTNLZS1KUHNHcWVTdk9RdnNXb29kbElqak9GaXlXYkJrclpnVnlOT0lFNVl6ZnBIU2YwNmx6Qy1XaFB0eg?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1489,14 +1505,6 @@
       "quote": "Santa Cruz inaugura Observatorio Fiscal: una radiografía inédita de sus 56 municipios",
       "date": "3 de octubre, 2025",
       "href": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSXA4dm8yRlJrLXNfcXFZN2I1bGNGLWV5UEJ4SUN2cDhqUURjRzg3Q0tOZzhCUU11ZUpfdjZRd09kVUw1N0lPa2h5eUlRTWEtXzVXaGtEOXVxR2NyUU1XUXpZczdTMWtzaGs5dHdPU0c0VDJOekF2cWpDS0owbmlwT2EtV1RoY2JMcGhlakd6NnFQV3A5M0piYTBra0czanZyX2IzcDlISk5pV0RHRTlVM0NPZTNaQlVxWnFPMjVWY2hSZ19FMFFGcDRWLTNWeUQw?oc=5"
-    },
-    {
-      "outlet": "El Deber",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "Opinión",
-      "date": "1 de octubre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9veTFXTWMxNW1CU3pEbzRZMnFaSTFyRllIWnFlb1hHQ3NHRUNCd3AwX19LYUhUcXFXS01ZVUhMbVZyZHZtdjIw?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1643,12 +1651,12 @@
       "href": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPemNDZlFpNDFyNXdyT25WQTEyV3hpWGtlUE1JMEl0bWpiSTBYMTRnT2FfQTdUTEhpRHNJQUhwcVhDUF9HSW5Vb3lhS2h3dURZLTROdDFHSFd1RnpEMEZhN2F4bXU0RE91VjNMclE3NHF4ZjFRMzlxVjQwN01FX3JITkhZbVZSQWRYbUJzV3ZJVDgxdDktcHg3d1NuTEx3WkR6TXlZX2xmcjE5dHV2?oc=5"
     },
     {
-      "outlet": "eju.tv",
-      "logo": "ET",
-      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "El Banco Central solo devuelve 3,7% de los dólares retenidos a la banca",
       "date": "3 de agosto, 2025",
-      "href": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUtWcF8yeDZ1bVh3WWU2V1NIT25abFRjeWJwMkt6aDBnSGZ4aTFPRndKUGVkTUloUVFhZkZzcEd5b1RiWGhXRWtmMXBYcDZiNEJNNmU3clh4bGpZLTk3aHVVR3B3ZUpMUk1GUllhUWhxTVVuLVVpb3poQ3FDS1FHUnd2LWItTU54NlU2Sm1MemF3Uk01Yng1Qg?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzBvbkE1ZW9xNlZjYThqMVhRNWhWTjB0T2Zac0hoZXNnNGtyWXpEbktkOWhuYjhBVlg5dHd2cUx1MTMzS01NaXQ2dG1Fa0pqWkMwQng0X0VKWXNBNWwtNzdrNklkbTZYbkR0cDdNd0JiLW4xLXVvRF9WV0VEODY4YUs0Sk1ZdFZKMkphZmFyMkUxeldOamlJVTFSQkxYQVNycC1QbzAtSHVSYlk?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1699,12 +1707,12 @@
       "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFNDLXR2UzIteXRJR3VwLUtqRVJEdU9ISXZuTmo3enBmX2x4Y1d2enNNU1oyeThDOUQ1eHRGOHBwYmhYbVl4ZlAyS0xEaU9aNk81Y0J2YnFOOGJfODlqdUxrQ0xSSEJBcE9CcGhFRmpjVmRXNkxWcDd3Vk94ak0zVml5OGUyWUFnaWQxOElzeENDclhaTWsyaHg4ZFJON1ZMQi1uSlB2blQyZlowWXlGS2lwY3UtWGV5MW53?oc=5"
     },
     {
-      "outlet": "eju.tv",
-      "logo": "ET",
-      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "El fracaso de dos modelos: Bolivia no supera el umbral de ingresos medios bajos",
       "date": "13 de julio, 2025",
-      "href": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlRlSVJ0N3N5U0xEcUxhMUoyOWx3emR4cWRPUnQyd3lTLWZwYi1uRGlMdktWOVM0V1F5aVUwTXN5Vmg2NF9OR0R4M0xpUTZIMUtYdjB5cUZ4OW9FRTZmY09CS2FsVW42bGtYckxEU1l6RGpjMmFPUzZabFdpemljZ1NXdlJKZ2gxTXYwSXhJZHk0N1loc0lMMC1GVUpWNzBaMmZKZg?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmpLcGplTDVxbERUYU1YVExzMzExQkwtamNkTnkwbGRzdm5nVFFxZDJob0xhNmprZmVocHdVbnVfUUhYeUpGdkZVS3NaNEV3LUhkUlFRVGxGS0IyZGp2dWJPeHd5T2h6emdLXy1sT2JmWVF1cXRwSzFiS1l2TlU1S0I4dU9sQzVJWF9Edzk4VGxQcVdtTUdwdC13QlZaVWhoWV9wSEdTb2N1V0JkWGlGemFJeUtIb1hPVUE?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -2075,14 +2083,6 @@
       "href": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13cTdSX0hQcGRTc3RJdXVpWXlQRWR1WDVXeTZoWDJVVlFIUHBNa3BBTDdqcTRvUlVRb2JRSGxhU1IxWXlCcHdMLVlycm1qYmpxUm13SDJWVElZNUxHNkR2Ylp0MTdfNktVdjB2NkcyejhXVllR?oc=5"
     },
     {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "Un 8% del parque automotor de Bolivia migró a GNV en 25 años",
-      "date": "25 de marzo, 2025",
-      "href": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdE92cWF4TW9qczN6aENqN1B4QlJPV0lLeTFaejZweW5PaThTb0pncUZnTDczcThJeXFEb29wS3IwM0VrS1lHSUw5dkZ4NUVFaXpVWEFWQnJOeENjeVJDVWhGT3pncEx5OGZVWE44cmlHNmc2MnF1emstR2U0WXpJRzdZUENWWFlUSVJRem9oWVhzRzJoM0R1TWF2dXNFdVdlWXlqdWFTNGNlZTQ?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
@@ -2097,6 +2097,14 @@
       "quote": "Compras en el exterior tienen una comisión en base al dólar paralelo, según nueva determinación de la ASFI",
       "date": "25 de marzo, 2025",
       "href": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdW1OV01TVFlUSFNXYkZSUTNjQ3NNakVzc0NZZnlnUmRBVkpuU0NIcXh6VUVVMEpSOUFQc3hqaTBoZTY1aElkMV9TVERiSzdLZnNMazNNSFVfSkxrcDQ4QzNaeGFXYUV4aEdPTThPUW5RUXhGVnNwZHFRM2dQQW0xVDdNZ0psRzNNTEt0NFVZZWZyNS1Ycl9aSFQxMzFLT29YTUw1d0FudEg0ZmFKalN6a1F1ZGc1VF85YktQV2N2Qmx5MXA5Uy1rT2hrWVdNRzRNQ0JWbW5oMzUyakxSTWc?oc=5"
+    },
+    {
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "quote": "Un 8% del parque automotor de Bolivia migró a GNV en 25 años",
+      "date": "25 de marzo, 2025",
+      "href": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdE92cWF4TW9qczN6aENqN1B4QlJPV0lLeTFaejZweW5PaThTb0pncUZnTDczcThJeXFEb29wS3IwM0VrS1lHSUw5dkZ4NUVFaXpVWEFWQnJOeENjeVJDVWhGT3pncEx5OGZVWE44cmlHNmc2MnF1emstR2U0WXpJRzdZUENWWFlUSVJRem9oWVhzRzJoM0R1TWF2dXNFdVdlWXlqdWFTNGNlZTQ?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -2243,12 +2251,12 @@
       "href": "https://eldeber.com.bo/santa-cruz/santa-cruz-la-region-mas-poblada-que-alberga-al-27-de-los-bolivianos/"
     },
     {
-      "outlet": "Unitel",
-      "logo": "U",
-      "favicon": "https://www.google.com/s2/favicons?domain=unitel.bo&sz=64",
+      "outlet": "eju.tv",
+      "logo": "ET",
+      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
       "quote": "Migración: Según datos poblacionales, se fue más gente de Santa Cruz de la que llegó, advierte Populi y pide al INE dar certidumbre",
       "date": "29 de agosto, 2024",
-      "href": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMnBDUkVWbV9oaVlaWWRQS09wRjNNUWdmdXBzdGRTcVBETGRocXN4QVlvRVg0TDc1R0U3dENwWURLcjdCOGFZbHpWSEg0U2ZhZEJQR1VzWUdQaEdHaGhCMEZ2RnhhajZTQTBPOGhPYjZuYlU2a05ETTFELVA5QzREdmdwdXFYaE5FYmN3X1QtbEl6SFMzTTdXd1NwbTdJWm9vVkhSYzFqNExMN01pSXJkU04tbll0ZjVjdERiS2dLaDg0SFBxRWoxS21rRThCS2hxWW45WDY1eTdYSjR4VEJfaXZtN1M0WHM5dnFWU1RPUVVlTThyTVNGeWE3QXRQZFAwbTYzU0pR?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ0l6TFN0a1hYMnlsQmRRdWFFMmw1UXNESVhIeFk3RE5yYnZlc2pRVE5vclMxLXZZc2J6eTlXN3g3UDJnRHZ1Nk5uemNTZFlfQ0JkWXpBMklNaUgzUHBkYW1YNVVsc0szTjE4MTJ6dVExb3hCekhxOUlQX09adlJRbXl5dWprd01taDBkanBUU0ppTFBjMGR6TlhaRHU2VmkzSGN3UHBsazhtZUxqbk9ZVnpWeGNId3N0cDF5cGFra0NPcVlwa2luMzFCQ3ZKaVRLTldWUG9GeDQ5MlRPQkdyUjQtV3VndGs?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -2481,6 +2489,14 @@
       "quote": "Piden a los candidatos plantear cómo enfrentar la informalidad e incentivar la exportación",
       "date": "22 de septiembre, 2020",
       "href": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeXV6cUdCT1B0Skt4aXVZdm1UWWJ1NlV5Nkt3QXB1VkJ4ZHZCWXIzbk5UU3BiYzh4blJCYWlBakVTR053NnJlczNhTWMyZWRRZ2EtVWlYZEt0WVY1bGRaQy04TUN1UUZRUzk5azZqUEFGNUJfZTA5eS1FSDJTLThqM3dFb0kzQ3RNS19TaUtubHhFSkEzYnhHT1ZfczFvMVFoNHhqRmZKeDVSRVJDcGJyOHpRc1BzajJtdGMwbDJISEpVa2p4aDB1RFNfWXp3dkQzbW9UQkFfTkd6TWs?oc=5"
+    },
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Opinión",
+      "date": "21 de abril, 2020",
+      "href": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNU9MQm1rSFhBaW9KaWlYc29wc1BPX2d1dGdCQ0ladXc3M3B4RDJ4MnZLSk1Yc2NYVU5scFR1LVYwTFg1N3Q2SWd4RXZwbnpwLTBfbTRRak85N1hjczR0dDBHOUpVT3BhNk1MU0Jn?oc=5"
     },
     {
       "outlet": "eju.tv",

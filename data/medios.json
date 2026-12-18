@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T17:12:58.287882+00:00",
-  "total": 314,
+  "actualizado": "2026-12-18T16:46:27.953580+00:00",
+  "total": 317,
   "medios": [
     {
       "outlet": "El Deber",
@@ -339,14 +339,6 @@
       "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaV9DalAwb2IweV9XeXpIZ1FqRHVtYTQ0X2g5QjhpUW9CaW1ka01KSXlPWHRXb1NwTHhQSWwyTjNLcXBiNTl5bFVIcFRDME9OaVROS1F5SzFFRWJnd3dEeWNUSDVmOVhzNzRUU1o1T3Ztem90V0JubmRsU0Njdnc2N09OMjNCSlBBdE45dHB6dFNIWjBHT3NiNmhhS0kyYi1sRU5RUjE0bjJnaDJQUFdRZGw0VDhkeGUxT2I1bDhuMWd3dw?oc=5"
     },
     {
-      "outlet": "Público.bo",
-      "logo": "P",
-      "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
-      "quote": "Precios mentirosos",
-      "date": "8 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbHdOSXo0ekhwcm9LZlIwUU8teFdjUGlRc0J3bFdCeURBVWtIbVg4a1ZVMjJfMnFXaGRZUUwwYU01VGdMdDZnblhMS2ljWWpFRkRaV1BGN3AtQQ?oc=5"
-    },
-    {
       "outlet": "Los Tiempos",
       "logo": "T",
       "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
@@ -369,6 +361,14 @@
       "quote": "Medida ante el dólar y la inflación: BCB inmoviliza 3 % de los depósitos en bolivianos en la banca",
       "date": "8 de septiembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5mUWQ5eUJWOHdwaEtvVFY4X1g1MUtnUllreUY2YWtGbWpjdHltWXMwbXhuS01heGx3SXNoTGtIdVJ0dV8zaUdiNk1fdWthT1cwWmE3YTc2ZE8zeU9zMHdWT3RSc3ZMWUhJZFhBSDY2RGd3ZzBMRTRCdjVGQ0Vsa0pZUmR5RXBjOERQYTljWUFXQzdtU2FEVjBTQlowcDVaTnkwQldlN1dmdXRadlhzSl83R041Ynhibml0Z19Bb1NDeWY0NWhVOFo0WVZGWF9zVGFsSWVKblI?oc=5"
+    },
+    {
+      "outlet": "Público.bo",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
+      "quote": "Precios mentirosos",
+      "date": "8 de septiembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbHdOSXo0ekhwcm9LZlIwUU8teFdjUGlRc0J3bFdCeURBVWtIbVg4a1ZVMjJfMnFXaGRZUUwwYU01VGdMdDZnblhMS2ljWWpFRkRaV1BGN3AtQQ?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -827,20 +827,20 @@
       "href": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbmEzellyRkl3bS1qOE5WZ2wtVkhuX2loZjVOSXRmOGVHQmtnOFlkOUVYUkxJa3hlUVU0Y0dPb3JRNmlVMHpkOXlScjF5Q1Nkb0JvU3hXMTFWSlliYjc0VV92Y2dzY1pyYnBxTjJjVm9UbGNINVlzb085amIwN2pYUWdnYVhUZGR5OFJzTHotZ2U2b1pJM3dRM25ZNE1nOHR5N1lGU0RDY3ZYUW1EZGlHbElHU1VUaXJCcXltTzE5cDl1bDEyYS1WRlhXX2k?oc=5"
     },
     {
-      "outlet": "El Deber",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "Gobernaciones dejan baja ejecución, déficits y el reto de lograr solvencia",
-      "date": "20 de abril, 2026",
-      "href": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmtET1UtN3hYc01McG1wbkhyaUdkQkJTejBDeURRMWNhVmxVT3dfS3Rmem01Wm9KRFM1YmVQcnZDWEZLVlJRdEJCaGl5NEZ6X1h3Q2Q5ZXQ5T19IQjRGeXVRenM3RnFuZUlVMTRvbzVvaVJpUVdkSUc0NG1tTHVTMGUyWlBwSktxRFVnTllRbnpXbmZyQ0Q0ZGNCSlZ1V0lDQnJRZFlQYw?oc=5"
-    },
-    {
       "outlet": "América Económica",
       "logo": "AE",
       "favicon": "https://www.google.com/s2/favicons?domain=americaeconomica.com&sz=64",
       "quote": "El partido del presidente boliviano Rodrigo Paz fue derrotado en los comicios regionales",
       "date": "20 de abril, 2026",
       "href": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1ZzMGhlWDdSV2QycmF6V3J2dUdXektUckJkYU5aLXVzR3FHYVlvcFR0Q2dmQ25aOXdZcnowREhvMldfeVpwUGtLemxfemVGZGFVTDhWdjVxOXNmTjYtc2M0SWhLTmFSZjU2STFwVXNpYVdkTGFZWjZOYXRMMHZkdVRfZjNlWHllbGxXYzZ0ZVRybGw1WWFURFh4M09Hb19tWGVFNE5FYUhZUVlDXy1KR1NxdVEwMEt4b2o0ZFBoWWxQbldEVzEyaDNURVZSNGFkbkZqTNIB2gFBVV95cUxOTi01eGtZZVNOdk0tS1VLVmgzY0hQckFEb0tsbHF5RGYyTFo3XzM0WUpFRUJVcTMwYTE5c3RtLXphTTFQbmk5eGwzWWk4LWUtUEViX1NGQ2xOT0cwQ1o4OFNxUFFzbjRGX1NsdjZfUDdMaU43MVZGVk01QjdFTlZVdXRROGkxREY4RlFiNHRyOUYxaG5XVF9zN2tiVTJ5X0VCd0VZRGk3UUpxQmFpak55QWpxWVUtdDRVN3lQOUFEM29aU3FTM0x0cWFKU2FCQkxaQUcxSzJ0Z0o2UQ?oc=5"
+    },
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Gobernaciones dejan baja ejecución, déficits y el reto de lograr solvencia",
+      "date": "20 de abril, 2026",
+      "href": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmtET1UtN3hYc01McG1wbkhyaUdkQkJTejBDeURRMWNhVmxVT3dfS3Rmem01Wm9KRFM1YmVQcnZDWEZLVlJRdEJCaGl5NEZ6X1h3Q2Q5ZXQ5T19IQjRGeXVRenM3RnFuZUlVMTRvbzVvaVJpUVdkSUc0NG1tTHVTMGUyWlBwSktxRFVnTllRbnpXbmZyQ0Q0ZGNCSlZ1V0lDQnJRZFlQYw?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1094,17 +1094,17 @@
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "El monopolio y la contracción del mercado frenan liberación de vuelos",
+      "quote": "Con cielos abiertos, BoA debe ser competitiva",
       "date": "15 de diciembre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2FTbnMxeVVBWURhdnBHVTVhYzhqWXdicG9MdkVuZ1hxREZPRnZaZVVTSW9ZaDB0cF9hTjFMV0ZnZXpad0pzQUZuRDRHbEg0UGR5UW9QS3ZseUJTME14X1hHWFJLNHpNc3ZBSGNKZHNVSjJCRkhpUE5GYjhTbkx5WXcwU3lhTTZTZF9GaWh6UDV4S0tJOExGTk1mMVBYZw?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT3kzZ2l2d3FiTmNjVVdTMnowTHZkeFd1TWFST252ek1kcDdzVDBRM21mQXBKdGFrUFhiQmNZa2lnYkJxWXM2aE84TjBwZ2ZzNlk2RkhwU2sydEpWQ3hJYkM4Q2ZRbGVlQnpsWjE3dldqOTNpM285SHUtMTZiX1owNzlVU1JTUjJ2YXVZ?oc=5"
     },
     {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "Con cielos abiertos, BoA debe ser competitiva",
+      "quote": "El monopolio y la contracción del mercado frenan liberación de vuelos",
       "date": "15 de diciembre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT3kzZ2l2d3FiTmNjVVdTMnowTHZkeFd1TWFST252ek1kcDdzVDBRM21mQXBKdGFrUFhiQmNZa2lnYkJxWXM2aE84TjBwZ2ZzNlk2RkhwU2sydEpWQ3hJYkM4Q2ZRbGVlQnpsWjE3dldqOTNpM285SHUtMTZiX1owNzlVU1JTUjJ2YXVZ?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2FTbnMxeVVBWURhdnBHVTVhYzhqWXdicG9MdkVuZ1hxREZPRnZaZVVTSW9ZaDB0cF9hTjFMV0ZnZXpad0pzQUZuRDRHbEg0UGR5UW9QS3ZseUJTME14X1hHWFJLNHpNc3ZBSGNKZHNVSjJCRkhpUE5GYjhTbkx5WXcwU3lhTTZTZF9GaWh6UDV4S0tJOExGTk1mMVBYZw?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1883,6 +1883,14 @@
       "href": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVdxY2FTc2hQSHFNRWRKV2NIWWJlTUJXeThab1BLS0pPWXdvNUJBakxjd1NhS2hlem5vTDRTeVo5RGpBcC03UzlLMDBWSHUwQW5vcGozdFRVbHlMX2ZMc2Z3d1lzZmpiNUN6TUFLQm9JcXdiaXIxOFR4a042NjNTVGFTQ0FsODRBb2FKTHN1NjRBb2RTN0FaNnpaU1h1bjlXWkY0RFUydmtxamhJVHc?oc=5"
     },
     {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "¿Hacia dónde va la democracia boliviana?",
+      "date": "27 de mayo, 2025",
+      "href": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUkFycjdHZkRNNzZGd1ZCWXNfbmVaRC04Zi1DOEVJV1BjVWI5a1pFakY3ekhDeUNtdS13c1c5cTJnSS1QVHR6WXFZcFRIMkJPWTFlQzcyZXFqSTlTUkN6SjdmYlN2dDRYQzgzT3d5Z29MNkFXVlNiWHhVLTBwMGlZN3dOMA?oc=5"
+    },
+    {
       "outlet": "El Mundo",
       "logo": "E",
       "favicon": "https://www.google.com/s2/favicons?domain=elmundo.com.bo&sz=64",
@@ -1937,6 +1945,14 @@
       "quote": "Especialista pide vincular alza salarial a la mejora real de la productividad laboral",
       "date": "6 de mayo, 2025",
       "href": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRk1xYTNvSlB3WW5wUGNjSzM5cHhCbktDNDdDSjN5WVFFME9VQ1BIY2MzTkNRZFJ6NlB2UXBXOFhZMGZ1WlRrenBxUk1GaTlBbkQxMU5CZVk0TmtRbHBuRG1uM0pYd1cwTl9kZFZfUUo0eHdRRmd0czMzdTdrdXk2ODRsM1VnaGR4ZXRnMW1kZjVkX1k0VmNDS1BlNExKNjJWRDZNTWVUQV94ZjJ4OTRRWHFOaEc5QlRkQTRGWUxOS2Q?oc=5"
+    },
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Cada vez es más caro alimentarse con una inflación que roza el 6%",
+      "date": "6 de mayo, 2025",
+      "href": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVc1LXFWWklpSFhNeWdyQXNVeFJuWFROd21hSUFIOWdzbE56ZUNaOTVNZFJCdmw1VHFwdndkWDhWNklTUXN4dDJ2RVNvMHUxUFhSSTd6aGxkU2hlV2dmTGU3T295Y2pUcXRQZUdsUkNpb1FHVVlIeVllTTU0enIwZjluYWM5Vl9PUVdnVkx6WC1iT1RBa2hMWEJ3dWtwUlVjZXNoSTJRRQ?oc=5"
     },
     {
       "outlet": "eju.tv",
@@ -2129,6 +2145,14 @@
       "quote": "Emisión monetaria en Bolivia creció un 20% y economistas advierten sobre una espiral inflacionaria",
       "date": "16 de marzo, 2025",
       "href": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTRodVZlWmtrM1hrUURvODE5REJzSDRiMlREVE41VUc3TXc5bHZVYUtEMUZDYnBERzRZTkk5S3o5MzdiWTVJQU5qLVJtdW5ienFHM2lfNGlaY193RkMxMXpnZERkQ1Z2MkpJdUVpNEFNRVo0cUtXcUhxdVd4VnNoSVdXLVFOaENsYjJpMHJrX2NqWThLWW5hakpXZ3JhVjN2U2tWT3c4dU9UV3dwc2tabnZJNFk1dkdCWGpTREtjT2dydk1CRzZtWW1rdUU1d08xU2o4?oc=5"
+    },
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Potencia en potencia",
+      "date": "2 de marzo, 2025",
+      "href": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tT1pSLXhpZ3hhZlljZGFPeFlLSGdROEVaeXVNOXh2bFVCdmhVMTN1Z21vU2VTY0tWeXVScWo3R1ZNQnJva3hqME1oRG1kaDBkSzQweUh5Tkh1YTNLZ050blA3b19zeEtLQ2pV?oc=5"
     },
     {
       "outlet": "Público.bo",

@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T17:43:31.811479+00:00",
-  "total": 320,
+  "actualizado": "2026-12-25T17:44:25.615335+00:00",
+  "total": 321,
   "medios": [
     {
       "outlet": "El Deber",
@@ -523,20 +523,20 @@
       "href": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3MyXzdRazEzQk0yWGZ0Yjlnb2xoV0lseE14WEF6NU9Ib1NfaHA2VkxCcHcycXp2ZkpyLXN3Wlc4QjVvVlpyWjd5eUxST0NfNHR5WC1mVHZrR0xCMkdLZGZGbU1ZRnY3TDdpWXphc1JUcU0wdzBuNjZqSkQ4bEoxY3Q3MTlibzlubXNHN1lzMllwZEJ3cDFRLUhscWhSMGViUnBUNXRtaGtOY1pvTHR4YVBHUVFnVFBDS21Pc1lnbHM?oc=5"
     },
     {
+      "outlet": "El Día",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
+      "quote": "“Los políticos también tienen que ajustarse”, Samuel teme que el crédito del FMI vaya a financiar el déficit",
+      "date": "24 de julio, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON2xha3BNMUpwT0JTbE5QaERlSzk5dVI2UFl4ZktRUU56a1Vlck5WOE1ONU9zZkMwRGg5RXVXeFlkQW5kZlhZV1ktWE51c1hzTUh3Z012WnFYU1VwZi1aNXdkYWZOeURHcjdZWjVMaVFmSVNyVGNKb0pwWk1PRnpiekJ2NkM0Y2VHTVhfNThCcUIwemlKZ1hqUG93MHhadlREN3ZkVjd0bUdyMWMzSDVmR1ctTWFLVFV0Z09PdkFJMk5HREJ6NG80OUk1VjlMN21KVHF3YmNmNm9DNURKOXRqZkMzalRHZw?oc=5"
+    },
+    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "El ajuste fiscal será determinante para el impacto del crédito del FMI",
       "date": "24 de julio, 2026",
       "href": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUksySm9OMGd6emEzdG56Uk8zcDcyekl5Qk1rZHdueTFBYkVkMmV3eWxveWxVM1kwUHJJRmd2eFNRN190UE1fYXpxbHJ1LXVqU091TU9NREdjeXY5dnVsVzVsM1NzVnNTSVlrODN5TEJZdmR2U19wU3hfaEFjUW1BaW9sUXFmamFFMHhKSC1LT2FFWHdI?oc=5"
-    },
-    {
-      "outlet": "Visión 360",
-      "logo": "V3",
-      "favicon": "https://www.google.com/s2/favicons?domain=vision360.bo&sz=64",
-      "quote": "“Los políticos también tienen que ajustarse”, Samuel teme que el crédito del FMI vaya a financiar el déficit",
-      "date": "24 de julio, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOa3huMkEwNnFMMFc1SEJlRUtMY01aWTFpZUJEbUNvZlZWanF2RjdsdFFJZHB3MFp6am1SVllLR05DZ2hwY1czeTlwOHhCZE43SkF2UGlPZjFuMUk4ZnBRdi0tRl90VFpUQXBGMGpadmdwNmpLc0lZS25iSVBtNmlYdk9DWHZEV2ZVSGo3aEVPaFZhdkd0UXRKMlBKaFQ3czJGY0RySms0VmY2N0dCVXJTOGJZVjhGZXpQSV9VeTBkWTRzSHhjel9Ed1lQVTJsX0VoUkg1MUZkMjh2Vk9qa1RmU01QTktGZ1BOWE9xVtIB8gFBVV95cUxQUmpVNExpRHJiNk5iLXJZMjhHZW9iaU5OZGkwNWJoWXRGTUdSaDVnVGctc1NOcXVob0s5NE44Y1NWam0zQzNaV2RYSktvdFM5SnNBYUEyQ0t1VU0yeFV1UV9UVUZFWGNfdXViZ3BueFo4NUdyak1GUlRBdkNDeDJfbWFBenFQX3cyVTB0dXZ6ZzJmN2FEMnRqUWFDMF9LeXdxd19vU3hyUGh1Tks5cWo2cFVwQnpEbXRiSDRNSWRTN3R1dUstZlUxbDJTdmZjb29ZN3hMSlZ3LUpMd0dyMXFfdm1pZk84RTFyUWY0cGxLVE1sQQ?oc=5"
     },
     {
       "outlet": "Correo del Sur",
@@ -2545,6 +2545,14 @@
       "quote": "Opinión",
       "date": "21 de abril, 2020",
       "href": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNU9MQm1rSFhBaW9KaWlYc29wc1BPX2d1dGdCQ0ladXc3M3B4RDJ4MnZLSk1Yc2NYVU5scFR1LVYwTFg1N3Q2SWd4RXZwbnpwLTBfbTRRak85N1hjczR0dDBHOUpVT3BhNk1MU0Jn?oc=5"
+    },
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Análisis",
+      "date": "19 de octubre, 2019",
+      "href": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUcUREakNUWUtmUWZKLXBEQkZaTTRCcUV1UV9aTExvMFc0SUxpUngzZXNrNWFnRU0xTVhWMGhIZGZxektfeHBBcGtZTQ?oc=5"
     },
     {
       "outlet": "eju.tv",

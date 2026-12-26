@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:44:25.615335+00:00",
+  "actualizado": "2026-12-26T16:51:08.708765+00:00",
   "total": 321,
   "medios": [
     {
@@ -75,12 +75,12 @@
       "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3ZPa2tiOUM5VXZhM3YwRGhBQlBKOXpIaWI3WV8xc0hBWVNxclQxQWw0QktRbVpoVkFsVkZ1MzRwZ25OMHlLelVPbEVsazNmUUpYbDJvSms1cXY3bmxENG5pLUR0a3o5d2EtZmJHbHlJLV9hdVlPbE9rQVN2WFpqYkFLR00yZ2kwZ2JEeUFUX3BWdlVzSXFUQUNhOGo1QW5teHV2OTA1blZNVlkxQmdFRjJtbUJkdVpMY2lJ?oc=5"
     },
     {
-      "outlet": "El Deber",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "outlet": "eju.tv",
+      "logo": "ET",
+      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
       "quote": "Presupuesto 2027 plantea un límite de créditos de hasta $us 3.500 millones",
       "date": "30 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3VhdElFNkRTOFd5RFUyaTA5cHNHaG53R2NsV3hBLTZISldqcHFweXRVRTZydkotZ19lMk5vMnFicDFWQ1VoYmxVQVJROGtCN1RzZThkNFFHU3QyaHZfQWl2MDdDN18ycjJNWEI2Zl9PYUd3cjQ4YWxaMFlzZm1QdVNpb1BPaVlTdTFRLUVGbThLZDdFaEJQR0xGRF9NZGFqM05r?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNlZaMzFNcWk2WjE3VnNNV0x2LTZUVF84azZXNmI2Y050ZzU2cHBoUHFYN2pNbmZucDlYZG5kYzR0RlhFckw3dWlDZFlRMEZ6NU80SkdPWW1RMFdvQzI1eTAyOXJLaGZ1U3UtRzF6VVVWd2RRM3FlNV9NcU5wem1UTlhUVVVzcjh4U1U2U0dFNFNuSzZfTms5aUFNTjBIZw?oc=5"
     },
     {
       "outlet": "NewsDigitales",
@@ -355,14 +355,6 @@
       "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaV9DalAwb2IweV9XeXpIZ1FqRHVtYTQ0X2g5QjhpUW9CaW1ka01KSXlPWHRXb1NwTHhQSWwyTjNLcXBiNTl5bFVIcFRDME9OaVROS1F5SzFFRWJnd3dEeWNUSDVmOVhzNzRUU1o1T3Ztem90V0JubmRsU0Njdnc2N09OMjNCSlBBdE45dHB6dFNIWjBHT3NiNmhhS0kyYi1sRU5RUjE0bjJnaDJQUFdRZGw0VDhkeGUxT2I1bDhuMWd3dw?oc=5"
     },
     {
-      "outlet": "Público.bo",
-      "logo": "P",
-      "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
-      "quote": "Precios mentirosos",
-      "date": "8 de septiembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbHdOSXo0ekhwcm9LZlIwUU8teFdjUGlRc0J3bFdCeURBVWtIbVg4a1ZVMjJfMnFXaGRZUUwwYU01VGdMdDZnblhMS2ljWWpFRkRaV1BGN3AtQQ?oc=5"
-    },
-    {
       "outlet": "Los Tiempos",
       "logo": "T",
       "favicon": "https://www.google.com/s2/favicons?domain=lostiempos.com&sz=64",
@@ -385,6 +377,14 @@
       "quote": "Medida ante el dólar y la inflación: BCB inmoviliza 3 % de los depósitos en bolivianos en la banca",
       "date": "8 de septiembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW5mUWQ5eUJWOHdwaEtvVFY4X1g1MUtnUllreUY2YWtGbWpjdHltWXMwbXhuS01heGx3SXNoTGtIdVJ0dV8zaUdiNk1fdWthT1cwWmE3YTc2ZE8zeU9zMHdWT3RSc3ZMWUhJZFhBSDY2RGd3ZzBMRTRCdjVGQ0Vsa0pZUmR5RXBjOERQYTljWUFXQzdtU2FEVjBTQlowcDVaTnkwQldlN1dmdXRadlhzSl83R041Ynhibml0Z19Bb1NDeWY0NWhVOFo0WVZGWF9zVGFsSWVKblI?oc=5"
+    },
+    {
+      "outlet": "Público.bo",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
+      "quote": "Precios mentirosos",
+      "date": "8 de septiembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbHdOSXo0ekhwcm9LZlIwUU8teFdjUGlRc0J3bFdCeURBVWtIbVg4a1ZVMjJfMnFXaGRZUUwwYU01VGdMdDZnblhMS2ljWWpFRkRaV1BGN3AtQQ?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -523,20 +523,20 @@
       "href": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3MyXzdRazEzQk0yWGZ0Yjlnb2xoV0lseE14WEF6NU9Ib1NfaHA2VkxCcHcycXp2ZkpyLXN3Wlc4QjVvVlpyWjd5eUxST0NfNHR5WC1mVHZrR0xCMkdLZGZGbU1ZRnY3TDdpWXphc1JUcU0wdzBuNjZqSkQ4bEoxY3Q3MTlibzlubXNHN1lzMllwZEJ3cDFRLUhscWhSMGViUnBUNXRtaGtOY1pvTHR4YVBHUVFnVFBDS21Pc1lnbHM?oc=5"
     },
     {
-      "outlet": "El Día",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
-      "quote": "“Los políticos también tienen que ajustarse”, Samuel teme que el crédito del FMI vaya a financiar el déficit",
-      "date": "24 de julio, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON2xha3BNMUpwT0JTbE5QaERlSzk5dVI2UFl4ZktRUU56a1Vlck5WOE1ONU9zZkMwRGg5RXVXeFlkQW5kZlhZV1ktWE51c1hzTUh3Z012WnFYU1VwZi1aNXdkYWZOeURHcjdZWjVMaVFmSVNyVGNKb0pwWk1PRnpiekJ2NkM0Y2VHTVhfNThCcUIwemlKZ1hqUG93MHhadlREN3ZkVjd0bUdyMWMzSDVmR1ctTWFLVFV0Z09PdkFJMk5HREJ6NG80OUk1VjlMN21KVHF3YmNmNm9DNURKOXRqZkMzalRHZw?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "El ajuste fiscal será determinante para el impacto del crédito del FMI",
       "date": "24 de julio, 2026",
       "href": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUksySm9OMGd6emEzdG56Uk8zcDcyekl5Qk1rZHdueTFBYkVkMmV3eWxveWxVM1kwUHJJRmd2eFNRN190UE1fYXpxbHJ1LXVqU091TU9NREdjeXY5dnVsVzVsM1NzVnNTSVlrODN5TEJZdmR2U19wU3hfaEFjUW1BaW9sUXFmamFFMHhKSC1LT2FFWHdI?oc=5"
+    },
+    {
+      "outlet": "El Día",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
+      "quote": "“Los políticos también tienen que ajustarse”, Samuel teme que el crédito del FMI vaya a financiar el déficit",
+      "date": "24 de julio, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON2xha3BNMUpwT0JTbE5QaERlSzk5dVI2UFl4ZktRUU56a1Vlck5WOE1ONU9zZkMwRGg5RXVXeFlkQW5kZlhZV1ktWE51c1hzTUh3Z012WnFYU1VwZi1aNXdkYWZOeURHcjdZWjVMaVFmSVNyVGNKb0pwWk1PRnpiekJ2NkM0Y2VHTVhfNThCcUIwemlKZ1hqUG93MHhadlREN3ZkVjd0bUdyMWMzSDVmR1ctTWFLVFV0Z09PdkFJMk5HREJ6NG80OUk1VjlMN21KVHF3YmNmNm9DNURKOXRqZkMzalRHZw?oc=5"
     },
     {
       "outlet": "Correo del Sur",
@@ -611,20 +611,20 @@
       "href": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNHc2dG13Y3pXazRwbFdPUFVHSy1QdlFNVGZVcVhJdjAzdzlNajBaWmNUOGQxcjJ6RFFLMjlpZm44STRvQ21FdGt5RHVzUnFKVkpDeUtENkNVLUk2Z3ltdFRkOGlYbVZmSi1SQ1hLeXA5TU1waEZJR19CMUV5VmpYNlN6Z3pCajd5YlotZndFYw?oc=5"
     },
     {
-      "outlet": "Correo del Sur",
-      "logo": "CS",
-      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "Economistas: Tipo de cambio flexible no resuelve escasez de dólares",
-      "date": "28 de junio, 2026",
-      "href": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbXdzcXFQcnQ2Q0xIT1JWeDVsRlZ5OUs3TGpURUhrTXNSOFZfSGJVRHlQLTZTRFpVa3ZGMTJUcnRSdHZIY2Rmem1vLTYxREQ3N0ctUlRXSEpvNFhfRmh5eVpkdmVSNVh0RWRNLUNqM2hGWjFoemM2TFlBd2VIM0JQTGp3WlI4SjA3R3cycGtKU3BvNDI2cXBBV0xJWk5DcUtEbndfMWtLbVJtRUlHUFlLM0JwT0o?oc=5"
-    },
-    {
       "outlet": "El Potosí",
       "logo": "P",
       "favicon": "https://www.google.com/s2/favicons?domain=elpotosi.net&sz=64",
       "quote": "Bolivia pone fin al 6,96 y rige desde este lunes el tipo de cambio flexible",
       "date": "28 de junio, 2026",
       "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeklUSm5sLXNBdk1xM2NRdmxhcHJ2U3hLaV83Zk90LW90Yk5GUEZ3ZmZzQkRPMy05TmFqZ2VDQ2pXejlIOEdrOXR1MVkyN3pGZUkyemtZOXVKMExCQU5SX1RpdWFhbnVQNnVXbVBuSkJGZ2p2aUJScUpqM3JZYVQ0TFh0cUpMZl9TSUp0RndPeWZCQlppckEwLXVIUURGTnplaHJiZjFRbllTWm1Ic0h3ZWEyODhNUUZNM3FB?oc=5"
+    },
+    {
+      "outlet": "Correo del Sur",
+      "logo": "CS",
+      "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
+      "quote": "Economistas: Tipo de cambio flexible no resuelve escasez de dólares",
+      "date": "28 de junio, 2026",
+      "href": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbXdzcXFQcnQ2Q0xIT1JWeDVsRlZ5OUs3TGpURUhrTXNSOFZfSGJVRHlQLTZTRFpVa3ZGMTJUcnRSdHZIY2Rmem1vLTYxREQ3N0ctUlRXSEpvNFhfRmh5eVpkdmVSNVh0RWRNLUNqM2hGWjFoemM2TFlBd2VIM0JQTGp3WlI4SjA3R3cycGtKU3BvNDI2cXBBV0xJWk5DcUtEbndfMWtLbVJtRUlHUFlLM0JwT0o?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -843,20 +843,20 @@
       "href": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbmEzellyRkl3bS1qOE5WZ2wtVkhuX2loZjVOSXRmOGVHQmtnOFlkOUVYUkxJa3hlUVU0Y0dPb3JRNmlVMHpkOXlScjF5Q1Nkb0JvU3hXMTFWSlliYjc0VV92Y2dzY1pyYnBxTjJjVm9UbGNINVlzb085amIwN2pYUWdnYVhUZGR5OFJzTHotZ2U2b1pJM3dRM25ZNE1nOHR5N1lGU0RDY3ZYUW1EZGlHbElHU1VUaXJCcXltTzE5cDl1bDEyYS1WRlhXX2k?oc=5"
     },
     {
-      "outlet": "América Económica",
-      "logo": "AE",
-      "favicon": "https://www.google.com/s2/favicons?domain=americaeconomica.com&sz=64",
-      "quote": "El partido del presidente boliviano Rodrigo Paz fue derrotado en los comicios regionales",
-      "date": "20 de abril, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1ZzMGhlWDdSV2QycmF6V3J2dUdXektUckJkYU5aLXVzR3FHYVlvcFR0Q2dmQ25aOXdZcnowREhvMldfeVpwUGtLemxfemVGZGFVTDhWdjVxOXNmTjYtc2M0SWhLTmFSZjU2STFwVXNpYVdkTGFZWjZOYXRMMHZkdVRfZjNlWHllbGxXYzZ0ZVRybGw1WWFURFh4M09Hb19tWGVFNE5FYUhZUVlDXy1KR1NxdVEwMEt4b2o0ZFBoWWxQbldEVzEyaDNURVZSNGFkbkZqTNIB2gFBVV95cUxOTi01eGtZZVNOdk0tS1VLVmgzY0hQckFEb0tsbHF5RGYyTFo3XzM0WUpFRUJVcTMwYTE5c3RtLXphTTFQbmk5eGwzWWk4LWUtUEViX1NGQ2xOT0cwQ1o4OFNxUFFzbjRGX1NsdjZfUDdMaU43MVZGVk01QjdFTlZVdXRROGkxREY4RlFiNHRyOUYxaG5XVF9zN2tiVTJ5X0VCd0VZRGk3UUpxQmFpak55QWpxWVUtdDRVN3lQOUFEM29aU3FTM0x0cWFKU2FCQkxaQUcxSzJ0Z0o2UQ?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Gobernaciones dejan baja ejecución, déficits y el reto de lograr solvencia",
       "date": "20 de abril, 2026",
       "href": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmtET1UtN3hYc01McG1wbkhyaUdkQkJTejBDeURRMWNhVmxVT3dfS3Rmem01Wm9KRFM1YmVQcnZDWEZLVlJRdEJCaGl5NEZ6X1h3Q2Q5ZXQ5T19IQjRGeXVRenM3RnFuZUlVMTRvbzVvaVJpUVdkSUc0NG1tTHVTMGUyWlBwSktxRFVnTllRbnpXbmZyQ0Q0ZGNCSlZ1V0lDQnJRZFlQYw?oc=5"
+    },
+    {
+      "outlet": "América Económica",
+      "logo": "AE",
+      "favicon": "https://www.google.com/s2/favicons?domain=americaeconomica.com&sz=64",
+      "quote": "El partido del presidente boliviano Rodrigo Paz fue derrotado en los comicios regionales",
+      "date": "20 de abril, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1ZzMGhlWDdSV2QycmF6V3J2dUdXektUckJkYU5aLXVzR3FHYVlvcFR0Q2dmQ25aOXdZcnowREhvMldfeVpwUGtLemxfemVGZGFVTDhWdjVxOXNmTjYtc2M0SWhLTmFSZjU2STFwVXNpYVdkTGFZWjZOYXRMMHZkdVRfZjNlWHllbGxXYzZ0ZVRybGw1WWFURFh4M09Hb19tWGVFNE5FYUhZUVlDXy1KR1NxdVEwMEt4b2o0ZFBoWWxQbldEVzEyaDNURVZSNGFkbkZqTNIB2gFBVV95cUxOTi01eGtZZVNOdk0tS1VLVmgzY0hQckFEb0tsbHF5RGYyTFo3XzM0WUpFRUJVcTMwYTE5c3RtLXphTTFQbmk5eGwzWWk4LWUtUEViX1NGQ2xOT0cwQ1o4OFNxUFFzbjRGX1NsdjZfUDdMaU43MVZGVk01QjdFTlZVdXRROGkxREY4RlFiNHRyOUYxaG5XVF9zN2tiVTJ5X0VCd0VZRGk3UUpxQmFpak55QWpxWVUtdDRVN3lQOUFEM29aU3FTM0x0cWFKU2FCQkxaQUcxSzJ0Z0o2UQ?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -2067,12 +2067,12 @@
       "href": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHhMeDhNWnpoWDk4anRSeFg0Mlp2bmk4Mk9lVzd4SjkyXzZocTlTVGdIU0lYSUtWazhHX0t5cW83bHRVZGs0eEt3bXlyT3lNNXhpbTZIZTEzTjZMQk9IWl8yR2tsOW1WNkxDTzBTOE80cnk4MWtZSUlQeUlQd2VlWnIwRE91ZEZSNkZ6emh1LWF2MHZhYk5peWlKWHZlaGRzeVhBZA?oc=5"
     },
     {
-      "outlet": "El Día",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldia.com.bo&sz=64",
+      "outlet": "Visión 360",
+      "logo": "V3",
+      "favicon": "https://www.google.com/s2/favicons?domain=vision360.bo&sz=64",
       "quote": "Conozca los 25 productos que más aumentaron de precio en un año, entre ellos el café",
       "date": "9 de abril, 2025",
-      "href": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWG5nZjBaMDJidWdlNElJbHk1VXBxOFd1UjlJQmlqemJReVJpX3ZySFJXUUROeHdEckd4aVNLN2pjM0hXRmhsWGdCM2dqdWdjWFhWbU5DSWRRekpkdjJtMzFPa0lneHlIamJBR0VCYnc5bkthZlNUZEJZZVIzZUoxOFNBcm04MkplNkJxUTVyUnpsRURPaFIzT0pkbEp1V3BDQzlUMlBxdV8wSk4xU1JldVZVS1NqaXBCOUhpWjlXNF82ZXhJNHIyMw?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTG11SjJkZG1ONFNISzNTZEVDZE5WMzlnMU1xTXE1UnI4V2ZRRkFFU3VqS0tUaXJXOG0zMzVvNy1OVUV5dVpBLUF4VEpyS3VsdlVMLXdBLUZsQ3hxUi1RaDRuZkJLWk9jazNNbnRFQWxPSS1ScnFJcjhtS0dGMFpDYVF6b29GUDJDZ3lJSGFjX3lhQ2p3RVJGaUtSNWc4N2ZFVDJhQV90MmhHU3Q1SWE3NFRMZDFvV0dfc1dDdTJyYnBSYXRRMWJyZExJNGUwNjjSAdQBQVVfeXFMTV83LW1JN3BuNGdqbmhQdG9ZXzJPejNBbXJqeDJJQ2I2WTZaT3lZZ3J5dnFnY09JZW1sZS1KSUtzRFhHMU9rMnFpU0dzSzV1bEIybUp4Wmw3M0dkTUJWaWcwRjBmYjdkWk5qS2xnaF9LdF9WRXVLenNkajNmWmVrMVZaWk1uUUh2akVldUFKTHJ3TnM4cGlQZ19adlJLdDhjR09aVlk3dzRrbEo2SUpYdlRKeEJEbGhWcUdNdExnTWdsQ3NJbFhmOHhmRFJwcUtXeVEwUzc?oc=5"
     },
     {
       "outlet": "Unitel",
@@ -2299,12 +2299,12 @@
       "href": "https://eldeber.com.bo/santa-cruz/santa-cruz-la-region-mas-poblada-que-alberga-al-27-de-los-bolivianos/"
     },
     {
-      "outlet": "Unitel",
-      "logo": "U",
-      "favicon": "https://www.google.com/s2/favicons?domain=unitel.bo&sz=64",
+      "outlet": "eju.tv",
+      "logo": "ET",
+      "favicon": "https://www.google.com/s2/favicons?domain=eju.tv&sz=64",
       "quote": "Migración: Según datos poblacionales, se fue más gente de Santa Cruz de la que llegó, advierte Populi y pide al INE dar certidumbre",
       "date": "29 de agosto, 2024",
-      "href": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMnBDUkVWbV9oaVlaWWRQS09wRjNNUWdmdXBzdGRTcVBETGRocXN4QVlvRVg0TDc1R0U3dENwWURLcjdCOGFZbHpWSEg0U2ZhZEJQR1VzWUdQaEdHaGhCMEZ2RnhhajZTQTBPOGhPYjZuYlU2a05ETTFELVA5QzREdmdwdXFYaE5FYmN3X1QtbEl6SFMzTTdXd1NwbTdJWm9vVkhSYzFqNExMN01pSXJkU04tbll0ZjVjdERiS2dLaDg0SFBxRWoxS21rRThCS2hxWW45WDY1eTdYSjR4VEJfaXZtN1M0WHM5dnFWU1RPUVVlTThyTVNGeWE3QXRQZFAwbTYzU0pR?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ0l6TFN0a1hYMnlsQmRRdWFFMmw1UXNESVhIeFk3RE5yYnZlc2pRVE5vclMxLXZZc2J6eTlXN3g3UDJnRHZ1Nk5uemNTZFlfQ0JkWXpBMklNaUgzUHBkYW1YNVVsc0szTjE4MTJ6dVExb3hCekhxOUlQX09adlJRbXl5dWprd01taDBkanBUU0ppTFBjMGR6TlhaRHU2VmkzSGN3UHBsazhtZUxqbk9ZVnpWeGNId3N0cDF5cGFra0NPcVlwa2luMzFCQ3ZKaVRLTldWUG9GeDQ5MlRPQkdyUjQtV3VndGs?oc=5"
     },
     {
       "outlet": "El Deber",

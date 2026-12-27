@@ -109,6 +109,15 @@ for _t in ARCHIVO_TERMINOS:
     for _y in ARCHIVO_ANIOS:
         QUERIES.append((f'{_t} after:{_y}-01-01 before:{_y + 1}-01-01', True))
 
+# Mes en curso y mes anterior: Google devuelve pocas notas por consulta y en las anuales quedaban
+# afuera las de medios chicos (27/12/2026: faltaban 8 del año, entre ellas las de Bolivia.com,
+# El Post y la Cámara de Diputados; todas aparecen preguntando mes por mes).
+_mes = datetime.now().year * 12 + datetime.now().month - 1
+for _m in (_mes, _mes - 1):
+    _desde, _hasta = (f'{_x // 12}-{_x % 12 + 1:02d}-01' for _x in (_m, _m + 1))
+    for _t in ('"Carlos Aranda" economista', '"Carlos Augusto Aranda"', '"Centro de Estudios Populi"', '"Mario Tomianovic"'):
+        QUERIES.append((f'{_t} after:{_desde} before:{_hasta}', True))
+
 # Señal de marca en el TITULAR (para queries temáticas gated). "populi" como PALABRA
 # (con límites), lo que evita 'vozpopuli', 'populismo', 'popular', y descarta la
 # locución latina 'vox populi'. El chequeo va sobre el titular SIN el nombre del medio.
@@ -131,15 +140,18 @@ def tiene_señal(headline):
             or any(s in h.lower() for s in OTRAS_SEÑALES))
 
 
-# Dominios cuyo nombre contiene "populi" (u homónimo) y NO son POPULI Bolivia.
-DOMINIOS_BLOQUEADOS = {'vozpopuli.com'}
+# Dominios cuyo nombre contiene "populi" (u homónimo) y NO son POPULI Bolivia, y Facebook:
+# Google indexa publicaciones sueltas de cualquier página (una de Infobae Colombia entró en junio de 2026).
+DOMINIOS_BLOQUEADOS = {'vozpopuli.com', 'facebook.com'}
 # Portales que repiten titulares rotativos («Últimas», «Más leídas») en TODAS sus páginas:
 # cuando una nota con el nombre de un vocero pasa por ese bloque, Google indexa el portal
 # entero con ese nombre (jun-nov 2026: 88 titulares de Nueva Presencia pasaron por el feed;
 # 3 eran de POPULI, y los 3 lo dicen en el titular; las demás —Lula, el Evangelio, el clima—
 # no lo nombran). Ahí se exige la señal en el TITULAR aunque la consulta sea confiable.
 # Vale también para lo ya acumulado.
-DOMINIOS_CON_SEÑAL = {'nuevapresencia.com'}
+# Oxígeno hace lo mismo con los episodios de «Palabras Mayores»: la página de un invitado lista a los
+# demás y entraban los de otros (Brockmann, Quiroga, Alejo) con la fecha y el enlace de esa página.
+DOMINIOS_CON_SEÑAL = {'nuevapresencia.com', 'oxigeno.bo'}
 
 
 def estructural_ok(headline, dom, confiable=True):
@@ -165,6 +177,8 @@ NOMBRES_MEDIO = {
     'americaeconomica.com': 'América Económica', 'connectas.org': 'Connectas',
     'boliviaverifica.bo': 'Bolivia Verifica', 'prensamercosur.org': 'Prensa Mercosur',
     'agrolatam.com': 'AgroLatam', 'nuevapresencia.com': 'Nueva Presencia', 'rfi.fr': 'RFI',
+    'elpost.com.bo': 'El Post', 'bolivia.com': 'Bolivia.com', 'abi.bo': 'ABI', 'oxigeno.bo': 'Oxígeno',
+    'diputados.gob.bo': 'Cámara de Diputados', 'diarioneuquino.com.ar': 'Diario Neuquino',
     'redpat.tv': 'Red PAT', 'bolpress.com': 'Bolpress', 'infobae.com': 'Infobae',
 }
 

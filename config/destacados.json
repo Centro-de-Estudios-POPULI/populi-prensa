@@ -1,5 +1,59 @@
 [
   {
+    "href": "https://eldeber.com.bo/economia/presupuesto-2027-plantea-limite-creditos-us-3-500-millones_1795995541",
+    "quote": "Presupuesto 2027 plantea un límite de créditos de hasta $us 3.500 millones",
+    "outlet": "El Deber",
+    "date": "2026-11-30"
+  },
+  {
+    "href": "https://elpost.com.bo/2026/12/13/el-pge-2027-duplica-el-dinero-que-espera-recibir-de-prestamos-externos/",
+    "quote": "El PGE 2027 duplica el dinero que espera recibir de préstamos externos",
+    "outlet": "El Post",
+    "date": "2026-12-13"
+  },
+  {
+    "href": "https://www.reduno.com.bo/noticias/diputados-sesionan-este-sabado-para-tratar-cuatro-creditos-externos-20261212182557",
+    "quote": "Diputados sesionan este sábado para tratar cuatro créditos del BID, Banco Mundial y CAF",
+    "outlet": "Red Uno",
+    "date": "2026-12-12"
+  },
+  {
+    "href": "https://diputados.gob.bo/noticias/camara-de-diputados-y-unicef-impulsan-el-analisis-de-la-inversion-publica-destinada-a-la-ninez-y-adolescencia/",
+    "quote": "Cámara de Diputados y Unicef impulsan el análisis de la inversión pública destinada a la niñez y adolescencia",
+    "outlet": "Cámara de Diputados",
+    "date": "2026-12-09"
+  },
+  {
+    "href": "https://elpais.bo/nacional/20261125_informe-del-bcb-las-reservas-suben-pero-dependen-de-deuda-externa.html",
+    "quote": "Informe del BCB: Las reservas suben, pero dependen de deuda externa",
+    "outlet": "El País Tarija",
+    "date": "2026-11-25"
+  },
+  {
+    "href": "https://www.bolivia.com/actualidad/economia/bcb-paralizo-el-3-de-depositos-en-bolivianos-en-bancos-por-180-dias-599739",
+    "quote": "BCB crea una Reserva Monetaria Restringida y congela el 3% de depósitos por 180 días",
+    "outlet": "Bolivia.com",
+    "date": "2026-09-09"
+  },
+  {
+    "href": "https://lapatria.bo/enfoque-nacional/bolivia-caida-de-la-produccion-del-gas-redujo-recursos-del-idh/",
+    "quote": "Bolivia: Caída de la producción del gas redujo recursos del IDH",
+    "outlet": "La Patria",
+    "date": "2026-06-02"
+  },
+  {
+    "href": "https://www.bolivia.com/actualidad/economia/el-dolar-marca-su-valor-mas-alto-en-bolivia-desde-2025-y-rompe-record-historico-582014",
+    "quote": "Dólar rompe récord en Bolivia: el tipo de cambio referencial del BCB supera los 10 bolivianos por primera vez",
+    "outlet": "Bolivia.com",
+    "date": "2026-05-05"
+  },
+  {
+    "href": "https://elpost.com.bo/2026/02/13/operaciones-con-qr-aumentaron-en-131-la-poblacion-bancariza-sus-pagos/",
+    "quote": "Operaciones con QR aumentaron en 131%: la población bancariza sus pagos",
+    "outlet": "El Post",
+    "date": "2026-02-13"
+  },
+  {
     "outlet": "Visión 360",
     "logo": "V3",
     "favicon": "https://www.google.com/s2/favicons?domain=vision360.bo&sz=64",

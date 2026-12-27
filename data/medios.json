@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T17:23:04.919582+00:00",
-  "total": 321,
+  "actualizado": "2026-12-27T20:09:01.905141+00:00",
+  "total": 320,
   "medios": [
     {
       "outlet": "El Deber",
@@ -27,12 +27,28 @@
       "href": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGdHTm80VWxHRUozS21sTXF6aFoyWC1KTWtHM2FTLWhtTmZrWlhlSUY2cW8xT3c4Rmk4aXJRVlRFZE1XeXI4VC1SZkRzQ2tKakJqSEJpRk1nNnREZTlsZXBzQ1BxLXVMalZXX0N3QzlDLUFIaVZKaS1fYV9IQmIyRDVqd3VMdnhRRGhzUENLcnBzYXpBWUxaY1pSSHdOZEVRNFQwUGNMUlFlblRVSDRRV3RjUUZoLXFqOTkyQmV1Z2xKNDFLZlE?oc=5"
     },
     {
+      "outlet": "El Post",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=elpost.com.bo&sz=64",
+      "quote": "El PGE 2027 duplica el dinero que espera recibir de préstamos externos",
+      "date": "13 de diciembre, 2026",
+      "href": "https://elpost.com.bo/2026/12/13/el-pge-2027-duplica-el-dinero-que-espera-recibir-de-prestamos-externos/"
+    },
+    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Los nuevos créditos reavivan el debate sobre la deuda y el gasto público",
       "date": "13 de diciembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOElWSWo2dnFIcGdGRGxLbzB0VkZudU95MUgyNlpHa1Rzd1g4UUFZWi1FVkV0Yjc5Yi1lbW5pVnpDYkNCTE50c1J4bEZzV1U2eV9NOWR1M1lpZzVEQl9WWXUyWXJlSUZQVVM0M19kd0ZYR2FQV1NtblgwRUZWdlFUazd1VUJjaFdiaDVYUkxfSkoyN0hCZzJpZXhB?oc=5"
+    },
+    {
+      "outlet": "Red Uno",
+      "logo": "RU",
+      "favicon": "https://www.google.com/s2/favicons?domain=reduno.com.bo&sz=64",
+      "quote": "Diputados sesionan este sábado para tratar cuatro créditos del BID, Banco Mundial y CAF",
+      "date": "12 de diciembre, 2026",
+      "href": "https://www.reduno.com.bo/noticias/diputados-sesionan-este-sabado-para-tratar-cuatro-creditos-externos-20261212182557"
     },
     {
       "outlet": "El Deber",
@@ -49,6 +65,14 @@
       "quote": "Diputados sesionará este sábado para tratar cuatro créditos externos, dos de ellos del BID",
       "date": "12 de diciembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcm9TRFlKbUlUWFU3TmRYbDhuM3NHclFNWTN1NHIycDRUYVpBODNhbGZDSkxpYy16bXkwMno2ZFNpZ1JfbWgtYTlEb2Vva0stSXAyM1l2dWFEekVfUi14anlFSmdCdzRfQm5JUXVENGlrNDBkNmlHUXpCdGlIT2N0TTg3QVhHR2w3d0RjWW5lc19ib3BpdjFIM2dvbFBPazI1SzNlbWVxa043X1hCblNpU00yd1pKMTQ?oc=5"
+    },
+    {
+      "outlet": "Cámara de Diputados",
+      "logo": "CD",
+      "favicon": "https://www.google.com/s2/favicons?domain=diputados.gob.bo&sz=64",
+      "quote": "Cámara de Diputados y Unicef impulsan el análisis de la inversión pública destinada a la niñez y adolescencia",
+      "date": "9 de diciembre, 2026",
+      "href": "https://diputados.gob.bo/noticias/camara-de-diputados-y-unicef-impulsan-el-analisis-de-la-inversion-publica-destinada-a-la-ninez-y-adolescencia/"
     },
     {
       "outlet": "El Deber",
@@ -80,31 +104,15 @@
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Presupuesto 2027 plantea un límite de créditos de hasta $us 3.500 millones",
       "date": "30 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3VhdElFNkRTOFd5RFUyaTA5cHNHaG53R2NsV3hBLTZISldqcHFweXRVRTZydkotZ19lMk5vMnFicDFWQ1VoYmxVQVJROGtCN1RzZThkNFFHU3QyaHZfQWl2MDdDN18ycjJNWEI2Zl9PYUd3cjQ4YWxaMFlzZm1QdVNpb1BPaVlTdTFRLUVGbThLZDdFaEJQR0xGRF9NZGFqM05r?oc=5"
+      "href": "https://eldeber.com.bo/economia/presupuesto-2027-plantea-limite-creditos-us-3-500-millones_1795995541"
     },
     {
-      "outlet": "NewsDigitales",
-      "logo": "N",
-      "favicon": "https://www.google.com/s2/favicons?domain=newsdigitales.com&sz=64",
-      "quote": "Un policía federal, acusado de proteger a una organización que traficaba cocaína desde Bolivia",
-      "date": "27 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRXFCM3BhblBiSldyMXVnTDdlUmdVSk9VMmMtT1E3TjRrczZvbFpBR0dnS1VBLUVnOEtwdTBLc0ZDbkhSTzBtdGlmV2dpNURiUGZJT25ZMWQ0WjNSdzZwc3duUkdYdWl0RlVNakxrM0x6NUY4a2hvUGxqWFdwVDNfVkl5MkdkMmlwbEVEUUlmQnluU2gyVkJEeWpLWUxXc2txcU5QcXpNajhKUExCOTVLZVdVdktzcFNySXZNSTR6S2doVmEycjd1OE5WQ0dOUld0QnpnbjJ0VDE2UQ?oc=5"
-    },
-    {
-      "outlet": "Infobae",
-      "logo": "I",
-      "favicon": "https://www.google.com/s2/favicons?domain=infobae.com&sz=64",
-      "quote": "Un sargento de la Federal quedó imputado por formar parte de una red narco que traficaba cocaína desde Bolivia",
-      "date": "26 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTjdIaGdUU1N6andYRjNUaU9ISXU3cVdUVXkzR0dvbnJNTjYwUW9IOW9CWnhJU1Y2MHo4RXFmSGhON3lnaVNRQmNMNHhmLTZPa1AyZUs3UFdOZFk1N0czYjZGR3k5TTlHY2JZRGt4eHZEQW11X09TY2NxOS14UkVKbENyQ0JGbTFNSnYzdVFtN0N1YmRUT09hd0UzcU53bVpKUzNVTlRad3U0N25LYTYzalB0Wi15UEFtSHlJNEJfX1U0RF9qRkNvTk5KQzBYZ2ViaVBRNFRYSXZTa2xWa253a3BWRHo3QzF1bFhhbHZxZTBfeWwwTVI0RmhB0gGUAkFVX3lxTE40dC1hQk5LZDN5UC1VZFNVOHdDYW5yZ29abjRGVnVZSl9QckZPbS1sUWoxaUYzQ3lfLVBjZVRocnBWM2tsZnZFanQxRVJGTG53QlRYWTFRRURrRlROcV9VRXpKUHR5REM5VjhkeC14eThLYmJzTDRQbmh3elpxOTJ5bjFwMnZkNVBRUGgtUEVXd3VUeG1nMEtnMnlNanhpSUlKQzdqRVNjTUM5bzlZbmFhS01HalVNNkFBZEVETVZwVDFtVGJBZGFHcURNVm0yTFd6Ni1UcFY1YVhmdmMweFh4WWlrSWxsSXAwWk5lUjNKSlN6TGZNTG03UDc0cG1vMGhNc2lac3U1cDdOQmU0TDBDZWkzeQ?oc=5"
-    },
-    {
-      "outlet": "Diario Neuquino",
-      "logo": "DN",
-      "favicon": "https://www.google.com/s2/favicons?domain=diarioneuquino.com.ar&sz=64",
-      "quote": "Rodrigo Paz anuncia un nuevo paquete de créditos externos por 1.200 millones de dólares para Bolivia",
+      "outlet": "El País Tarija",
+      "logo": "PT",
+      "favicon": "https://www.google.com/s2/favicons?domain=elpais.bo&sz=64",
+      "quote": "Informe del BCB: Las reservas suben, pero dependen de deuda externa",
       "date": "25 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaV9acjZQOXRyRmctb1A3c2RaV3JyNFcyNDFEbDdSakdIU054MlZsbXB4QVk5YWE5T2NvdW5MLUc3S0ZSOVo4M1dpUmtENWl0NGxzWWpPN0ZMY3lIV20wbWoxUnZEdG9BZVJ2Yk9LTVk5YVBQUmtzM2JmY3d4VFBUazdmT2ZOcDZsc1ltalJKVmRpVVYzQlRrREhNekRlU0lsOWJwaEJ4dERUNEt0MVMzMWxVOC05YjJNTWRBNGpUalB6OHI0bGxzekdLaw?oc=5"
+      "href": "https://elpais.bo/nacional/20261125_informe-del-bcb-las-reservas-suben-pero-dependen-de-deuda-externa.html"
     },
     {
       "outlet": "Correo del Sur",
@@ -113,6 +121,14 @@
       "quote": "Bachiller en agujeros",
       "date": "24 de noviembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XWElvMDkwWmJBWjBKTmxzU3FvWVZFVzA4Vm01a1kxdEMtWTZCX19XZEZ1OVRUWU1uV05aXzZhSXU1M2syMm9YdF9Mc2tWRm1RTjhoZGo0RnhQYzJNT0dXZS03cThJQXpONTI4Z1IzSlZGYjF6T2Rj?oc=5"
+    },
+    {
+      "outlet": "Infobae",
+      "logo": "I",
+      "favicon": "https://www.google.com/s2/favicons?domain=infobae.com&sz=64",
+      "quote": "Rodrigo Paz anuncia un nuevo paquete de créditos externos por 1.200 millones de dólares para Bolivia",
+      "date": "24 de noviembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLTVfZFJ5UGg4STFHVXhhcThDZlFFVjg5aTlmSHpwN0lQWFIydjRwTkpUeWZDY2Nid1JzRlNXSEd5SWtuSjZoemFpX242T2xVNlhqb3JpN2lUMzJuc0F1SU1tR3lacVAwdVVVcFhWcGVoR1YtbTlJWDF4UEV4TGd5bm5NZnJQQ2NaSVM5T2MwLVQwWWtZS1NrMHU4TU1yZlJ3QXROaU1YZkdSQmtGM3pyT0xkMUpjRl91UUpNbm45NnhQcmtUZkp6Y0Q4MEdSckpGTVF3Z0ZCcERadHdVZzE0b2dVUWZocW1hOWFXc3cwY9IBigJBVV95cUxQR1RwbVh2UHI4TEFOMUNEQzBhcG05ODlZTUdJMW5KM0o3UTNXcEJhUlVwei12UDkyckJpRWl2ZmlPLUJjYTNlT1VEa1FiZ3I1S0lxeTQybWN2UlVJN0hGMTRkeWxYR2JHaE92dlczbDQ5VVpseDFZXzEtRU54QkY5aWVRSlhpSTZhSGtHdkhKNGRtQlpLQUZ5V2ZTRFBtT3pFMkpoOWNZRlJ2MjZCUEtGT0otMXZiMk1kbGpZLVJWaFVQMDlhTkZHakxNQXQ0VWZNa0tKdXc4cVppQlBhMm12bUdZbHd4MFJYVkh6TVZkZnZ0M21DVTFfdkdvRUFxaGlpTjRtV0h5R3hqZw?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -129,14 +145,6 @@
       "quote": "ONU: Jóvenes tienen cada vez menos hijos",
       "date": "22 de noviembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Ca1ZROGFjVnpuTG5EUFZOcnR3Q2plbnFsSERfV1FtbDhUNDByejF4M1BheHZDVnNqU1RkcjBLandWUlBGenBDYWZXbG5mYndfMjRoNWdrV1lTbGpoRFFiM3BVa3UxOV90SHF0c3AxcHBnNjBIZ183eDIxU004aVpVUDdnTmpkckpVMHU0Y20?oc=5"
-    },
-    {
-      "outlet": "La Razón",
-      "logo": "R",
-      "favicon": "https://www.google.com/s2/favicons?domain=larazon.bo&sz=64",
-      "quote": "La Paz archivos",
-      "date": "16 de noviembre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY19WZUt5MmRsNXRxVDhlNE0xeXhOd2JIMXd2TFVaaERqd3dnaUJiclljUTFXMmhZY2s1aW1TR3k2enFRUVNVb3laX1poazhMWnRxUkREd3BGNTdTXzBuVDluRUM3bUdoODQxdlRaZlAwbTlybEZMaDl3WnVUWk52Rkp3QnBMc2lLTjdHZ3lSM2NwMXZzVG1ySnNPUXNWVW9pLUFNU3RxMjZiX29yaXJjLXluVFV2MEdNMm5iOThfYzhOMzlzOHN6XzRIMDd6eTk1MVBHVEZEMVFidWxvRE9pdXdHbVBrUHp2aXc?oc=5"
     },
     {
       "outlet": "Noticias Fides",
@@ -211,8 +219,8 @@
       "href": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTzhka09WMzMxME5PTHNIeFJIMEdQbzQxZVNGcG5wX25iZHZSbmttekVGZ0RWMndMQ1E2bXAxaEYtZlJmN3B0aHZNMjJUMENtQlduSm9SM0kzWVNkWTFWLUdyVjhuV3ZRQkFVaTAydG5hRWx4cHNzMDUyUzFRZjBWX3ZuWGN1VUlubE5zd2RnTTFKU0s4cE5TVzNZRmxucUhzZW92UWJGb2RBUFF2eVZtNEdQTWhQTFFwdGt4TzRHdUxJSXc0cThYZE9kTTNDRDQ?oc=5"
     },
     {
-      "outlet": "ABI - Agencia Boliviana de Información",
-      "logo": "AAB",
+      "outlet": "ABI",
+      "logo": "A",
       "favicon": "https://www.google.com/s2/favicons?domain=abi.bo&sz=64",
       "quote": "Fundación Jubileo plantea recuperar la estabilidad económica para proteger a las familias vulnerables",
       "date": "21 de octubre, 2026",
@@ -254,17 +262,17 @@
       "outlet": "Correo del Sur",
       "logo": "CS",
       "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "¿Qué necesita Bolivia para alcanzar el ritmo de crecimiento de la región?",
+      "quote": "La prioridad para los fondos del FMI será reforzar reservas y pagar la deuda externa, sostiene economista",
       "date": "12 de octubre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdG95eFlaWWVIUzlqci1fTHNMTkRydTR6TnFqM29lQTF2WkdUMHlqLTVSeDByeHc5THlxWV9IeTR0NXhUM2VrU3B2dk1LUFEyQ25Mc19lZFJ0eVEzM0pGT2ktVmU2S2g1aE14NUZROXVnWng3cTI2b0JfVW51b0IxbEVDMFE5VUR5WWZEaVA0MF9uYk9XWGd6eGx5S3phdUpTNFZLcUpiNzBHSi1ycVc3cU1yR2ozTm5VTjNV?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLV9kYjdlQVJ0enJ0bDAyYWpqQmlZZS1zdjM1SmVMNVdRWVdWRldITUpmM2pnLVA0bGNudU9MMG5jdG42Z0gybWNCTGlZVUJfeU8zMUV4WE9tb1BITnVYZkpWQ1BBOVJvTHRTQXhORDRTTktXa1JIWHp3dHM2WTRvQlVCMlFHOVo5WnFHTlA5a2FXVTJMNGdjck5GNGcydTlWNG1ZQ3FkVXFlejdDQUY4NXJTcnMwd3AxQW9rMU54TDVocDd0S285T2FJNXMtZU5RSUNHbGU5QXRnd2pxSmphT3RjS0RQbG8?oc=5"
     },
     {
       "outlet": "Correo del Sur",
       "logo": "CS",
       "favicon": "https://www.google.com/s2/favicons?domain=correodelsur.com&sz=64",
-      "quote": "La prioridad para los fondos del FMI será reforzar reservas y pagar la deuda externa, sostiene economista",
+      "quote": "¿Qué necesita Bolivia para alcanzar el ritmo de crecimiento de la región?",
       "date": "12 de octubre, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLV9kYjdlQVJ0enJ0bDAyYWpqQmlZZS1zdjM1SmVMNVdRWVdWRldITUpmM2pnLVA0bGNudU9MMG5jdG42Z0gybWNCTGlZVUJfeU8zMUV4WE9tb1BITnVYZkpWQ1BBOVJvTHRTQXhORDRTTktXa1JIWHp3dHM2WTRvQlVCMlFHOVo5WnFHTlA5a2FXVTJMNGdjck5GNGcydTlWNG1ZQ3FkVXFlejdDQUY4NXJTcnMwd3AxQW9rMU54TDVocDd0S285T2FJNXMtZU5RSUNHbGU5QXRnd2pxSmphT3RjS0RQbG8?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdG95eFlaWWVIUzlqci1fTHNMTkRydTR6TnFqM29lQTF2WkdUMHlqLTVSeDByeHc5THlxWV9IeTR0NXhUM2VrU3B2dk1LUFEyQ25Mc19lZFJ0eVEzM0pGT2ktVmU2S2g1aE14NUZROXVnWng3cTI2b0JfVW51b0IxbEVDMFE5VUR5WWZEaVA0MF9uYk9XWGd6eGx5S3phdUpTNFZLcUpiNzBHSi1ycVc3cU1yR2ozTm5VTjNV?oc=5"
     },
     {
       "outlet": "Correo del Sur",
@@ -337,6 +345,14 @@
       "quote": "Economista: Crédito del FMI es para hacer las reformas que el país viene aplazando hace 11 años",
       "date": "10 de septiembre, 2026",
       "href": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnJEMC1IdnZDc3VSSl9QWW5mSWlmbngwSFZycWtzMmtsdlNjYWF4dzBlNlctb3E3VG5PeE5xZkJ1X0dOYmZ0d2Z1R1pRQmktRDh1SG5MVmFuQVR0bVU2WjNhdmU2bFVSVmQxZGVPeWdoSWlfbTZkbTRzQV8wR25UWmFEUmZxbVA5TUtTYzgtNG1LdVFtb0JidUNKaXlEVXBjZmtpLVhsaElydGZqODBFYUJiaHZQaUI4emd6T0xVZFRyLUNRWXlOeVFJUmEwZ0FwZi1JcEN2bUQ?oc=5"
+    },
+    {
+      "outlet": "Bolivia.com",
+      "logo": "B",
+      "favicon": "https://www.google.com/s2/favicons?domain=bolivia.com&sz=64",
+      "quote": "BCB crea una Reserva Monetaria Restringida y congela el 3% de depósitos por 180 días",
+      "date": "9 de septiembre, 2026",
+      "href": "https://www.bolivia.com/actualidad/economia/bcb-paralizo-el-3-de-depositos-en-bolivianos-en-bancos-por-180-dias-599739"
     },
     {
       "outlet": "El Deber",
@@ -683,20 +699,20 @@
       "href": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMEtTZzhxd1BJeDU0Y2R2YXhBMnBvQnJzRHVGRlhRTnBkZHBuRU9VNU5EWlNuVFFYeEFaLTJtQkEwem9qMVRmTnhsNVAzMUNleS03U3dabm5VcEVVR0JMTnNMdXAtY2tIR1RVQUJCRTV0UUZvOEtuQVlSNFdCRWh1bU15bkJadmZmQ0JmRlhLTTYyM0xyR1VLbXEtYU9PS0k0WmJzWkpBT2VHZw?oc=5"
     },
     {
-      "outlet": "Facebook",
-      "logo": "F",
-      "favicon": "https://www.google.com/s2/favicons?domain=facebook.com&sz=64",
-      "quote": "🗳 El académico señaló que su decisión responde a convicciones de un demócrata liberal y no a una afinidad con la izquierda.",
-      "date": "9 de junio, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS29hc1VNVzhMS3dSSHJLX09tUGd5WmZra1otX0tHSmppalFIWHI1YXdsbm41VEhjRlpzXzJwX3F3cWRNNlRkQThENUdNUGdqSG9JZXNmdHJlUVpuVnVpMXFyLUFMSWc4ZVNXRUpTblNUdGh5ZWU1WmFaUXYyc3RENGxFU0pJcnRXd1ZiTVR4OHYtN1NXalhMYjNCcHpKWVQ2V3k3U2FFU05MQ0Y3ZWJJc1FCV2hNenY4ZFk0LVJtUVhFZnVydzluR1FqalBwemU1Z1lvTGxZUWxNb2YyMHBtOFN6cEU2ODBwdkNQSzdybUhCM3N6R1N5M1ppM0xjZzQ?oc=5"
-    },
-    {
       "outlet": "Red Uno",
       "logo": "RU",
       "favicon": "https://www.google.com/s2/favicons?domain=reduno.com.bo&sz=64",
       "quote": "¿Qué son los gastos hormiga y cómo afectan sus finanzas personales?",
       "date": "8 de junio, 2026",
       "href": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWXlWNTh1cEZoclJrZXhvWlpYUEE2VTNyanp6VGE5RVVpbjZMNmV3WmpSS2dOM2RJUEdmNW9jNVlEMnk2R2NDRTlWT3VTcTU5OTR0b1kyQXhzdmJZU0N0NGNUclh4bFhXT2tYazZ2bGd0cERsWGd0SkVKSU9PN1NGUFVONUNFcVNHV0RnQTBCTmlyNWQ2VFNHR0NfUUZ2aGdlQ2xrRWVNTTRRQjJkQ01fVml3?oc=5"
+    },
+    {
+      "outlet": "La Patria",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=lapatria.bo&sz=64",
+      "quote": "Bolivia: Caída de la producción del gas redujo recursos del IDH",
+      "date": "2 de junio, 2026",
+      "href": "https://lapatria.bo/enfoque-nacional/bolivia-caida-de-la-produccion-del-gas-redujo-recursos-del-idh/"
     },
     {
       "outlet": "El Deber",
@@ -785,6 +801,14 @@
       "quote": "Santa Cruz: Librecambistas reportan una menor demanda de dólares en las calles",
       "date": "6 de mayo, 2026",
       "href": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWDJTZ3pHd0pGMUx6U3c1VERrdGpoR1R1VGU0M0w4VjllSkhYTTZnR09nN3RnY2E5Uk81RHFTS0JtOTNxMWFabHZkZjBZam1VZzZCVjBKUFI0STJaNFpIN2lKeDRZdHhLOEx1R0NONDBuVlI1SzdWM081c2c3QlQ1UC1hRkloY1ZxS1hSWXRyMjNOUnVsRU9pWGJ4dk5oRXo4am0zdEVjWDVtcTc1bU9pUERMSkFfWEsyVFpKSnA3WklFUQ?oc=5"
+    },
+    {
+      "outlet": "Bolivia.com",
+      "logo": "B",
+      "favicon": "https://www.google.com/s2/favicons?domain=bolivia.com&sz=64",
+      "quote": "Dólar rompe récord en Bolivia: el tipo de cambio referencial del BCB supera los 10 bolivianos por primera vez",
+      "date": "5 de mayo, 2026",
+      "href": "https://www.bolivia.com/actualidad/economia/el-dolar-marca-su-valor-mas-alto-en-bolivia-desde-2025-y-rompe-record-historico-582014"
     },
     {
       "outlet": "El Deber",
@@ -987,36 +1011,12 @@
       "href": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTR1elZXR0R1eUdLVkZMbmt1d1B4ZkhQcTRNR0QzRlBZVzJYaEZvZDZYZWJyMzJBQWU4WVRwNy16X25pc2RxQnZuNEJzejhQNmpJbEJEVGlFd1dTX2R3Z1d4all1UUFueFFsMjlQQmFfQnRYM2ZkS2JvY01BYjNuZFo4elF0N2FsTXNhVl9Hb1dhRTU0NW9QRklEMjM?oc=5"
     },
     {
-      "outlet": "Oxígeno",
-      "logo": "O",
-      "favicon": "https://www.google.com/s2/favicons?domain=oxigeno.bo&sz=64",
-      "quote": "“El error de Bolivia es querer refundarlo todo” | Erika Brockmann | Palabras Mayores | Episodio 42",
-      "date": "24 de febrero, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlRLbUVoOVNfRU1zS0pyYkpvX0d0MjFDd0RVaWFlcVNFZlR3aGJPSUd2UXBST2hVbmRPQVhMai1OUVJmTW9wZ3dOdDBncEdicktFRkpqZmZBNzNKbjJQU3phOVF5Vkw2N2ZubDdmRE5jSVBMRzRvcWtsdWcyUnJ3X2RBOF9OeXl6R3FUREZxTXdhTkNoSktKQVhVT2ZOZjljTEE?oc=5"
-    },
-    {
-      "outlet": "Oxígeno",
-      "logo": "O",
-      "favicon": "https://www.google.com/s2/favicons?domain=oxigeno.bo&sz=64",
-      "quote": "«Bolivia lo que más exporta es gente» | Carlos Aranda | Palabras Mayores | Episodio 42",
-      "date": "24 de febrero, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlRLbUVoOVNfRU1zS0pyYkpvX0d0MjFDd0RVaWFlcVNFZlR3aGJPSUd2UXBST2hVbmRPQVhMai1OUVJmTW9wZ3dOdDBncEdicktFRkpqZmZBNzNKbjJQU3phOVF5Vkw2N2ZubDdmRE5jSVBMRzRvcWtsdWcyUnJ3X2RBOF9OeXl6R3FUREZxTXdhTkNoSktKQVhVT2ZOZjljTEE?oc=5"
-    },
-    {
-      "outlet": "Oxígeno",
-      "logo": "O",
-      "favicon": "https://www.google.com/s2/favicons?domain=oxigeno.bo&sz=64",
-      "quote": "“Pagamos la factura de la improvisación política” | José Antonio Quiroga | Palabras Mayores | Ep 44",
-      "date": "24 de febrero, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlRLbUVoOVNfRU1zS0pyYkpvX0d0MjFDd0RVaWFlcVNFZlR3aGJPSUd2UXBST2hVbmRPQVhMai1OUVJmTW9wZ3dOdDBncEdicktFRkpqZmZBNzNKbjJQU3phOVF5Vkw2N2ZubDdmRE5jSVBMRzRvcWtsdWcyUnJ3X2RBOF9OeXl6R3FUREZxTXdhTkNoSktKQVhVT2ZOZjljTEE?oc=5"
-    },
-    {
-      "outlet": "Oxígeno",
-      "logo": "O",
-      "favicon": "https://www.google.com/s2/favicons?domain=oxigeno.bo&sz=64",
-      "quote": "“El Alto tiene un ascenso social más igualitario” | Guido Alejo | Palabras Mayores | Ep 45",
-      "date": "24 de febrero, 2026",
-      "href": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlRLbUVoOVNfRU1zS0pyYkpvX0d0MjFDd0RVaWFlcVNFZlR3aGJPSUd2UXBST2hVbmRPQVhMai1OUVJmTW9wZ3dOdDBncEdicktFRkpqZmZBNzNKbjJQU3phOVF5Vkw2N2ZubDdmRE5jSVBMRzRvcWtsdWcyUnJ3X2RBOF9OeXl6R3FUREZxTXdhTkNoSktKQVhVT2ZOZjljTEE?oc=5"
+      "outlet": "El Post",
+      "logo": "P",
+      "favicon": "https://www.google.com/s2/favicons?domain=elpost.com.bo&sz=64",
+      "quote": "Operaciones con QR aumentaron en 131%: la población bancariza sus pagos",
+      "date": "13 de febrero, 2026",
+      "href": "https://elpost.com.bo/2026/02/13/operaciones-con-qr-aumentaron-en-131-la-poblacion-bancariza-sus-pagos/"
     },
     {
       "outlet": "Público.bo",
@@ -2523,12 +2523,12 @@
       "href": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXhPelBIbTQ3RVRHc0l5Nlk0OXhOSVViejFvZWp1ckdzNmxqT1c2VFJoUlI4Y3pTZG9wWDdGck84d0FWS3pvczN4WnE4VENjalYwLXQ2UDRlbDYwRUsxVkdaNDJsSXN2dnZQaUVxOXVES3dfNm01c0FqZDY4QWw4VlVn?oc=5"
     },
     {
-      "outlet": "Público.bo",
-      "logo": "P",
-      "favicon": "https://www.google.com/s2/favicons?domain=publico.bo&sz=64",
-      "quote": "Economía Archives",
-      "date": "1 de julio, 2021",
-      "href": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtYkpody1BRUQ3T1RpUHQyX1VJcTcwYVhSWWxkdWpHMmVKYTZXSElLUUdUVkVWUFhsQ0h0ZmIxSDUyNjZXNXVJ?oc=5"
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Opinión",
+      "date": "20 de marzo, 2022",
+      "href": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1bndGTHVrUjhmdEZmMnhXTmY5bUZyblNhYlJqUEpIdGdPVXVrRDhNaWNiNTVTS0MyaUI4MGMtRklKU0MzXzNkUC1OdDBQVkJYa0dGeXo0bmtob1dvMkE?oc=5"
     },
     {
       "outlet": "El País Tarija",
@@ -2537,14 +2537,6 @@
       "quote": "Piden a los candidatos plantear cómo enfrentar la informalidad e incentivar la exportación",
       "date": "22 de septiembre, 2020",
       "href": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeXV6cUdCT1B0Skt4aXVZdm1UWWJ1NlV5Nkt3QXB1VkJ4ZHZCWXIzbk5UU3BiYzh4blJCYWlBakVTR053NnJlczNhTWMyZWRRZ2EtVWlYZEt0WVY1bGRaQy04TUN1UUZRUzk5azZqUEFGNUJfZTA5eS1FSDJTLThqM3dFb0kzQ3RNS19TaUtubHhFSkEzYnhHT1ZfczFvMVFoNHhqRmZKeDVSRVJDcGJyOHpRc1BzajJtdGMwbDJISEpVa2p4aDB1RFNfWXp3dkQzbW9UQkFfTkd6TWs?oc=5"
-    },
-    {
-      "outlet": "El Deber",
-      "logo": "D",
-      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
-      "quote": "Opinión",
-      "date": "21 de abril, 2020",
-      "href": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNU9MQm1rSFhBaW9KaWlYc29wc1BPX2d1dGdCQ0ladXc3M3B4RDJ4MnZLSk1Yc2NYVU5scFR1LVYwTFg1N3Q2SWd4RXZwbnpwLTBfbTRRak85N1hjczR0dDBHOUpVT3BhNk1MU0Jn?oc=5"
     },
     {
       "outlet": "El Deber",

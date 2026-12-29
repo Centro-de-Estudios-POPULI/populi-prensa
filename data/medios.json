@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-28T21:29:16.260985+00:00",
-  "total": 321,
+  "actualizado": "2026-12-29T18:49:28.753285+00:00",
+  "total": 322,
   "medios": [
+    {
+      "outlet": "El Deber",
+      "logo": "D",
+      "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
+      "quote": "Dólares, óxigeno que llega desde el exterior",
+      "date": "29 de diciembre, 2026",
+      "href": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GR2hvLXlUWDRmNS1vMWNzVFlkT2dMZ0NOMVMxeThJMHo1dkMtYUgzd1h3VlhDMVA4MXNWeENxdVZ0cEJnTTdwWmhVN3M1VXc2ak44MmpsanNaTWdtNks5ZXVZdWI0Qm1MWFJHRmlPdzB0SktkazNrbA?oc=5"
+    },
     {
       "outlet": "El Deber",
       "logo": "D",
@@ -867,20 +875,20 @@
       "href": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbmEzellyRkl3bS1qOE5WZ2wtVkhuX2loZjVOSXRmOGVHQmtnOFlkOUVYUkxJa3hlUVU0Y0dPb3JRNmlVMHpkOXlScjF5Q1Nkb0JvU3hXMTFWSlliYjc0VV92Y2dzY1pyYnBxTjJjVm9UbGNINVlzb085amIwN2pYUWdnYVhUZGR5OFJzTHotZ2U2b1pJM3dRM25ZNE1nOHR5N1lGU0RDY3ZYUW1EZGlHbElHU1VUaXJCcXltTzE5cDl1bDEyYS1WRlhXX2k?oc=5"
     },
     {
-      "outlet": "América Económica",
-      "logo": "AE",
-      "favicon": "https://www.google.com/s2/favicons?domain=americaeconomica.com&sz=64",
-      "quote": "El partido del presidente boliviano Rodrigo Paz fue derrotado en los comicios regionales",
-      "date": "20 de abril, 2026",
-      "href": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1ZzMGhlWDdSV2QycmF6V3J2dUdXektUckJkYU5aLXVzR3FHYVlvcFR0Q2dmQ25aOXdZcnowREhvMldfeVpwUGtLemxfemVGZGFVTDhWdjVxOXNmTjYtc2M0SWhLTmFSZjU2STFwVXNpYVdkTGFZWjZOYXRMMHZkdVRfZjNlWHllbGxXYzZ0ZVRybGw1WWFURFh4M09Hb19tWGVFNE5FYUhZUVlDXy1KR1NxdVEwMEt4b2o0ZFBoWWxQbldEVzEyaDNURVZSNGFkbkZqTNIB2gFBVV95cUxOTi01eGtZZVNOdk0tS1VLVmgzY0hQckFEb0tsbHF5RGYyTFo3XzM0WUpFRUJVcTMwYTE5c3RtLXphTTFQbmk5eGwzWWk4LWUtUEViX1NGQ2xOT0cwQ1o4OFNxUFFzbjRGX1NsdjZfUDdMaU43MVZGVk01QjdFTlZVdXRROGkxREY4RlFiNHRyOUYxaG5XVF9zN2tiVTJ5X0VCd0VZRGk3UUpxQmFpak55QWpxWVUtdDRVN3lQOUFEM29aU3FTM0x0cWFKU2FCQkxaQUcxSzJ0Z0o2UQ?oc=5"
-    },
-    {
       "outlet": "El Deber",
       "logo": "D",
       "favicon": "https://www.google.com/s2/favicons?domain=eldeber.com.bo&sz=64",
       "quote": "Gobernaciones dejan baja ejecución, déficits y el reto de lograr solvencia",
       "date": "20 de abril, 2026",
       "href": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmtET1UtN3hYc01McG1wbkhyaUdkQkJTejBDeURRMWNhVmxVT3dfS3Rmem01Wm9KRFM1YmVQcnZDWEZLVlJRdEJCaGl5NEZ6X1h3Q2Q5ZXQ5T19IQjRGeXVRenM3RnFuZUlVMTRvbzVvaVJpUVdkSUc0NG1tTHVTMGUyWlBwSktxRFVnTllRbnpXbmZyQ0Q0ZGNCSlZ1V0lDQnJRZFlQYw?oc=5"
+    },
+    {
+      "outlet": "América Económica",
+      "logo": "AE",
+      "favicon": "https://www.google.com/s2/favicons?domain=americaeconomica.com&sz=64",
+      "quote": "El partido del presidente boliviano Rodrigo Paz fue derrotado en los comicios regionales",
+      "date": "20 de abril, 2026",
+      "href": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1ZzMGhlWDdSV2QycmF6V3J2dUdXektUckJkYU5aLXVzR3FHYVlvcFR0Q2dmQ25aOXdZcnowREhvMldfeVpwUGtLemxfemVGZGFVTDhWdjVxOXNmTjYtc2M0SWhLTmFSZjU2STFwVXNpYVdkTGFZWjZOYXRMMHZkdVRfZjNlWHllbGxXYzZ0ZVRybGw1WWFURFh4M09Hb19tWGVFNE5FYUhZUVlDXy1KR1NxdVEwMEt4b2o0ZFBoWWxQbldEVzEyaDNURVZSNGFkbkZqTNIB2gFBVV95cUxOTi01eGtZZVNOdk0tS1VLVmgzY0hQckFEb0tsbHF5RGYyTFo3XzM0WUpFRUJVcTMwYTE5c3RtLXphTTFQbmk5eGwzWWk4LWUtUEViX1NGQ2xOT0cwQ1o4OFNxUFFzbjRGX1NsdjZfUDdMaU43MVZGVk01QjdFTlZVdXRROGkxREY4RlFiNHRyOUYxaG5XVF9zN2tiVTJ5X0VCd0VZRGk3UUpxQmFpak55QWpxWVUtdDRVN3lQOUFEM29aU3FTM0x0cWFKU2FCQkxaQUcxSzJ0Z0o2UQ?oc=5"
     },
     {
       "outlet": "El Deber",
@@ -1549,10 +1557,10 @@
     {
       "outlet": "Unitel",
       "logo": "U",
-      "favicon": "https://www.google.com/s2/favicons?domain=television.unitel.bo&sz=64",
+      "favicon": "https://www.google.com/s2/favicons?domain=unitel.bo&sz=64",
       "quote": "Bolivia cae 10 puestos en el ranking mundial de Libertad Económica, según informe",
       "date": "25 de septiembre, 2025",
-      "href": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGNDbVpVdVdHVnYtRHFJTXJodzZlYnpNalB5TWhzbUV6QjA3c3BNdVZCVnpVNnNLNmY4RFJIVGRMVEpueklSazFzc3FQYU5NYjYzdENPQmVkRlVPX3prbVRYMmd2Wjc1OTZDRjQwWGRlSVhQZzExcldPNUxjeHlpRGFGMVZ5TnpzeHktRTFManM3bWU1Z2s2ZW54MlY2Z2hkS3g1YktYZVBNaU9xdTlISHVHME85YXIxcjRnT0xTX1ktd0RRZ0tVcTliTWxjSFc3UVRj?oc=5"
+      "href": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjZlTXlQcGhRZTB3VmtzUk1iYWtod2FDS1g2Ymd2UVRTYUhCRE5ZbnZfelFJTWlUYmRVZFhoRlgzZG9reWxkQmFwV05DNTZhZ3lxcGloaWRnTWFEOVVuMGRuc3hDTjdHOVViMHlhaG1BNUJOOEltXzk4NmdUQlFZT2Y0VmFWTTFWSVNCTFVRNzRneXB2ZmlON0JMRENHXzMxN21tS2lQMEZDV216dVRTQVp2ZHJ6MjJlLWNzcTZMalFXWXU5N2c?oc=5"
     },
     {
       "outlet": "El Deber",
